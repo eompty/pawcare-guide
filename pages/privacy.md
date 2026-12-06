@@ -10,7 +10,9 @@ PawCare Guide is a static website. There are no accounts, no sign-up forms, no c
 
 ## What this site stores on your device
 
-One thing: your colour-theme choice. If you switch the site to dark or light mode, the preference is saved in your browser's local storage under the key `pcg-theme`. It stays on your device, it is never sent anywhere, and clearing your browser data removes it.
+The site's own preference: your colour-theme choice. If you switch the site to dark or light mode, the preference is saved in your browser's local storage under the key `pcg-theme`. It stays on your device, it is never sent anywhere, and clearing your browser data removes it.
+
+The analytics cookies `_ga` and `_ga_<container>` described below are the only other things written to your device.
 
 ## The contact form
 
@@ -23,7 +25,18 @@ for that email to be deleted like any other.
 
 ## What the hosting provider sees
 
-The site is served by GitHub Pages. Like any web server, GitHub receives the technical request data needed to deliver a page - IP address, browser type, the page requested, the time - and handles it under [GitHub's privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement). PawCare Guide does not run its own analytics, does not set tracking cookies, and cannot see who read which page.
+The site is served by GitHub Pages. Like any web server, GitHub receives the technical request data needed to deliver a page - IP address, browser type, the page requested, the time - and handles it under [GitHub's privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement). PawCare Guide's own measurement (below) counts page views and how far a page was read, but it never learns who you are.
+
+## Analytics
+
+To know which guides are worth writing, the site uses Google Analytics 4 (measurement ID `G-2MQB6VN2M0`). It sets two first-party cookies: `_ga` and `_ga_<container>`, which hold a random client ID so that a returning visit can be told apart from a new one. They last up to two years and are never used to identify you to PawCare Guide, which does not receive your name, email address or any other contact detail from them.
+
+What the script sends to Google is the page you asked for, the site or search result that sent you, your approximate location derived from your IP address (Google Analytics 4 does not store the IP address itself), your browser, device and screen size, how far down the page you scrolled, and clicks on links that leave the site. Google processes this for PawCare Guide under its own terms and privacy policy.
+
+- How Google uses this data: [How Google uses information from sites that use its services](https://policies.google.com/technologies/partner-sites).
+- You can stop the script with any content blocker or by turning off JavaScript; every guide reads the same without it.
+- [Google's Analytics opt-out browser add-on](https://tools.google.com/dlpage/gaoptout) also stops this measurement on every site that uses it.
+- Where non-essential cookies need consent, the message described under *Advertising and cookies* covers this script as well.
 
 ## Advertising and cookies
 
@@ -53,7 +66,7 @@ Guides link to veterinary and government sources. Once you follow one of those l
 
 ## Changes to this policy
 
-If this policy changes - for example, when a new advertising partner is added or analytics is introduced - the effective date at the top changes with it. Material changes will be noted on this page rather than quietly made.
+If this policy changes - for example, when a new advertising partner is added, or the analytics setup above is changed - the effective date at the top changes with it. Material changes will be noted on this page rather than quietly made.
 
 ## Contact
 

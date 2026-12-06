@@ -55,6 +55,11 @@ DEFAULT_CONFIG = {
     "lang": "en",
     "locale": "en_US",
     "published": "2026-12-05",
+    # Analytics and Search Console are per-site values, so they live here rather
+    # than in the template. Leave either empty ("") to emit nothing - local
+    # previews and the github.io copy stay tag-free that way.
+    "ga4_measurement_id": "",
+    "google_site_verification": "",
 }
 
 
@@ -71,6 +76,31 @@ def load_config() -> dict:
 SITE = load_config()
 PATH_PREFIX = SITE["path_prefix"]  # "" on a custom domain, "/pawcare-guide" on github.io
 HOST = SITE["host"]
+
+
+def analytics_head() -> str:
+    """Search Console ownership tag and the GA4 gtag, built from site.config.json.
+
+    The gtag loader is `async`, so it never blocks the first paint, and the
+    config call is the standard page_view + enhanced-measurement setup (scrolls
+    and outbound clicks are switched on in the GA4 stream itself, not here).
+    """
+    parts = []
+    verification = (SITE.get("google_site_verification") or "").strip()
+    if verification:
+        parts.append('<meta name="google-site-verification" content="%s">' % esc(verification))
+    ga_id = (SITE.get("ga4_measurement_id") or "").strip()
+    if ga_id:
+        parts.append(
+            '<script async src="https://www.googletagmanager.com/gtag/js?id=%s"></script>\n'
+            "    <script>\n"
+            "      window.dataLayer = window.dataLayer || [];\n"
+            "      function gtag(){dataLayer.push(arguments);}\n"
+            "      gtag('js', new Date());\n"
+            "      gtag('config', '%s');\n"
+            "    </script>" % (esc(ga_id), esc(ga_id))
+        )
+    return "\n    ".join(parts)
 
 
 def asset_version(name: str) -> str:
@@ -775,6 +805,7 @@ def shell(
         } catch (e) {}
       })();
     </script>
+    {{analytics_head}}
     {{head_extra}}
 """
     head = fill(
@@ -790,6 +821,7 @@ def shell(
         prefix=prefix,
         rss=url("rss.xml"),
         cssv=asset_version("style.css"),
+        analytics_head=analytics_head(),
         head_extra=head_extra,
         robots=(
             "noindex, follow"
