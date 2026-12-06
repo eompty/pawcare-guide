@@ -196,7 +196,9 @@ html[data-theme="dark"] .theme-icon {
     linear-gradient(180deg, var(--paper-2) 0%, var(--paper) 100%);
   border-bottom: 1px solid var(--line-soft);
 }
-.hero-inner { max-width: 54rem; margin-inline: 0; }
+.hero-inner { max-width: none; }
+.hero h1 { max-width: 46rem; }
+.hero .hero-lede { max-width: 40rem; }
 .hero-kicker {
   font-size: .8rem; letter-spacing: .14em; text-transform: uppercase;
   color: var(--accent); font-weight: 600; margin-bottom: 1.1rem;
