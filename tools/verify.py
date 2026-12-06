@@ -191,7 +191,7 @@ def main() -> int:
             check(" kg / " not in text, f"{page}: units lead with lb, oz, cups, °F",
                   "metric-first unit pair found")
             # the summary carousel at the end of the guide: 4-5 cards, a save and
-            # share bar, and the images actually on disk at 1080 x 1350
+            # share bar, and the images actually on disk at 1080 x 1080
             check('class="post-cards"' in text, f"{page}: summary carousel")
             cards = re.findall(r'<figure class="card"', text)
             check(4 <= len(cards) <= 5, f"{page}: 4-5 summary cards", str(len(cards)))
@@ -204,7 +204,7 @@ def main() -> int:
                 check(jpg.exists(), f"{page}: card image {i} (jpg)")
                 check(webp.exists(), f"{page}: card image {i} (webp)")
                 if jpg.exists():
-                    check(jpeg_size(jpg) == (1080, 1350), f"{page}: card {i} is 1080x1350",
+                    check(jpeg_size(jpg) == (1080, 1080), f"{page}: card {i} is 1080x1080",
                           str(jpeg_size(jpg)))
 
         # every image carries alt text and an intrinsic box, so nothing jumps or goes unnamed

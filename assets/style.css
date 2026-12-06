@@ -772,7 +772,7 @@ tbody td:first-child { font-weight: 500; color: var(--ink); }
 }
 .card picture { display: block; }
 .card img {
-  display: block; width: 100%; height: auto; aspect-ratio: 4 / 5;
+  display: block; width: 100%; height: auto; aspect-ratio: 1 / 1;
   object-fit: cover; border: 1px solid var(--line); border-radius: var(--radius);
   background: var(--paper-2);
 }
@@ -822,15 +822,39 @@ tbody td:first-child { font-weight: 500; color: var(--ink); }
 .cards-toast.is-on { opacity: 1; }
 
 @media (min-width: 1000px) {
-  /* line the cards up with the article text, not with the sticky contents list */
-  .post-cards { margin-left: calc(11.5rem + 3rem); }
+  /* The heading sits in the gutter beside the card, so the square card can take
+     the width of the article column and the block still fits one laptop screen.
+     The card is capped by the viewport height for the same reason. */
+  .post-cards {
+    margin-left: 0; margin-top: 2.6rem; padding-top: 1.4rem; max-width: none;
+    display: grid; grid-template-columns: 14.5rem minmax(0, 1fr);
+    column-gap: 0; align-items: start;
+  }
+  .cards-head { margin-bottom: 0; padding: .1rem 2.2rem 0 0; }
+  .cards-head h2 { font-size: clamp(1.45rem, 1.2rem + .5vw, 1.72rem); }
+  .cards {
+    display: grid; grid-template-columns: auto minmax(0, 1fr);
+    column-gap: 1.2rem; align-items: center;
+    /* the width of the article measure, or less on a short screen */
+    max-width: min(42rem, 100%, calc(100vh - 12.9rem));
+    max-width: min(42rem, 100%, calc(100svh - 12.9rem));
+  }
+  .cards-track { grid-column: 1 / -1; }
+  .cards-bar { grid-row: 2; justify-content: flex-start; margin-top: .9rem; }
+  .cards-actions { grid-row: 2; justify-content: flex-end; margin-top: .9rem; }
+  .cards-toast { grid-column: 1 / -1; }
 }
 
 @media (max-width: 480px) {
+  /* two rows of three, so the card, the arrows and the share bar sit in one
+     screen on a 375 px phone */
   .cards-actions {
-    display: grid; grid-template-columns: 1fr 1fr; gap: .45rem;
+    display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .4rem;
+    margin-top: .7rem;
   }
-  .cards-action--primary { grid-column: 1 / -1; }
+  .cards-action { padding: .45rem .4rem; font-size: .72rem; }
+  .cards-action:last-child { grid-column: span 2; }
+  .cards-bar { margin-top: .55rem; }
 }
 
 @media (prefers-reduced-motion: reduce) {

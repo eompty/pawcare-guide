@@ -1193,7 +1193,7 @@ def cards_block(post: dict) -> str:
           <figure class="card" role="group" aria-roledescription="slide" aria-label="%d of %d" data-card>
             <picture>
               <source type="image/webp" srcset="%s.webp">
-              <img src="%s.jpg" width="1080" height="1350" alt="%s" loading="lazy" decoding="async">
+              <img src="%s.jpg" width="1080" height="1080" alt="%s" loading="lazy" decoding="async">
             </picture>
           </figure>"""
             % (i, n, base, base, esc(alt))
@@ -2111,7 +2111,7 @@ def main() -> None:
     posts = load_posts()
     make_og_cards(posts)
 
-    # Summary cards: the 4:5 images at the end of every guide, drawn from the same
+    # Summary cards: the 1:1 images at the end of every guide, drawn from the same
     # front matter the page is built from.
     cards_made = {}
     try:

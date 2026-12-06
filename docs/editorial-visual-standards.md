@@ -22,7 +22,7 @@ the visuals are part of the editorial standard, not decoration.
    the summary carousel is missing, out of range, or missing alt text.
    `tools/verify.py` fails when an `<img>` has no alt text or no intrinsic `width`/`height`,
    when a post has fewer than three photos, or fewer than two infographics, when the carousel is
-   absent or has the wrong number of cards, or when a card image is missing or is not 1080 x 1350.
+   absent or has the wrong number of cards, or when a card image is missing or is not 1080 x 1080.
 
 ## Units: the United States first
 
@@ -125,7 +125,7 @@ carousel:
     note: The one thing worth an emergency call.
 ```
 
-- **Shape:** 1080 x 1350 (4:5), JPEG quality 86 plus a WebP, written to
+- **Shape:** 1080 x 1080 (1:1), JPEG quality 86 plus a WebP, written to
   `assets/carousel/<slug>/slide-1.jpg ... slide-5.webp`. The JPEG is what a reader saves and
   what Pinterest and X take; the WebP is what the page loads. The same files are the OSMU set
   for an X thread, a Pinterest idea pin or an Instagram carousel.
@@ -143,6 +143,13 @@ carousel:
   `Save card` (downloads the current JPEG), `Share` (the native share sheet with the image
   where the browser can take a file, the link where it cannot), `X`, `Pinterest` (with the
   current card as the media) and `Copy link` (with a copied confirmation).
+- **The layout of the block:** on a phone the heading sits above the cards and the five
+  buttons run as two rows of three, so the card, the arrows and the share bar are all on one
+  375 px screen. From 1000 px the heading moves into the gutter beside the card (the column the
+  contents list uses), the card takes the width of the article measure (or less on a short
+  screen, `min(42rem, 100vh - 12.9rem)`) and the arrows and buttons share one row under it, so
+  a 1440 x 900 laptop screen holds the heading, the square card and the controls at once —
+  the card is never taller than the screen it is read on.
 - **No JavaScript, still readable:** without `main.js` the cards scroll horizontally and the save
   link still points at the first card.
 
@@ -173,5 +180,6 @@ clickbait, no invented numbers, and the headline must be one that the guide actu
 - [ ] Every number in a figure matches the body text and the linked source.
 - [ ] Units are US-first (`lb`, `oz`, `cups`, `°F`) with the metric in parentheses; nutrient
       masses stay in `g`/`mg`.
-- [ ] Checked at 375 px, 768 px and 1440 px, and in dark mode; no horizontal overflow at 375 px.
+- [ ] Checked at 375 px, 768 px and 1440 px, and in dark mode; no horizontal overflow at 375 px,
+      and at 1440 x 900 the whole summary block (heading, card, controls) fits one screen.
 - [ ] `python3 build.py --strict` and `python3 tools/verify.py` both clean.

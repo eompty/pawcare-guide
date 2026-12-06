@@ -30,7 +30,7 @@ away from the words on the page:
 
 Output, per guide:
 
-    assets/carousel/<slug>/slide-1.jpg ... slide-5.jpg   (1080 x 1350, 4:5)
+    assets/carousel/<slug>/slide-1.jpg ... slide-5.jpg   (1080 x 1080, 1:1)
     assets/carousel/<slug>/slide-1.webp ...             (same size, smaller)
 
 The JPEG is the file a reader saves and the file Pinterest and X take; the
@@ -47,8 +47,10 @@ from PIL import Image, ImageDraw, ImageFont
 ROOT = Path(__file__).resolve().parent.parent
 FONT_DIR = ROOT / "tools" / "fonts"
 
-W, H = 1080, 1350  # 4:5, the shape Instagram, Pinterest and a phone screenshot agree on
-PAD = 84
+W, H = 1080, 1080  # 1:1, so the card reads whole on a phone and on a wide screen
+PAD = 78
+BAR = 96  # the cream brand bar at the top and the footer band at the foot
+NOTE_Y = H - 206  # the rule above the small print, shared by every layout
 
 PAPER = (246, 242, 234)      # #f6f2ea linen
 PINE = (34, 65, 47)          # #22412f
@@ -155,37 +157,54 @@ def draw_mark(draw, x: float, y: float, size: float, color, weight: float) -> No
 
 def frame(draw, page: str, footer: str) -> None:
     """Top and bottom mini brand bars."""
-    draw.rectangle([0, 0, W, 104], fill=CREAM)
+    draw.rectangle([0, 0, W, BAR], fill=CREAM)
     draw.rectangle([0, 0, W, 8], fill=PINE)
-    draw_mark(draw, PAD, 46, 38, PINE, 5)
-    tracked(draw, (PAD + 52, 53), "PAWCARE GUIDE", font(SANS_MED, 20), PINE, 2.6)
-    draw.text((W - PAD, 53), "eomblog.com", font=font(SANS, 21), fill=MUTED, anchor="ra")
+    draw_mark(draw, PAD, 38, 36, PINE, 5)
+    tracked(draw, (PAD + 50, 46), "PAWCARE GUIDE", font(SANS_MED, 20), PINE, 2.6)
+    draw.text((W - PAD, 46), "eomblog.com", font=font(SANS, 21), fill=MUTED, anchor="ra")
 
-    draw.line([(PAD, H - 104), (W - PAD, H - 104)], fill=LINE, width=2)
-    draw.text((PAD, H - 72), footer, font=font(SANS, 21), fill=MUTED)
-    draw.text((W - PAD, H - 74), page, font=font(SANS_MED, 22), fill=PINE, anchor="ra")
+    draw.line([(PAD, H - BAR), (W - PAD, H - BAR)], fill=LINE, width=2)
+    draw.text((PAD, H - 64), footer, font=font(SANS, 21), fill=MUTED)
+    draw.text((W - PAD, H - 66), page, font=font(SANS_MED, 22), fill=PINE, anchor="ra")
+
+
+CONTENT_TOP = 148  # the kicker of every text card starts here, under the brand bar
 
 
 def kicker(draw, y: int, text: str) -> int:
     tracked(draw, (PAD, y), text.upper(), font(SANS_MED, 22), CLAY, 3.2)
-    return y + 44
+    return y + 40
 
 
-def heading(draw, y: int, data: dict, top: int = 60, bottom: int = 46) -> int:
+def heading(draw, y: int, data: dict, top: int = 58, bottom: int = 46) -> int:
     """Kicker + serif title; returns the y under the title."""
     y = kicker(draw, y, data.get("kicker", ""))
     title_fnt, size, lines = fit_title(draw, data.get("title", ""), W - PAD * 2, 2, top, bottom)
     for line in lines:
         draw.text((PAD, y), line, font=title_fnt, fill=INK)
-        y += round(size * 1.12)
+        y += round(size * 1.1)
     return y
+
+
+def note_block(draw, y: int, text: str, fnt, fill=MUTED) -> None:
+    """The hairline plus one or two lines of small print under a layout."""
+    draw.line([(PAD, y), (W - PAD, y)], fill=LINE, width=2)
+    paragraph(draw, (PAD, y + 24), text, fnt, fill, W - PAD * 2, 30)
 
 
 # ---------------------------------------------------------------- slide kinds
 
 def slide_hook(img, draw, data: dict, page: str, footer: str) -> None:
-    """Photo on top, cream answer panel below."""
-    panel_y = 726
+    """Photo on top, cream answer panel below, sized from the answer itself."""
+    title_fnt, size, lines = fit_title(draw, data.get("title", ""), W - PAD * 2, 2, 70, 52)
+    lead_fnt = font(SANS, 29)
+    note_fnt = font(SANS_MED, 21)
+    body_h = 40 + len(lines) * round(size * 1.1) + 20
+    body_h += para_height(draw, data.get("lead", ""), lead_fnt, W - PAD * 2, 41)
+    if data.get("note"):
+        body_h += 14 + para_height(draw, data["note"], note_fnt, W - PAD * 2, 28)
+    panel_y = max(430, H - BAR - 40 - body_h - 54)
+
     photo_path = ROOT / data["photo"] if data.get("photo") else None
     if photo_path and photo_path.exists():
         photo = Image.open(photo_path).convert("RGB")
@@ -199,16 +218,15 @@ def slide_hook(img, draw, data: dict, page: str, footer: str) -> None:
     draw.rectangle([0, panel_y, W, panel_y + 3], fill=PINE)
     frame(draw, page, footer)
 
-    y = kicker(draw, panel_y + 92, data.get("kicker", "The short answer"))
-    title_fnt, size, lines = fit_title(draw, data.get("title", ""), W - PAD * 2, 2, 78, 56)
+    y = kicker(draw, panel_y + 56, data.get("kicker", "The short answer"))
     for line in lines:
         draw.text((PAD, y), line, font=title_fnt, fill=INK)
         y += round(size * 1.1)
-    y += 22
-    y = paragraph(draw, (PAD, y), data.get("lead", ""), font(SANS, 30), INK_2, W - PAD * 2, 43)
+    y += 20
+    y = paragraph(draw, (PAD, y), data.get("lead", ""), lead_fnt, INK_2, W - PAD * 2, 41)
     if data.get("note"):
-        draw.line([(PAD, y + 16), (PAD + 46, y + 16)], fill=CLAY, width=3)
-        paragraph(draw, (PAD, y + 32), data["note"], font(SANS_MED, 21), CLAY, W - PAD * 2, 29)
+        draw.line([(PAD, y + 14), (PAD + 44, y + 14)], fill=CLAY, width=3)
+        paragraph(draw, (PAD, y + 28), data["note"], note_fnt, CLAY, W - PAD * 2, 28)
 
 
 def _mark_ok(draw, x: float, y: float, color) -> None:
@@ -226,10 +244,10 @@ def _mark_no(draw, x: float, y: float, color) -> None:
 def slide_split(img, draw, data: dict, page: str, footer: str) -> None:
     """Two tinted panels, safe on the left and danger on the right."""
     frame(draw, page, footer)
-    top = heading(draw, 168, data, 62, 46) + 44
-    bottom = H - 236
+    top = heading(draw, CONTENT_TOP, data, 58, 44) + 32
+    bottom = NOTE_Y - 28
 
-    gap = 40
+    gap = 36
     col_w = (W - PAD * 2 - gap) // 2
     for col, (label_key, items_key, color, soft, mark) in enumerate(
         (
@@ -241,72 +259,68 @@ def slide_split(img, draw, data: dict, page: str, footer: str) -> None:
         draw.rounded_rectangle([x, top, x + col_w, bottom], radius=6, fill=soft)
         label = data.get(label_key, "Safe" if col == 0 else "Danger").upper()
         chip_fnt = font(SANS_MED, 21)
-        chip_w = draw.textlength(label, font=chip_fnt) + 56
-        draw.rounded_rectangle([x + 30, top + 30, x + 30 + chip_w, top + 76], radius=23, fill=color)
-        draw.text((x + 58, top + 41), label, font=chip_fnt, fill=CREAM)
+        chip_w = draw.textlength(label, font=chip_fnt) + 52
+        draw.rounded_rectangle([x + 26, top + 26, x + 26 + chip_w, top + 70], radius=22, fill=color)
+        draw.text((x + 52, top + 36), label, font=chip_fnt, fill=CREAM)
 
-        iy = top + 118
+        iy = top + 100
         items = data.get(items_key, [])
         if items:
             # centre the list in the panel, so the card reads as composed rather than
             # top-heavy: same air above the first item as below the last
-            heights = [para_height(draw, item, font(SANS, 27), col_w - 110, 36) for item in items]
-            gap = 28
-            block = sum(heights) + gap * (len(items) - 1)
-            iy = top + 118 + max(0, (bottom - 24 - (top + 118) - block) / 2)
+            heights = [para_height(draw, item, font(SANS, 26), col_w - 104, 34) for item in items]
+            room = bottom - 26 - (top + 100) - sum(heights)
+            item_gap = max(20, min(38, room / max(1, len(items) - 1)))
+            iy = top + 100 + max(0, min(26, (room - item_gap * (len(items) - 1)) / 2))
             for item, h in zip(items, heights):
-                mark(draw, x + 30, iy + 2, color)
-                paragraph(draw, (x + 80, iy - 2), item, font(SANS, 27), INK_2, col_w - 110, 36)
-                iy += h + gap
+                mark(draw, x + 26, iy + 1, color)
+                paragraph(draw, (x + 74, iy - 3), item, font(SANS, 26), INK_2, col_w - 104, 34)
+                iy += h + item_gap
 
     if data.get("note"):
-        ny = bottom + 36
-        draw.line([(PAD, ny), (W - PAD, ny)], fill=LINE, width=2)
-        paragraph(draw, (PAD, ny + 26), data["note"], font(SANS, 23), MUTED, W - PAD * 2, 32)
+        note_block(draw, NOTE_Y, data["note"], font(SANS, 23))
 
 
 def slide_bars(img, draw, data: dict, page: str, footer: str) -> None:
     """One bar per body weight, the bar length in wedges, rows spread down the card."""
     frame(draw, page, footer)
-    top = heading(draw, 168, data, 60, 44) + 44
-    bottom = H - 252
+    top = heading(draw, CONTENT_TOP, data, 58, 44) + 34
+    bottom = NOTE_Y - 26
 
     rows = [[cell.strip() for cell in clean(r).split("|")] for r in data.get("rows", [])]
     if not rows:
         return
     peak = max((int(re.sub(r"[^0-9]", "", r[1]) or 1) for r in rows if len(r) > 1), default=1)
 
-    label_w = 306
-    bar_x = PAD + label_w + 18
-    bar_w = W - PAD - 200 - bar_x
+    label_w = 290
+    bar_x = PAD + label_w + 16
+    bar_w = W - PAD - 190 - bar_x
     row_h = (bottom - top) / len(rows)
     for i, row in enumerate(rows):
         y = top + round(row_h * i)
         if i:
-            draw.line([(PAD, y - 14), (W - PAD, y - 14)], fill=LINE, width=2)
+            draw.line([(PAD, y - 12), (W - PAD, y - 12)], fill=LINE, width=2)
         label = row[0]
         value = row[1] if len(row) > 1 else ""
         sub = row[2] if len(row) > 2 else ""
-        draw.text((PAD, y + 22), label, font=font(SANS_MED, 29), fill=INK)
+        draw.text((PAD, y + 20), label, font=font(SANS_MED, 28), fill=INK)
         count = int(re.sub(r"[^0-9]", "", value) or 0)
-        draw.rounded_rectangle([bar_x, y + 28, bar_x + bar_w, y + 64], radius=6, fill=PINE_SOFT)
+        draw.rounded_rectangle([bar_x, y + 24, bar_x + bar_w, y + 58], radius=6, fill=PINE_SOFT)
         filled = max(20, round(bar_w * count / peak)) if peak else 0
-        draw.rounded_rectangle([bar_x, y + 28, bar_x + filled, y + 64], radius=6, fill=PINE)
-        draw.text((W - PAD, y + 24), "%s wedges" % count, font=font(SANS_MED, 27), fill=PINE, anchor="ra")
+        draw.rounded_rectangle([bar_x, y + 24, bar_x + filled, y + 58], radius=6, fill=PINE)
+        draw.text((W - PAD, y + 20), "%s wedges" % count, font=font(SANS_MED, 26), fill=PINE, anchor="ra")
         if sub:
-            draw.text((bar_x, y + 78), sub, font=font(SANS, 22), fill=MUTED)
+            draw.text((bar_x, y + 70), sub, font=font(SANS, 21), fill=MUTED)
 
     if data.get("note"):
-        ny = bottom + 30
-        draw.line([(PAD, ny), (W - PAD, ny)], fill=LINE, width=2)
-        paragraph(draw, (PAD, ny + 26), data["note"], font(SANS, 23), MUTED, W - PAD * 2, 32)
+        note_block(draw, NOTE_Y, data["note"], font(SANS, 23))
 
 
 def slide_steps(img, draw, data: dict, page: str, footer: str) -> None:
     """Numbered steps, spread down the card."""
     frame(draw, page, footer)
-    top = heading(draw, 168, data, 60, 44) + 40
-    bottom = H - 252
+    top = heading(draw, CONTENT_TOP, data, 58, 44) + 52
+    bottom = NOTE_Y - 26
 
     steps = [[cell.strip() for cell in clean(s).split("|")] for s in data.get("steps", [])]
     if not steps:
@@ -316,62 +330,58 @@ def slide_steps(img, draw, data: dict, page: str, footer: str) -> None:
         y = top + round(row_h * (i - 1))
         head = step[0]
         detail = step[1] if len(step) > 1 else ""
-        draw.text((PAD, y - 10), "%02d" % i, font=font(SERIF, 54), fill=CLAY)
-        tx = PAD + 96
-        draw.text((tx, y), head, font=font(SANS_MED, 31), fill=INK)
+        draw.text((PAD, y - 8), "%02d" % i, font=font(SERIF, 48), fill=CLAY)
+        tx = PAD + 90
+        draw.text((tx, y + 2), head, font=font(SANS_MED, 30), fill=INK)
         if detail:
-            paragraph(draw, (tx, y + 46), detail, font(SANS, 24), MUTED, W - tx - PAD, 33)
+            paragraph(draw, (tx, y + 44), detail, font(SANS, 23), MUTED, W - tx - PAD, 31)
         if i < len(steps):
-            draw.line([(tx, y + row_h - 24), (W - PAD, y + row_h - 24)], fill=LINE, width=2)
+            draw.line([(tx, y + row_h - 20), (W - PAD, y + row_h - 20)], fill=LINE, width=2)
 
     if data.get("note"):
-        ny = bottom + 30
-        draw.line([(PAD, ny), (W - PAD, ny)], fill=LINE, width=2)
-        paragraph(draw, (PAD, ny + 26), data["note"], font(SANS_MED, 22), CLAY, W - PAD * 2, 31)
+        note_block(draw, NOTE_Y, data["note"], font(SANS_MED, 22), CLAY)
 
 
 def slide_list(img, draw, data: dict, page: str, footer: str) -> None:
     """Bullets spread down the card, with a tinted aside sitting above the note."""
     frame(draw, page, footer)
-    top = heading(draw, 168, data, 58, 44) + 40
-    note_y = H - 240
+    top = heading(draw, CONTENT_TOP, data, 56, 44) + 44
+    note_y = NOTE_Y
 
-    body_fnt = font(SERIF, 31)
-    label_h = 26 if data.get("aside_label") else 0
-    pad = 38
+    body_fnt = font(SERIF, 29)
+    label_h = 24 if data.get("aside_label") else 0
+    pad = 32
     box_h = 0
-    body_h = 0
     if data.get("aside"):
-        body_h = para_height(draw, data["aside"], body_fnt, W - PAD * 2 - pad * 2, 42)
-        box_h = pad * 2 + label_h + (18 if label_h else 0) + body_h
-    box_bottom = note_y - 44
+        body_h = para_height(draw, data["aside"], body_fnt, W - PAD * 2 - pad * 2, 39)
+        box_h = pad * 2 + label_h + (14 if label_h else 0) + body_h
+    box_bottom = note_y - 40
     box_top = box_bottom - box_h
 
     items = data.get("items", [])
-    item_fnt = font(SANS, 28)
-    widths = W - PAD * 2 - 48
-    heights = [para_height(draw, item, item_fnt, widths, 38) for item in items]
-    limit = (box_top - 40) if data.get("aside") else (note_y - 40)
-    gap = 26
+    item_fnt = font(SANS, 27)
+    widths = W - PAD * 2 - 44
+    heights = [para_height(draw, item, item_fnt, widths, 36) for item in items]
+    limit = (box_top - 34) if data.get("aside") else (note_y - 34)
+    gap = 24
     if len(items) > 1:
-        gap = max(26, min(88, (limit - top - sum(heights)) / (len(items) - 1)))
+        gap = max(24, min(70, (limit - top - sum(heights)) / (len(items) - 1)))
     y = top
     for item, h in zip(items, heights):
-        draw.rectangle([PAD, y + 15, PAD + 26, y + 19], fill=CLAY)
-        paragraph(draw, (PAD + 48, y - 2), item, item_fnt, INK_2, widths, 38)
+        draw.rectangle([PAD, y + 14, PAD + 24, y + 18], fill=CLAY)
+        paragraph(draw, (PAD + 44, y - 2), item, item_fnt, INK_2, widths, 36)
         y += h + gap
 
     if data.get("aside"):
         draw.rounded_rectangle([PAD, box_top, W - PAD, box_bottom], radius=4, fill=PINE_SOFT)
         block_y = box_top + pad
         if data.get("aside_label"):
-            tracked(draw, (PAD + pad, block_y), data["aside_label"].upper(), font(SANS_MED, 19), PINE, 2.6)
-            block_y += label_h + 18
-        paragraph(draw, (PAD + pad, block_y), data["aside"], body_fnt, INK_2, W - PAD * 2 - pad * 2, 42)
+            tracked(draw, (PAD + pad, block_y), data["aside_label"].upper(), font(SANS_MED, 18), PINE, 2.4)
+            block_y += label_h + 14
+        paragraph(draw, (PAD + pad, block_y), data["aside"], body_fnt, INK_2, W - PAD * 2 - pad * 2, 39)
 
     if data.get("note"):
-        draw.line([(PAD, note_y), (W - PAD, note_y)], fill=LINE, width=2)
-        paragraph(draw, (PAD, note_y + 26), data["note"], font(SANS_MED, 22), CLAY, W - PAD * 2, 31)
+        note_block(draw, note_y, data["note"], font(SANS_MED, 21), CLAY)
 
 
 RENDERERS = {
