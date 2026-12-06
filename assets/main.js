@@ -115,6 +115,8 @@
     function paint() {
       index = Math.max(0, Math.min(cards.length - 1, index));
       if (current) current.textContent = String(index + 1);
+      var count = viewer.querySelector(".cards-count");
+      if (count) count.setAttribute("aria-label", "Card " + (index + 1) + " of " + cards.length);
       if (prevBtn) prevBtn.disabled = index === 0;
       if (nextBtn) nextBtn.disabled = index === cards.length - 1;
       var img = cardImage(index);

@@ -1225,7 +1225,7 @@ def cards_block(post: dict) -> str:
           <button class="cards-step" type="button" data-step="-1" aria-label="Previous card" disabled>
             <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M10.5 2.5 5 8l5.5 5.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
           </button>
-          <p class="cards-count" aria-live="polite"><span data-count-current>1</span><span class="cards-count-sep" aria-hidden="true">/</span><span>%d</span></p>
+          <p class="cards-count" aria-live="polite" aria-label="Card 1 of %d"><span data-count-current>1</span><span class="cards-count-sep" aria-hidden="true">/</span><span>%d</span></p>
           <button class="cards-step" type="button" data-step="1" aria-label="Next card">
             <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M5.5 2.5 11 8l-5.5 5.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
           </button>
