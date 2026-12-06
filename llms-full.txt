@@ -56,14 +56,14 @@ The chew does a little mechanical cleaning of the tooth surface. A little. Peel 
 
 The working number from veterinary nutrition guidance, including the WSAVA Global Nutrition Toolkit, is that treats of all kinds stay under about **10% of daily calories**. Everything else on the plate is the complete diet doing its job.
 
-To turn that into apple, start from maintenance calories: resting energy requirement is 70 x body weight in kg^0.75, multiplied by about 1.6 for a neutered adult at ideal weight. A sixteenth of a medium apple - one wedge - is roughly 11 g and 12 kcal.
+To turn that into apple, start from maintenance calories: resting energy requirement is 70 x body weight in kg^0.75, multiplied by about 1.6 for a neutered adult at ideal weight. One wedge - an eighth of a medium apple - is about 23 g and 12 kcal.
 
 | Dog's weight | Daily calories (estimate) | 10% treat budget | Apple that fits, at most | Sensible daily serving |
 | --- | --- | --- | --- | --- |
-| 5 kg / 11 lb | 375 kcal | 37 kcal | 3 wedges (35 g) | 1 wedge, diced |
-| 10 kg / 22 lb | 630 kcal | 63 kcal | 5 wedges (60 g) | 2–3 wedges |
-| 20 kg / 44 lb | 1,060 kcal | 106 kcal | 9 wedges (105 g) | 3–4 wedges |
-| 30 kg / 66 lb | 1,440 kcal | 144 kcal | 12 wedges (135 g) | 4–5 wedges |
+| 5 kg / 11 lb | 375 kcal | 37 kcal | 3 wedges (68 g) | 1 wedge, diced |
+| 10 kg / 22 lb | 630 kcal | 63 kcal | 5 wedges (114 g) | 2–3 wedges |
+| 20 kg / 44 lb | 1,060 kcal | 106 kcal | 9 wedges (205 g) | 3–4 wedges |
+| 30 kg / 66 lb | 1,440 kcal | 144 kcal | 12 wedges (273 g) | 4–5 wedges |
 
 The "at most" column assumes apple is the only treat that dog sees all day, which is rarely true. The last column is what most households actually want: enough pieces to feel like a treat, with room left for the dental chew and the three training rewards that follow.
 
@@ -112,7 +112,7 @@ Print this and put it where the apples live.
 
 - Core, seeds, stem and leaves out. Every time.
 - Under 7 kg: dice to pea size. No round slices, ever.
-- One medium apple is about 95 kcal - a fifth of a small dog's day.
+- One medium apple is about 95 kcal - a quarter of a small dog's day.
 - All treats together stay under 10% of daily calories.
 - Small dog: 3 wedges maximum. Medium: 5. Large: 9–12. Less if there are other treats.
 - No pie, cider, caramel, or sweetened sauce. Check everything for xylitol.
