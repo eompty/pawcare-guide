@@ -352,15 +352,10 @@ section { padding-block: clamp(2.4rem, 5vw, 4rem); }
   line-height: 1.5; margin-bottom: 1.2rem;
 }
 .post-meta {
-  display: flex; flex-wrap: wrap; gap: .3rem .9rem;
+  display: flex; flex-wrap: wrap; gap: .3rem 1.15rem;
   font-size: .8rem; color: var(--muted); letter-spacing: .01em;
 }
 .post-meta span + span::before { content: none; }
-@media (min-width: 640px) {
-  .post-meta span:not(:last-child)::after {
-    content: "·"; margin-left: .9rem; color: var(--line);
-  }
-}
 
 /* TL;DR */
 .tldr {
