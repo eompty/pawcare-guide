@@ -3,7 +3,7 @@
 A small, source-cited dog and cat care site: plain static HTML, generated from Markdown by
 `build.py`, served by GitHub Pages.
 
-Live: https://eompty.github.io/pawcare-guide/
+Live: https://eomblog.com/ (also served at https://eompty.github.io/pawcare-guide/)
 
 ## Adding a post
 

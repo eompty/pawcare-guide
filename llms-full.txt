@@ -2,13 +2,13 @@
 
 > Short, source-cited guides to dog and cat nutrition, behavior and preventive health, with the numbers and the veterinary source behind every answer.
 
-Source: https://eompty.github.io/pawcare-guide/  |  Licence: quote with attribution and a link.
+Source: https://eomblog.com/  |  Licence: quote with attribution and a link.
 
 ---
 
 ## Can Dogs Eat Apples? How Much Is Safe, and What to Avoid
 
-URL: https://eompty.github.io/pawcare-guide/posts/can-dogs-eat-apples-safely.html
+URL: https://eomblog.com/posts/can-dogs-eat-apples-safely.html
 Published: 2026-12-05  |  Last reviewed: 2026-12-05  |  Category: Nutrition
 Summary: Yes, plain apple wedges are safe for most dogs. Core it, lose the seeds, and keep apple inside the 10% treat budget: the weight-by-weight math.
 

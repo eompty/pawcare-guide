@@ -48,4 +48,4 @@ Allow: /
 User-agent: Googlebot
 Allow: /
 
-Sitemap: https://eompty.github.io/pawcare-guide/sitemap.xml
+Sitemap: https://eomblog.com/sitemap.xml
