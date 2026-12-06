@@ -1567,8 +1567,9 @@ def build_llms(posts: list[dict]) -> str:
         "",
         "> %s" % SITE["description"],
         "",
-        "%s is a static, ad-light reference site for dog and cat owners. Each guide"
-        % SITE["name"],
+        "%s is a static, ad-light reference site for dog and cat owners, published by %s"
+        " at %s. Each guide" % (SITE["name"], SITE.get("publisher", "EomBlog"),
+                                SITE.get("base_url", "https://eomblog.com")),
         "opens with a three-line answer, gives measurable amounts and a table, names the",
         "veterinary source for every claim (ASPCA Animal Poison Control, AVMA, Merck",
         "Veterinary Manual, WSAVA, USDA FoodData Central) and carries published and",
