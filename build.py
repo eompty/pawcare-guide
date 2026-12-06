@@ -599,6 +599,84 @@ def parse_front_matter(text: str) -> tuple[dict, str]:
     return meta, "\n".join(parts[end + 1:])
 
 
+def parse_carousel(text: str) -> list[dict]:
+    """Read the `carousel:` block of the front matter into a list of slide dicts.
+
+    The front-matter reader above is deliberately flat, so the nested block gets its own
+    small parser: a list of maps, where a value is either a string or a list of strings.
+
+        carousel:
+          - kind: split
+            left:
+              - Flesh
+              - Skin
+    """
+    lines = text.split("\n")
+    start = None
+    for i, line in enumerate(lines[:200]):
+        if re.match(r"^carousel:\s*$", line):
+            start = i
+            break
+    if start is None:
+        return []
+
+    slides: list[dict] = []
+    current: dict | None = None
+    list_key: str | None = None
+    for line in lines[start + 1:]:
+        if line.strip() == "---" or (line and not line.startswith((" ", "\t"))):
+            break
+        if not line.strip():
+            continue
+        indent = len(line) - len(line.lstrip())
+        body = line.strip()
+        if body.startswith("- "):
+            body = body[2:].strip()
+            m = re.match(r"^([A-Za-z_][\w-]*):\s*(.*)$", body)
+            if indent <= 2 and m:
+                current = {}
+                slides.append(current)
+                list_key = None
+                key, val = m.group(1), m.group(2)
+                if val:
+                    current[key] = _fm_value(val)
+                else:
+                    current[key] = []
+                    list_key = key
+                continue
+            if current is not None and list_key:
+                current[list_key].append(_fm_value(body))
+            continue
+        m = re.match(r"^([A-Za-z_][\w-]*):\s*(.*)$", body)
+        if m and current is not None:
+            key, val = m.group(1), m.group(2)
+            if val:
+                current[key] = _fm_value(val)
+                list_key = None
+            else:
+                current[key] = []
+                list_key = key
+    return slides
+
+
+def _fm_value(val: str) -> str:
+    val = val.strip()
+    if len(val) >= 2 and val[0] == val[-1] and val[0] in "\"'":
+        val = val[1:-1]
+    return val
+
+
+def load_carousel(path: Path) -> tuple[list[dict], dict]:
+    """Slides plus the two flat heading fields, read straight from the file."""
+    text = path.read_text(encoding="utf-8")
+    head = text.split("\n---", 1)[0]
+    meta, _ = parse_front_matter(text)
+    return parse_carousel(head), {
+        "title": meta.get("carousel_title", "The guide, on five cards"),
+        "deck": meta.get("carousel_deck", ""),
+    }
+
+
 # --------------------------------------------------------------------------
 # content loading
 # --------------------------------------------------------------------------
@@ -644,6 +722,8 @@ def load_posts() -> list[dict]:
             body_without_faq = body[: faq_match.start()] + body[faq_match.end():]
         rendered = md_to_html(body_without_faq)
 
+        carousel_slides, carousel_head = load_carousel(path)
+
         toc = [
             (m.group(1), strip_tags(m.group(2)))
             for m in re.finditer(r'<h2 id="([^"]+)">(.*?)</h2>', rendered)
@@ -679,6 +759,8 @@ def load_posts() -> list[dict]:
                 "og_hook": meta.get("og_hook", ""),
                 "og_deck": meta.get("og_deck", ""),
                 "hero_credit": meta.get("hero_credit", ""),
+                "carousel": carousel_slides,
+                "carousel_head": carousel_head,
             }
         )
     posts.sort(key=lambda p: p["date"], reverse=True)
@@ -1088,6 +1170,89 @@ def build_index(posts: list[dict]) -> str:
     )
 
 
+def cards_block(post: dict) -> str:
+    """The end-of-guide summary carousel: the cards, the viewer, the save and share bar."""
+    slides = post.get("carousel") or []
+    if not slides:
+        return ""
+    prefix = "../"
+    n = len(slides)
+    head = post.get("carousel_head") or {}
+    title = head.get("title") or "The guide, on %d cards" % n
+    deck = head.get("deck") or ""
+    canonical = url("posts/%s.html" % post["slug"])
+    share_text = post.get("og_hook") or post["title"]
+
+    figures = []
+    for i, slide in enumerate(slides, 1):
+        base = prefix + "assets/carousel/%s/slide-%d" % (post["slug"], i)
+        alt = slide.get("alt") or "%s - summary card %d of %d from %s" % (
+            slide.get("title", post["title"]), i, n, post["title"])
+        figures.append(
+            """
+          <figure class="card" role="group" aria-roledescription="slide" aria-label="%d of %d" data-card>
+            <picture>
+              <source type="image/webp" srcset="%s.webp">
+              <img src="%s.jpg" width="1080" height="1350" alt="%s" loading="lazy" decoding="async">
+            </picture>
+          </figure>"""
+            % (i, n, base, base, esc(alt))
+        )
+
+    save_name = "pawcare-%s-card-1.jpg" % post["slug"]
+    x_url = "https://twitter.com/intent/tweet?url=%s&text=%s" % (
+        urllib.parse.quote(canonical, safe=""),
+        urllib.parse.quote(share_text, safe=""),
+    )
+    pin_url = "https://pinterest.com/pin/create/button/?url=%s&media=%s&description=%s" % (
+        urllib.parse.quote(canonical, safe=""),
+        urllib.parse.quote(url("assets/carousel/%s/slide-1.jpg" % post["slug"]), safe=""),
+        urllib.parse.quote(share_text, safe=""),
+    )
+
+    return """
+    <section class="post-cards" id="summary-cards" aria-labelledby="cards-title">
+      <header class="cards-head">
+        <p class="cards-kicker">Save &amp; share</p>
+        <h2 id="cards-title">%s</h2>
+        %s
+      </header>
+      <div class="cards" data-carousel data-count="%d">
+        <div class="cards-track" data-track role="group" aria-roledescription="carousel"
+             aria-label="Summary cards for this guide" tabindex="0">%s
+        </div>
+        <div class="cards-bar">
+          <button class="cards-step" type="button" data-step="-1" aria-label="Previous card" disabled>
+            <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M10.5 2.5 5 8l5.5 5.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <p class="cards-count" aria-live="polite"><span data-count-current>1</span><span class="cards-count-sep" aria-hidden="true">/</span><span>%d</span></p>
+          <button class="cards-step" type="button" data-step="1" aria-label="Next card">
+            <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M5.5 2.5 11 8l-5.5 5.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+        </div>
+        <div class="cards-actions">
+          <a class="cards-action cards-action--primary" data-save href="%sassets/carousel/%s/slide-1.jpg" download="%s">Save card</a>
+          <button class="cards-action" type="button" data-share>Share</button>
+          <a class="cards-action" data-x href="%s" rel="noopener" target="_blank">X</a>
+          <a class="cards-action" data-pin href="%s" rel="noopener" target="_blank">Pinterest</a>
+          <button class="cards-action" type="button" data-copy>Copy link</button>
+        </div>
+        <p class="cards-toast" data-toast role="status" aria-live="polite"></p>
+      </div>
+    </section>""" % (
+        esc(title),
+        ('<p class="cards-deck">%s</p>' % inline(deck)) if deck else "",
+        n,
+        "".join(figures),
+        n,
+        prefix,
+        post["slug"],
+        save_name,
+        esc(x_url),
+        esc(pin_url),
+    )
+
+
 def build_post(post: dict) -> str:
     global _PREFIX
     _PREFIX = "../"
@@ -1248,6 +1413,8 @@ def build_post(post: dict) -> str:
         {post['html']}
       </div>
     </div>
+
+    {cards_block(post)}
 
     <section class="post-faq" aria-labelledby="faq-title">
       <h2 id="faq-title">Frequently asked questions</h2>
@@ -1942,6 +2109,21 @@ def make_og_cards(posts: list[dict]) -> None:
 def main() -> None:
     posts = load_posts()
     make_og_cards(posts)
+
+    # Summary cards: the 4:5 images at the end of every guide, drawn from the same
+    # front matter the page is built from.
+    cards_made = {}
+    try:
+        sys.path.insert(0, str(ROOT / "tools"))
+        import carousel as carousel_mod  # noqa: E402  (needs Pillow)
+
+        cards_made = carousel_mod.make_all(posts, HOST + PATH_PREFIX)
+        if cards_made:
+            print("  Summary cards: %s" % ", ".join(
+                "assets/carousel/%s (%d)" % (slug, count) for slug, count in cards_made.items()))
+    except Exception as exc:  # noqa: BLE001 - Pillow missing or a bad slide must not stop the site
+        print("  (Summary cards skipped: %s)" % exc)
+
     # rebuild post pages once og_image paths are known
     (ROOT / "index.html").write_text(build_index(posts), encoding="utf-8")
     (ROOT / "about.html").write_text(build_about(posts), encoding="utf-8")
@@ -2005,6 +2187,27 @@ def main() -> None:
                 "%s: %d infographic(s); every guide needs at least 2 figures in the body"
                 % (post["slug"], post["infographics"])
             )
+        slides = post.get("carousel") or []
+        if not slides:
+            problems.append(
+                "%s: no summary carousel; every guide ends with 4-5 saved-and-shared cards"
+                % post["slug"]
+            )
+        elif not 4 <= len(slides) <= 5:
+            problems.append(
+                "%s: %d summary card(s); the standard is 4 or 5" % (post["slug"], len(slides))
+            )
+        else:
+            for i, slide in enumerate(slides, 1):
+                if not slide.get("alt"):
+                    problems.append(
+                        "%s: summary card %d has no alt text" % (post["slug"], i)
+                    )
+                if not (ROOT / "assets" / "carousel" / post["slug"] / ("slide-%d.jpg" % i)).exists():
+                    problems.append(
+                        "%s: summary card %d was not rendered (is Pillow installed?)"
+                        % (post["slug"], i)
+                    )
     for item in problems:
         print("  WARNING " + item)
     if problems and "--strict" in sys.argv:

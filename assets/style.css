@@ -737,6 +737,106 @@ tbody td:first-child { font-weight: 500; color: var(--ink); }
 }
 .share a:hover { color: var(--brand); border-color: var(--brand); }
 
+/* --- summary cards (the end of every guide) --------------------------- */
+
+.post-cards {
+  margin-top: 3.2rem; padding-top: 1.6rem;
+  border-top: 1px solid var(--ink); max-width: 34rem;
+}
+.cards-head { margin-bottom: 1.2rem; }
+.cards-kicker {
+  font-size: .68rem; letter-spacing: .18em; text-transform: uppercase;
+  font-weight: 600; color: var(--brand); margin-bottom: .6rem;
+}
+.cards-head h2 {
+  font-size: clamp(1.35rem, 1.15rem + .8vw, 1.72rem);
+  letter-spacing: -.025em; margin-bottom: .55rem;
+}
+.cards-deck { font-size: .92rem; color: var(--ink-2); line-height: 1.55; }
+
+.cards { position: relative; }
+.cards-track {
+  position: relative;
+  display: flex; gap: .85rem;
+  overflow-x: auto; overflow-y: hidden;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  scrollbar-width: none; -ms-overflow-style: none;
+  overscroll-behavior-x: contain;
+  padding-bottom: .15rem;
+}
+.cards-track::-webkit-scrollbar { display: none; }
+.card {
+  flex: 0 0 100%; min-width: 0; margin: 0;
+  scroll-snap-align: center; scroll-snap-stop: always;
+}
+.card picture { display: block; }
+.card img {
+  display: block; width: 100%; height: auto; aspect-ratio: 4 / 5;
+  object-fit: cover; border: 1px solid var(--line); border-radius: var(--radius);
+  background: var(--paper-2);
+}
+
+.cards-bar {
+  display: flex; align-items: center; justify-content: center;
+  gap: .85rem; margin-top: .85rem;
+}
+.cards-step {
+  width: 2.75rem; height: 2.75rem; padding: 0;
+  display: grid; place-items: center; cursor: pointer;
+  border: 1px solid var(--line); border-radius: 50%;
+  background: var(--surface); color: var(--ink-2);
+}
+.cards-step svg { width: 1rem; height: 1rem; display: block; }
+.cards-step:hover:not(:disabled) { border-color: var(--brand); color: var(--brand); }
+.cards-step:disabled { opacity: .32; cursor: default; }
+.cards-count {
+  display: flex; gap: .4rem; margin: 0;
+  font-size: .74rem; letter-spacing: .12em; color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+.cards-count [data-count-current] { color: var(--ink); font-weight: 600; }
+.cards-count-sep { color: var(--muted); opacity: .55; }
+
+.cards-actions { display: flex; flex-wrap: wrap; gap: .45rem; margin-top: .9rem; }
+.cards-action {
+  font: inherit; font-size: .74rem; letter-spacing: .04em;
+  display: inline-flex; align-items: center; justify-content: center;
+  padding: .45rem .85rem; border-radius: 999px; cursor: pointer;
+  border: 1px solid var(--line); background: var(--surface); color: var(--ink-2);
+  text-decoration: none;
+}
+.cards-action:hover { border-color: var(--brand); color: var(--brand); }
+.cards-action--primary {
+  background: var(--brand); border-color: var(--brand); color: var(--paper);
+}
+.cards-action--primary:hover { background: var(--brand-ink); border-color: var(--brand-ink); color: var(--paper); }
+.cards-action:focus-visible, .cards-step:focus-visible, .cards-track:focus-visible {
+  outline: 2px solid var(--brand); outline-offset: 2px;
+}
+.cards-toast {
+  min-height: 1.3rem; margin: .55rem 0 0;
+  font-size: .76rem; color: var(--brand);
+  opacity: 0; transition: opacity .18s ease;
+}
+.cards-toast.is-on { opacity: 1; }
+
+@media (min-width: 1000px) {
+  /* line the cards up with the article text, not with the sticky contents list */
+  .post-cards { margin-left: calc(11.5rem + 3rem); }
+}
+
+@media (max-width: 480px) {
+  .cards-actions {
+    display: grid; grid-template-columns: 1fr 1fr; gap: .45rem;
+  }
+  .cards-action--primary { grid-column: 1 / -1; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cards-track { scroll-behavior: auto; }
+}
+
 /* --- static pages ------------------------------------------------------ */
 
 .page-wrap { max-width: 46rem; padding-block: clamp(2rem, 4vw, 3.2rem) 4rem; }
@@ -832,6 +932,9 @@ tbody td:first-child { font-weight: 500; color: var(--ink); }
 
 @media print {
   .site-head, .site-foot, .toc, .theme-toggle, .hero-cta, .chips, .share { display: none; }
+  .cards-bar, .cards-actions, .cards-toast { display: none; }
+  .cards-track { display: grid; grid-template-columns: 1fr 1fr; gap: .5rem; overflow: visible; }
+  .card { flex: none; }
   body { background: #fff; color: #000; font-size: 11pt; }
   .post-body { display: block; }
   .prose { max-width: none; }

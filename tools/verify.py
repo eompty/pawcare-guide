@@ -72,6 +72,32 @@ class LinkCollector(HTMLParser):
             self.title += data
 
 
+def jpeg_size(path: Path):
+    """Width and height straight from the JPEG header, so verify stays dependency-free."""
+    try:
+        data = path.read_bytes()
+    except OSError:
+        return None
+    i = 2
+    while i + 9 < len(data):
+        if data[i] != 0xFF:
+            i += 1
+            continue
+        marker = data[i + 1]
+        if marker in (0xC0, 0xC1, 0xC2, 0xC3, 0xC5, 0xC6, 0xC7, 0xC9, 0xCA, 0xCB, 0xCD, 0xCE, 0xCF):
+            height = int.from_bytes(data[i + 5:i + 7], "big")
+            width = int.from_bytes(data[i + 7:i + 9], "big")
+            return width, height
+        if marker in (0xD8, 0xD9) or 0xD0 <= marker <= 0xD7 or marker == 0x01:
+            i += 2
+            continue
+        length = int.from_bytes(data[i + 2:i + 4], "big")
+        if length < 2:
+            return None
+        i += 2 + length
+    return None
+
+
 def local_target(page: str, href: str) -> Path | None:
     if href.startswith(("http://", "https://", "mailto:", "tel:", "#", "prompt:")):
         return None
@@ -164,6 +190,22 @@ def main() -> int:
             # US-first units: never a metric-first pair such as "10 kg / 22 lb"
             check(" kg / " not in text, f"{page}: units lead with lb, oz, cups, °F",
                   "metric-first unit pair found")
+            # the summary carousel at the end of the guide: 4-5 cards, a save and
+            # share bar, and the images actually on disk at 1080 x 1350
+            check('class="post-cards"' in text, f"{page}: summary carousel")
+            cards = re.findall(r'<figure class="card"', text)
+            check(4 <= len(cards) <= 5, f"{page}: 4-5 summary cards", str(len(cards)))
+            for marker in ("data-save", "data-share", "data-copy", "data-pin", "data-count-current"):
+                check(marker in text, f"{page}: carousel has {marker}")
+            slug = page[len("posts/"):-len(".html")]
+            for i in range(1, len(cards) + 1):
+                jpg = ROOT / "assets" / "carousel" / slug / ("slide-%d.jpg" % i)
+                webp = ROOT / "assets" / "carousel" / slug / ("slide-%d.webp" % i)
+                check(jpg.exists(), f"{page}: card image {i} (jpg)")
+                check(webp.exists(), f"{page}: card image {i} (webp)")
+                if jpg.exists():
+                    check(jpeg_size(jpg) == (1080, 1350), f"{page}: card {i} is 1080x1350",
+                          str(jpeg_size(jpg)))
 
         # every image carries alt text and an intrinsic box, so nothing jumps or goes unnamed
         for tag in re.findall(r"<img\b[^>]*>", text):

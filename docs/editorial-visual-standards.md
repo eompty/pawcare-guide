@@ -14,10 +14,15 @@ the visuals are part of the editorial standard, not decoration.
 3. **At least two infographics** in the body — a diagram, a chart, a table-as-graphic, a step
    strip. Aim for three or four. Prose that explains a number and no picture that shows it is
    half a guide.
-4. **Alt text for every image**, and a caption that adds something the alt does not.
-5. `python3 build.py --strict` fails the build when the photo or figure floor is not met.
+4. **A summary carousel of 4 or 5 cards** at the end of the body, before the FAQ, with a
+   save-and-share bar. It is the part of the guide that leaves the page: it gets screenshotted,
+   saved and posted, so it is written and drawn to the same standard as the article.
+5. **Alt text for every image**, and a caption that adds something the alt does not.
+6. `python3 build.py --strict` fails the build when the photo or figure floor is not met, or when
+   the summary carousel is missing, out of range, or missing alt text.
    `tools/verify.py` fails when an `<img>` has no alt text or no intrinsic `width`/`height`,
-   when a post has fewer than three photos, or fewer than two infographics.
+   when a post has fewer than three photos, or fewer than two infographics, when the carousel is
+   absent or has the wrong number of cards, or when a card image is missing or is not 1080 x 1350.
 
 ## Units: the United States first
 
@@ -80,6 +85,67 @@ Figures are HTML partials in `assets/figures/<name>.html`, pulled into a guide w
 - Keep diagrams readable at 360 px: two columns at most, body text no smaller than 12 px at
   that width, no text under 10 px ever.
 
+## Summary cards (the end of every guide)
+
+Every guide closes with a 4 or 5 card version of itself: the same answers, sized for a phone
+screen, saved as images. `build.py` draws them from the `carousel:` block in the front matter,
+so the cards cannot drift away from the words on the page.
+
+```yaml
+carousel_title: The guide, on five cards
+carousel_deck: The short version, sized for a phone screen. Swipe through it, then save the card you need.
+carousel:
+  - kind: hook
+    kicker: The 10-second answer
+    title: Can dogs eat apples?
+    lead: One or two sentences of the answer, in the guide's own words.
+    note: Five cards - safe parts, portions, prep, what to skip
+    photo: assets/src/apple-hero.jpg
+    alt: What the picture shows, for screen readers
+  - kind: split          # two tinted panels: what is safe, what is not
+    kicker: Safe vs danger
+    title: In the bowl, or in the bin
+    left_label: Safe
+    left:
+      - Flesh, peeled or unpeeled
+    right_label: Danger
+    right:
+      - Seeds - a cyanide compound
+  - kind: bars           # label | value | sub-line
+    rows:
+      - "22 lb (10 kg) | 5 | Typical serving: 2-3 wedges"
+  - kind: steps          # Title | one-line detail
+    steps:
+      - "Wash | Rub the skin under running water."
+  - kind: list           # bullets, with an optional aside_label / aside block
+    items:
+      - Applesauce - a small spoon, rarely, and check the label
+    aside_label: Cats
+    aside: One pea-sized piece, and usually they walk away.
+    note: The one thing worth an emergency call.
+```
+
+- **Shape:** 1080 x 1350 (4:5), JPEG quality 86 plus a WebP, written to
+  `assets/carousel/<slug>/slide-1.jpg ... slide-5.webp`. The JPEG is what a reader saves and
+  what Pinterest and X take; the WebP is what the page loads. The same files are the OSMU set
+  for an X thread, a Pinterest idea pin or an Instagram carousel.
+- **Brand bar:** every card carries the arch mark, `PAWCARE GUIDE` and `eomblog.com` on a cream
+  bar at the top, and `eomblog.com/posts/<slug>.html` (or `Save & share - eomblog.com` on the
+  last card) with the page number at the foot. Palette: linen `#f6f2ea`, pine `#22412f`,
+  clay `#a8452c`, Fraunces for titles, Inter for everything else.
+- **Content:** the five cards are the hook (the answer in one line), safe vs danger, amounts by
+  body weight in US units first, the preparation steps, and what to skip plus the other species.
+  Every number on a card must match the body text and its source; a card never introduces a
+  claim the article does not make.
+- **Alt text on every slide** (`alt:`), because the card is an `<img>` in the page.
+- **The viewer:** a scroll-snap carousel (one card at a time, arrows plus a `1 / 5` counter,
+  keyboard arrows, dark mode, no horizontal page overflow at 375 px) and a bar under it:
+  `Save card` (downloads the current JPEG), `Share` (the native share sheet with the image
+  where the browser can take a file, the link where it cannot), `X`, `Pinterest` (with the
+  current card as the media) and `Copy link` (with a copied confirmation).
+- **No JavaScript, still readable:** without `main.js` the cards scroll horizontally and the save
+  link still points at the first card.
+
 ## Share cards
 
 `build.py` draws two cards per guide from the hero photo:
@@ -102,6 +168,8 @@ clickbait, no invented numbers, and the headline must be one that the guide actu
 
 - [ ] Hero image present, alt text written, caption says something.
 - [ ] Three or more photographs in total (hero included), and two or more infographics.
+- [ ] Summary carousel present: 4 or 5 cards, every number matching the body text, `alt` on
+      every card, and the save/share bar under the viewer.
 - [ ] Every number in a figure matches the body text and the linked source.
 - [ ] Units are US-first (`lb`, `oz`, `cups`, `°F`) with the metric in parentheses; nutrient
       masses stay in `g`/`mg`.

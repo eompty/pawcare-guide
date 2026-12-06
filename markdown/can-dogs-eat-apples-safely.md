@@ -13,6 +13,65 @@ hero_caption: A cored apple, cut into wedges. The core and the seeds are on the 
 hero_credit: Illustration: PawCare Guide
 og_hook: Can dogs eat apples?
 og_deck: Cored, in wedges, inside the 10% treat budget. Here is the weight-by-weight math.
+carousel_title: The guide, on five cards
+carousel_deck: The short version, sized for a phone screen. Swipe through it, then save the card you need - the answer, the safe parts, the portion, the prep and what to skip.
+carousel:
+  - kind: hook
+    kicker: The 10-second answer
+    title: Can dogs eat apples?
+    lead: Yes - the flesh and skin of a washed apple are safe for most dogs. Core it, lose the seeds, and keep it inside the 10% treat budget.
+    note: Five cards - safe parts, portions, prep, what to skip
+    photo: assets/src/apple-hero.jpg
+    alt: A cored apple cut into thin wedges on linen, with the core, stem and a few seeds kept aside on a small dish.
+  - kind: split
+    kicker: Safe vs danger
+    title: In the bowl, or in the bin
+    left_label: Safe
+    left:
+      - Flesh, peeled or unpeeled
+      - Washed skin, plain, no sugar
+      - Frozen wedges, on a hot day
+      - Pea-size dice for small dogs
+    right_label: Danger
+    right:
+      - Seeds - a cyanide compound
+      - Core - choking and blockage
+      - Stem and leaves
+      - Juice, cider, pie, sweetened sauce
+    alt: A two-column card: safe are the flesh, washed skin and pea-size dice; bin the seeds, core, stem and leaves, and every processed apple product.
+    note: "Danger here means choking, blockage or cyanide - not a small upset stomach."
+  - kind: bars
+    kicker: By body weight
+    title: How much apple, by the scale
+    rows:
+      - "11 lb (5 kg) | 3 | Typical serving: 1 wedge, diced"
+      - "22 lb (10 kg) | 5 | Typical serving: 2-3 wedges"
+      - "44 lb (20 kg) | 9 | Typical serving: 3-4 wedges"
+      - "66 lb (30 kg) | 12 | Typical serving: 4-5 wedges"
+    alt: A bar chart of the apple a dog can have: 3 wedges at 11 lb, 5 at 22 lb, 9 at 44 lb and 12 at 66 lb.
+    note: A wedge is about an eighth of a medium apple, 12 kcal. All treats together stay under 10% of daily calories.
+  - kind: steps
+    kicker: Four-step prep
+    title: Wash, core, dice, serve
+    steps:
+      - "Wash | Rub the skin under running water, the way you would for yourself."
+      - "Core and de-seed | Core, stem, leaves and every seed out. Every time."
+      - "Dice small | Wedges for a retriever, pea-size cubes for a terrier. Nothing round."
+      - "Serve plain | No sugar, no cinnamon, no xylitol. Frozen wedges work too."
+    alt: Four numbered preparation steps: wash the apple, core and de-seed it, dice it to the size of the mouth, and serve it plain.
+    note: Under 15 lb (7 kg) or flat-faced? Pea size, always.
+  - kind: list
+    kicker: What to skip
+    title: Four ways an apple stops being a treat
+    items:
+      - Applesauce - a small spoon, rarely, and check the label
+      - Juice and cider - sugar without the fibre
+      - Pie, crumble, caramel apples - fat, sugar, raisins, nutmeg
+      - Sweetened dried apple - added sugar and sulphites
+    aside_label: Cats
+    aside: A cat can have one pea-sized piece of plain apple, and will usually walk away from it. Never a whole apple, and never anything with xylitol.
+    alt: Four ways an apple stops being a treat - sauce, juice, pie and sweetened dried apple - and a note that cats need one pea-sized piece at most.
+    note: Xylitol is the real emergency. Read every label, and call the vet if you see tremors or collapse.
 tldr:
   - Yes, the flesh and skin of a washed apple are safe for most dogs, and apples appear on the ASPCA's non-toxic side of the fence once the seeds and core are gone.
   - Cut out the core, stem, leaves and every seed. Seeds carry a cyanogenic compound, but the core is what actually causes trouble - it is a choking and blockage shape.

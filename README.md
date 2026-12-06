@@ -24,6 +24,11 @@ and food weight lead in US units (`lb`, `oz`) with the metric in parentheses. Th
 directives and the image pipeline are in
 [docs/editorial-visual-standards.md](docs/editorial-visual-standards.md).
 
+Every guide also ends with a summary carousel: 4 or 5 cards at 1080 x 1350, drawn from the
+`carousel:` block in the front matter by `tools/carousel.py`, with a save-and-share bar under
+the viewer. The cards are in `assets/carousel/<slug>/` as JPEG and WebP and double as the OSMU
+set for X, Pinterest and Instagram.
+
 ```text
 ::: photo  | assets/src/<file>.jpg | alt text | caption | credit
 ::: figure | <name in assets/figures/ | title | deck | caption
@@ -52,6 +57,15 @@ hero_caption: One line under the plate
 hero_credit: Illustration: PawCare Guide
 og_hook: The question the guide answers
 og_deck: The promise of the answer, in one line
+carousel_title: The guide, on five cards
+carousel_deck: One line about what the cards are for.
+carousel:
+  - kind: hook
+    kicker: The 10-second answer
+    title: The question, as a card
+    lead: The answer in one or two sentences.
+    photo: assets/src/apple-hero.jpg
+    alt: What the card's picture shows
 tldr:
   - First of the three lines in the summary box.
   - Second.
@@ -91,8 +105,10 @@ ticked once the certificate is issued.
 ## Layout of the repo
 
 ```text
-build.py              static site generator (Pillow optional: OG cards and image resizes)
+build.py              static site generator (Pillow optional: OG cards, image resizes, summary cards)
+tools/carousel.py     draws the 4:5 summary cards at the end of every guide
 assets/src/           master photos (1600 px, JPEG q88)
+assets/carousel/      generated summary cards, 1080x1350 JPEG + WebP, one folder per guide
 assets/img/           generated 480/960/1600 WebP + JPEG variants
 assets/figures/       figure partials, inlined into guides by the ::: figure directive
 docs/                 editorial and visual standards
