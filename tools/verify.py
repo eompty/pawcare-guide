@@ -151,6 +151,16 @@ def main() -> int:
             check(re.search(r"<time datetime=\"\d{4}-\d{2}-\d{2}\"", text) is not None,
                   f"{page}: published date markup")
             check("<table" in text, f"{page}: data table")
+            check('class="post-hero"' in text, f"{page}: hero image")
+            figures = re.findall(r'<figure class="figure[^"]*" id="(figure-\d+)"', text)
+            check(len(figures) >= 2, f"{page}: at least 2 figures", str(figures))
+            check(len(figures) == len(set(figures)), f"{page}: figure ids unique", str(figures))
+
+        # every image carries alt text and an intrinsic box, so nothing jumps or goes unnamed
+        for tag in re.findall(r"<img\b[^>]*>", text):
+            check(" alt=" in tag, f"{page}: img has alt")
+            if "width=" in tag or "loading=" in tag:
+                check(" width=" in tag and " height=" in tag, f"{page}: img has width/height", tag[:80])
 
     # machine-readable files
     robots = (ROOT / "robots.txt").read_text(encoding="utf-8")

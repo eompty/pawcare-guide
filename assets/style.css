@@ -727,6 +727,8 @@ tbody td:first-child { font-weight: 500; color: var(--ink); }
 
 /* --- contact form ------------------------------------------------------ */
 
+.page-contact .page-wrap { max-width: 58rem; }
+
 .contact-grid { display: grid; gap: 2.4rem; margin-top: 2rem; }
 @media (min-width: 880px) {
   .contact-grid { grid-template-columns: 1fr .82fr; gap: 3.4rem; align-items: start; }
@@ -839,8 +841,8 @@ tbody td:first-child { font-weight: 500; color: var(--ink); }
 .budget-note { font-size: .86rem; color: var(--ink-2); margin: .3rem 0 0; max-width: 46ch; }
 
 .wedges { display: flex; gap: .2rem; align-items: flex-end; flex-wrap: wrap; margin-top: .4rem; }
-.wedge { position: relative; display: grid; place-items: center; width: 3.1rem; }
-.wedge svg { width: 1.6rem; height: 1.6rem; color: var(--brand); }
+.wedge { position: relative; display: grid; place-items: center; width: 3.4rem; }
+.wedge svg { width: 2rem; height: 2rem; color: var(--brand); }
 .wedge--cut svg { color: var(--clay); }
 .wedge em {
   font-style: normal; font-size: .62rem; color: var(--muted);

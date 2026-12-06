@@ -12,6 +12,15 @@ PawCare Guide is a static website. There are no accounts, no sign-up forms, no c
 
 One thing: your colour-theme choice. If you switch the site to dark or light mode, the preference is saved in your browser's local storage under the key `pcg-theme`. It stays on your device, it is never sent anywhere, and clearing your browser data removes it.
 
+## The contact form
+
+The [contact page](contact.html) sends four things: your name, your email address, the topic you
+pick and your message. There is no account and no newsletter, and no email address is displayed
+on the page for a crawler to collect. The form is delivered by [FormSubmit](https://formsubmit.co),
+a form-to-email service, which sees the message in order to pass it on and handles it under its
+own privacy policy. PawCare Guide keeps no copy of it beyond the email itself, and you can ask
+for that email to be deleted like any other.
+
 ## What the hosting provider sees
 
 The site is served by GitHub Pages. Like any web server, GitHub receives the technical request data needed to deliver a page - IP address, browser type, the page requested, the time - and handles it under [GitHub's privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement). PawCare Guide does not run its own analytics, does not set tracking cookies, and cannot see who read which page.

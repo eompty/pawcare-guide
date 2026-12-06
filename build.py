@@ -815,25 +815,6 @@ def jsonld(data: dict | list) -> str:
 # --------------------------------------------------------------------------
 
 
-def card(post: dict) -> str:
-    excerpt = post["tldr"][0] if post["tldr"] else post["description"]
-    return """
-    <article class="card" data-category="{{cat}}">
-      <a class="card-link" href="posts/{{slug}}.html">
-        <span class="card-kicker">{{cat}}</span>
-        <h3 class="card-title">{{title}}</h3>
-        <p class="card-excerpt">{{excerpt}}</p>
-        <span class="card-meta">{{read}} min read &middot; {{date}}</span>
-      </a>
-    </article>""".replace("{{cat}}", esc(post["category"])).replace(
-        "{{slug}}", post["slug"]
-    ).replace("{{title}}", esc(post["title"])).replace(
-        "{{excerpt}}", esc(excerpt)
-    ).replace("{{read}}", esc(post["reading"] or "5")).replace(
-        "{{date}}", human_date(post["date"])
-    )
-
-
 def guide_row(post: dict, index: int) -> str:
     """One line of the editorial index: number, title, summary, meta, plate."""
     thumb = ""
@@ -1941,7 +1922,25 @@ def main() -> None:
         if f.name not in known:
             f.unlink()
 
-    print("Built %d page(s): index, about, 404, %d post(s), sitemap, rss, llms"
+    # The visual floor every guide has to clear: a hook image and two figures.
+    problems = []
+    for post in posts:
+        if not post["hero_image"]:
+            problems.append("%s: no hero_image (every guide needs a hook image)" % post["slug"])
+        elif not post["image_alt"]:
+            problems.append("%s: hero_image without image_alt" % post["slug"])
+        if post["figures"] < 2:
+            problems.append(
+                "%s: %d figure(s); every guide needs at least 2 infographics or photos"
+                % (post["slug"], post["figures"])
+            )
+    for item in problems:
+        print("  WARNING " + item)
+    if problems and "--strict" in sys.argv:
+        print("  (strict mode: failing the build on the warnings above)")
+        sys.exit(1)
+
+    print("Built %d page(s): index, about, contact, 404, %d post(s), sitemap, rss, llms"
           % (3, len(posts)))
 
     if "--serve" in sys.argv:

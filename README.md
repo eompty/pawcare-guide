@@ -16,6 +16,22 @@ Live: https://eomblog.com/ (also served at https://eompty.github.io/pawcare-guid
 `assets/og/` (needs Pillow; without it the site still builds and falls back to the default
 card).
 
+## Visuals
+
+Every guide carries one hook image and at least two figures in the body; `python3 build.py
+--strict` fails the build without them. The rules, the directives and the image pipeline are in
+[docs/editorial-visual-standards.md](docs/editorial-visual-standards.md).
+
+```text
+::: photo  | assets/src/<file>.jpg | alt text | caption | credit
+::: figure | <name in assets/figures/ | title | deck | caption
+```
+
+Photos are resized to 480/960/1600 px in WebP and JPEG under `assets/img/` at build time, and
+the Open Graph and Pinterest cards in `assets/og/` are drawn from the hero photo. Masters live
+in `assets/src/`; figure partials (inline SVG or HTML, themed by `assets/style.css`) live in
+`assets/figures/`.
+
 ## Front matter
 
 ```yaml
@@ -28,7 +44,12 @@ updated: 2026-12-05
 category: Nutrition
 tags: apples, dog treats, food safety
 reading: 9
-hero_image: assets/art/apple.svg
+hero_image: assets/src/apple-hero.jpg
+image_alt: What the picture shows, for screen readers
+hero_caption: One line under the plate
+hero_credit: Illustration: PawCare Guide
+og_hook: The question the guide answers
+og_deck: The promise of the answer, in one line
 tldr:
   - First of the three lines in the summary box.
   - Second.
@@ -68,13 +89,17 @@ ticked once the certificate is issued.
 ## Layout of the repo
 
 ```text
-build.py              static site generator (no dependencies except optional Pillow)
+build.py              static site generator (Pillow optional: OG cards and image resizes)
+assets/src/           master photos (1600 px, JPEG q88)
+assets/img/           generated 480/960/1600 WebP + JPEG variants
+assets/figures/       figure partials, inlined into guides by the ::: figure directive
+docs/                 editorial and visual standards
 site.config.json      site URL, name, tagline, author, locale
 posts/*.md            one Markdown file per guide
 pages/about.md        the E-E-A-T page: who writes, standards, disclaimer
 assets/style.css      the whole design, light and dark
 assets/main.js        theme toggle and topic filter
-assets/og/            generated social cards
+assets/og/            generated social cards (Open Graph 1200x630, Pinterest 1000x1500)
 markdown/             raw Markdown copies of each guide (for AI agents, rel=alternate)
 ads.txt               AdSense placeholder, safe to leave as comments
 llms.txt, llms-full.txt, sitemap.xml, robots.txt, rss.xml   generated

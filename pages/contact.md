@@ -1,6 +1,6 @@
 ---
 title: Contact
-description: Send a correction, a question about a guide, or a privacy request. The form goes straight to the editor's inbox - no address is published on this page.
+description: Send a correction, a question about a guide, or a privacy request. The form goes straight to the editor's inbox, and no address is published on this page.
 updated: 2026-12-05
 ---
 
