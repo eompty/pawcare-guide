@@ -21,6 +21,7 @@ used to draw the Open Graph card image for each post.
 
 from __future__ import annotations
 
+import hashlib
 import html
 import json
 import re
@@ -69,6 +70,14 @@ def load_config() -> dict:
 SITE = load_config()
 PATH_PREFIX = SITE["path_prefix"]  # "" on a custom domain, "/pawcare-guide" on github.io
 HOST = SITE["host"]
+
+
+def asset_version(name: str) -> str:
+    """Short content hash, so a stylesheet change is never hidden by a cached copy."""
+    path = ROOT / "assets" / name
+    if not path.exists():
+        return "1"
+    return hashlib.md5(path.read_bytes()).hexdigest()[:8]
 
 MONTHS = [
     "January", "February", "March", "April", "May", "June",
@@ -577,7 +586,7 @@ def shell(
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600&display=swap">
-    <link rel="stylesheet" href="{{prefix}}assets/style.css">
+    <link rel="stylesheet" href="{{prefix}}assets/style.css?v={{cssv}}">
     <script>
       (function () {
         try {
@@ -600,6 +609,7 @@ def shell(
         ogimage=og_image,
         prefix=prefix,
         rss=url("rss.xml"),
+        cssv=asset_version("style.css"),
         head_extra=head_extra,
         robots=(
             "noindex, follow"
@@ -634,8 +644,8 @@ def shell(
     return (
         "<!doctype html>\n<html lang=\"%s\">\n<head>%s</head>\n"
         "<body class=\"%s\">\n%s\n<main id=\"main\">\n%s\n</main>\n%s\n"
-        '<script src="%sassets/main.js" defer></script>\n</body>\n</html>\n'
-        % (SITE["lang"], head, body_class, header, body, footer, prefix)
+        '<script src="%sassets/main.js?v=%s" defer></script>\n</body>\n</html>\n'
+        % (SITE["lang"], head, body_class, header, body, footer, prefix, asset_version("main.js"))
     )
 
 
