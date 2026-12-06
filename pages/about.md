@@ -34,7 +34,9 @@ Drafting uses software assistance, including AI tools, for structure and languag
 
 ## Corrections
 
-If a guide here gets something wrong, the fix matters more than the reputation. Write to the address on the [GitHub profile](https://github.com/eompty) with the page and the source, and a correction will be published with a note on the guide's review date.
+If a guide here gets something wrong, the fix matters more than the reputation. Send it
+through the [contact form](contact.html) with the page and the source, and a correction will be
+published with a note on the guide's review date.
 
 ## Medical disclaimer
 
