@@ -634,6 +634,11 @@ def load_posts() -> list[dict]:
                 "faq": faq,
                 "toc": toc,
                 "figures": rendered.count('<figure class="figure'),
+                # the visual floor, counted the way the standards define it: photographs (hero
+                # included) and infographics are separate budgets, not one pool of "figures".
+                "photos": rendered.count('class="figure figure--photo"')
+                + (1 if meta.get("hero_image") else 0),
+                "infographics": rendered.count('<figure class="figure" id="figure-'),
                 "og_image": meta.get("og_image", ""),
                 "hero_image": meta.get("hero_image", ""),
                 "image_alt": meta.get("image_alt", ""),
@@ -1947,17 +1952,23 @@ def main() -> None:
         if f.name not in known:
             f.unlink()
 
-    # The visual floor every guide has to clear: a hook image and two figures.
+    # The visual floor every guide has to clear: a hook image, three photographs in total and
+    # two infographics in the body.
     problems = []
     for post in posts:
         if not post["hero_image"]:
             problems.append("%s: no hero_image (every guide needs a hook image)" % post["slug"])
         elif not post["image_alt"]:
             problems.append("%s: hero_image without image_alt" % post["slug"])
-        if post["figures"] < 2:
+        if post["photos"] < 3:
             problems.append(
-                "%s: %d figure(s); every guide needs at least 2 infographics or photos"
-                % (post["slug"], post["figures"])
+                "%s: %d photo(s); every guide needs at least 3 photographs, the hero included"
+                % (post["slug"], post["photos"])
+            )
+        if post["infographics"] < 2:
+            problems.append(
+                "%s: %d infographic(s); every guide needs at least 2 figures in the body"
+                % (post["slug"], post["infographics"])
             )
     for item in problems:
         print("  WARNING " + item)

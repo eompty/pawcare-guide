@@ -14,7 +14,7 @@ Reading this site does not create a veterinarian-client-patient relationship. No
 
 ## Why a general answer is not your answer
 
-Every figure on this site - calories, serving sizes, body weights - is an estimate built from published reference values for a typical animal. Your dog may be a puppy, a senior, pregnant, on medication, allergic, or living with a condition that changes all of it. A number that is right for a healthy 20 kg adult can be wrong for the dog in front of you, which is why the guides say so and why your vet's number wins.
+Every figure on this site - calories, serving sizes, body weights - is an estimate built from published reference values for a typical animal. Your dog may be a puppy, a senior, pregnant, on medication, allergic, or living with a condition that changes all of it. A number that is right for a healthy 44 lb (20 kg) adult can be wrong for the dog in front of you, which is why the guides say so and why your vet's number wins.
 
 ## When to stop reading and call someone
 

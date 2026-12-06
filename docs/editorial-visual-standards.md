@@ -6,12 +6,43 @@ the visuals are part of the editorial standard, not decoration.
 ## The floor for every guide
 
 1. **One hook image** (`hero_image` in the front matter): a wide editorial plate that also
-   becomes the Open Graph card, the Pinterest card and the index thumbnail.
-2. **At least two figures** inside the body — an infographic, a diagram or a photo. Aim for
-   three or four: a guide that is all text between the hero and the FAQ is not finished.
-3. **Alt text for every image**, and a caption that adds something the alt does not.
-4. `python3 build.py --strict` fails the build when the floor is not met. `tools/verify.py`
-   fails when an `<img>` has no alt text or no intrinsic `width`/`height`.
+   becomes the Open Graph card, the Pinterest card and the index thumbnail. It counts as photo
+   number one.
+2. **At least three photographs** — the hero plus two more in the body. Aim for four or five:
+   one per major section is the shape this site is going for. A guide whose only picture is the
+   hero looks like a listicle with a stock photo on top.
+3. **At least two infographics** in the body — a diagram, a chart, a table-as-graphic, a step
+   strip. Aim for three or four. Prose that explains a number and no picture that shows it is
+   half a guide.
+4. **Alt text for every image**, and a caption that adds something the alt does not.
+5. `python3 build.py --strict` fails the build when the photo or figure floor is not met.
+   `tools/verify.py` fails when an `<img>` has no alt text or no intrinsic `width`/`height`,
+   when a post has fewer than three photos, or fewer than two infographics.
+
+## Units: the United States first
+
+Readers are in the United States, so the site writes the unit they think in first and puts the
+metric equivalent in parentheses. That also keeps the pages legible to a reader anywhere and
+to the search and AI crawlers that index both forms:
+
+| Quantity | Write it as | Not as |
+| --- | --- | --- |
+| Body weight | `22 lb (10 kg)` | `10 kg / 22 lb` |
+| Food weight | `6.4 oz (182 g)` | `182 g` |
+| Serving | `3 wedges (2.4 oz / 68 g)` | `3 wedges (68 g)` |
+| Volume | `1 cup (240 mL)` | `240 mL` |
+| Temperature | `350 °F (175 °C)` | `175 °C` |
+
+- Weight and volume always lead with `lb`, `oz`, `cups`, `fl oz`, `°F`; the metric value goes
+  in the parentheses directly after it.
+- **Nutrient masses stay in grams and milligrams** — `10.4 g` of sugar, `107 mg` of potassium —
+  because that is how a US nutrition label reads. Do not turn a nutrient into ounces.
+- Named formulas keep their own units: resting energy requirement stays `70 x kg^0.75`, and the
+  body weight is stated in kilograms there.
+- Figures follow the same rule, including the axis label, the bar tip and the aria-label: the
+  visible number is US, the metric is the secondary line.
+- When a table column is a weight, the header carries the unit (`Weight (lb)`) or the cell does:
+  `22 lb (10 kg)`. Never leave a column headless.
 
 ## Photos
 
@@ -70,7 +101,9 @@ clickbait, no invented numbers, and the headline must be one that the guide actu
 ## Checklist before pushing
 
 - [ ] Hero image present, alt text written, caption says something.
-- [ ] Two or more figures, each with a title, a deck and a caption.
+- [ ] Three or more photographs in total (hero included), and two or more infographics.
 - [ ] Every number in a figure matches the body text and the linked source.
-- [ ] Checked at 360 px, 768 px and 1440 px, and in dark mode.
+- [ ] Units are US-first (`lb`, `oz`, `cups`, `°F`) with the metric in parentheses; nutrient
+      masses stay in `g`/`mg`.
+- [ ] Checked at 375 px, 768 px and 1440 px, and in dark mode; no horizontal overflow at 375 px.
 - [ ] `python3 build.py --strict` and `python3 tools/verify.py` both clean.

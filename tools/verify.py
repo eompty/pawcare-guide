@@ -155,6 +155,15 @@ def main() -> int:
             figures = re.findall(r'<figure class="figure[^"]*" id="(figure-\d+)"', text)
             check(len(figures) >= 2, f"{page}: at least 2 figures", str(figures))
             check(len(figures) == len(set(figures)), f"{page}: figure ids unique", str(figures))
+            # the visual floor: three photographs (hero included) and two infographics
+            photo_figs = len(re.findall(r'<figure class="figure figure--photo"', text))
+            info_figs = len(re.findall(r'<figure class="figure" id="figure-\d+"', text))
+            photos = photo_figs + (1 if 'class="post-hero"' in text else 0)
+            check(photos >= 3, f"{page}: at least 3 photos, hero included", str(photos))
+            check(info_figs >= 2, f"{page}: at least 2 infographics", str(info_figs))
+            # US-first units: never a metric-first pair such as "10 kg / 22 lb"
+            check(" kg / " not in text, f"{page}: units lead with lb, oz, cups, °F",
+                  "metric-first unit pair found")
 
         # every image carries alt text and an intrinsic box, so nothing jumps or goes unnamed
         for tag in re.findall(r"<img\b[^>]*>", text):

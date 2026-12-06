@@ -18,8 +18,10 @@ card).
 
 ## Visuals
 
-Every guide carries one hook image and at least two figures in the body; `python3 build.py
---strict` fails the build without them. The rules, the directives and the image pipeline are in
+Every guide carries one hook image, at least three photographs in total and at least two
+infographics in the body; `python3 build.py --strict` fails the build without them. Body weight
+and food weight lead in US units (`lb`, `oz`) with the metric in parentheses. The rules, the
+directives and the image pipeline are in
 [docs/editorial-visual-standards.md](docs/editorial-visual-standards.md).
 
 ```text

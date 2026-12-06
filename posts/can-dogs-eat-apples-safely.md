@@ -16,7 +16,7 @@ og_deck: Cored, in wedges, inside the 10% treat budget. Here is the weight-by-we
 tldr:
   - Yes, the flesh and skin of a washed apple are safe for most dogs, and apples appear on the ASPCA's non-toxic side of the fence once the seeds and core are gone.
   - Cut out the core, stem, leaves and every seed. Seeds carry a cyanogenic compound, but the core is what actually causes trouble - it is a choking and blockage shape.
-  - Match the amount to body weight, not to enthusiasm. A 10 kg dog gets roughly 630 kcal a day, so its entire treat budget is about 63 kcal: five apple wedges, and fewer if it also gets chews or training treats.
+  - Match the amount to body weight, not to enthusiasm. A 22 lb (10 kg) dog gets roughly 630 kcal a day, so its entire treat budget is about 63 kcal: five apple wedges, and fewer if it also gets chews or training treats.
 sources:
   - ASPCA Animal Poison Control, "People Foods to Avoid Feeding Your Pets" (apple seeds) | https://www.aspca.org/pet-care/animal-poison-control/people-foods-avoid-feeding-your-pets
   - American Kennel Club, "Can Dogs Eat Apples? How to Safely Feed Apples to Dogs", reviewed June 2026 | https://www.akc.org/expert-advice/nutrition/can-dogs-eat-apples/
@@ -42,17 +42,17 @@ Peel it or leave the skin on. Wash it either way. Then remove all four of these,
 
 A single swallowed seed is not an emergency. Veterinary guidance treats an accidental seed or two as unlikely to cause harm, because a dog would need to chew a large number of them finely enough to release a dose that matters. Which is why the practical rule is easier than the toxicology: core the apple and there are no seeds left to think about.
 
-Two kinds of dogs need a different answer from the one below. A dog with diabetes, a history of pancreatitis, or a weight-loss plan is on a carbohydrate and calorie budget that fruit has to fit into; ask your vet before adding it. A dog under about 7 kg, or a flat-faced breed, needs apple diced to pea size, because a hard wedge is a choking shape no matter how small the dog is.
+Two kinds of dogs need a different answer from the one below. A dog with diabetes, a history of pancreatitis, or a weight-loss plan is on a carbohydrate and calorie budget that fruit has to fit into; ask your vet before adding it. A dog under about 15 lb (7 kg), or a flat-faced breed, needs apple diced to pea size, because a hard wedge is a choking shape no matter how small the dog is.
 
 ::: figure | apple-parts | The apple, part by part | One cored apple sorted in a glance: what goes in the bowl, and what goes in the bin. | The colours in the diagram match the swatches above. "Danger" here means choking, blockage or cyanide, not a small upset stomach.
 
 ## What an apple gives a dog
 
-Apples are mostly water and sugar with a bit of fibre, and their real value as a treat is what they do not have: no added fat, no salt, and a fraction of the calories in a biscuit the same size. Per 100 g of raw apple with skin:
+Apples are mostly water and sugar with a bit of fibre, and their real value as a treat is what they do not have: no added fat, no salt, and a fraction of the calories in a biscuit the same size. Per 3.5 oz (100 g) of raw apple with skin:
 
-| Nutrient | Per 100 g | What it means in the bowl |
+| Nutrient | Per 3.5 oz (100 g) | What it means in the bowl |
 | --- | --- | --- |
-| Energy | 52 kcal | A medium apple (182 g) lands at about 95 kcal |
+| Energy | 52 kcal | A medium apple, 6.4 oz (182 g), lands at about 95 kcal |
 | Sugars | 10.4 g | 19 g in a medium apple, which is why wedges beat whole fruit |
 | Fibre | 2.4 g | Mostly in the peel; helps digestion and keeps stools firm |
 | Vitamin C | 4.6 mg | Dogs synthesise their own, so treat this as a bonus rather than a reason |
@@ -63,20 +63,20 @@ Source: USDA FoodData Central, apples, raw, with skin.
 
 The chew does a little mechanical cleaning of the tooth surface. A little. Peel can wedge between the back teeth, and none of this replaces a brush, so check your dog's mouth if they are the type to collect debris.
 
-::: figure | apple-budget | One apple, one day | What a whole apple costs a 10 kg dog, and how far the same apple goes in wedges. | The treat budget is 10% of 630 kcal, the maintenance estimate for a 10 kg neutered adult; a wedge is about an eighth of a medium apple.
+::: figure | apple-budget | One apple, one day | What a whole apple costs a 22 lb (10 kg) dog, and how far the same apple goes in wedges. | The treat budget is 10% of 630 kcal, the maintenance estimate for a 22 lb (10 kg) neutered adult; a wedge is about an eighth of a medium apple.
 
 ## How much apple, by body weight
 
 The working number from veterinary nutrition guidance, including the WSAVA Global Nutrition Toolkit, is that treats of all kinds stay under about **10% of daily calories**. Everything else on the plate is the complete diet doing its job.
 
-To turn that into apple, start from maintenance calories: resting energy requirement is 70 x body weight in kg^0.75, multiplied by about 1.6 for a neutered adult at ideal weight. One wedge - an eighth of a medium apple - is about 23 g and 12 kcal.
+To turn that into apple, start from maintenance calories: resting energy requirement is 70 x body weight in kg^0.75, multiplied by about 1.6 for a neutered adult at ideal weight. One wedge - an eighth of a medium apple - is about 0.8 oz (23 g) and 12 kcal.
 
 | Weight | kcal / day | 10% budget | Max apple | Typical serving |
 | --- | --- | --- | --- | --- |
-| 5 kg / 11 lb | 375 kcal | 37 kcal | 3 wedges (68 g) | 1 wedge, diced |
-| 10 kg / 22 lb | 630 kcal | 63 kcal | 5 wedges (114 g) | 2–3 wedges |
-| 20 kg / 44 lb | 1,060 kcal | 106 kcal | 9 wedges (205 g) | 3–4 wedges |
-| 30 kg / 66 lb | 1,440 kcal | 144 kcal | 12 wedges (273 g) | 4–5 wedges |
+| 11 lb (5 kg) | 375 kcal | 37 kcal | 3 wedges (2.4 oz / 68 g) | 1 wedge, diced |
+| 22 lb (10 kg) | 630 kcal | 63 kcal | 5 wedges (4 oz / 114 g) | 2–3 wedges |
+| 44 lb (20 kg) | 1,060 kcal | 106 kcal | 9 wedges (7.2 oz / 205 g) | 3–4 wedges |
+| 66 lb (30 kg) | 1,440 kcal | 144 kcal | 12 wedges (9.6 oz / 273 g) | 4–5 wedges |
 
 The "at most" column assumes apple is the only treat that dog sees all day, which is rarely true. The last column is what most households actually want: enough pieces to feel like a treat, with room left for the dental chew and the three training rewards that follow.
 
@@ -84,7 +84,7 @@ Puppies, pregnant or nursing dogs, working dogs and dogs on a diet move those ca
 
 One warning sign that people miss: a dog who gets a whole apple every evening and starts producing soft, pale stool is not "adjusting". The fibre load has tipped past what the gut wants. Skip the apple for two days and it usually settles.
 
-::: figure | apple-weights | Four sizes, one answer each | Four dog sizes, one glance each. The dark tip of every bar is the 10% treat budget. | Calories are maintenance estimates for a neutered adult at ideal weight (70 x kg^0.75 x 1.6); one wedge is about 23 g and 12 kcal. Round your own dog's weight to the nearest card, then take one card less rather than more.
+::: figure | apple-weights | Four sizes, one answer each | Four dog sizes, one glance each. The dark tip of every bar is the 10% treat budget. | Calories are maintenance estimates for a neutered adult at ideal weight (70 x kg^0.75 x 1.6); one wedge is about 0.8 oz (23 g) and 12 kcal. Round your own dog's weight to the nearest card, then take one card less rather than more.
 
 ## How to serve it
 
@@ -92,9 +92,11 @@ Wash the apple the way you would for yourself, rubbing the skin under running wa
 
 ::: figure | apple-steps | Four steps, one apple | The same four moves every time, whichever dog is at your feet. | Sized for the dog in front of you: wedges for a retriever, pea-sized cubes for a terrier, and nothing round and nothing whole for anyone.
 
+::: photo | assets/src/apple-prep.jpg | A whole apple on a linen cloth beside a cream plate of cored apple cut into small cubes, with the core, stem and seeds set apart on a small clay dish. | Every piece on the plate began as the apple behind it: cored, then cut to the size of the mouth waiting for it. The clay dish is where the core, stem and seeds end up. | Illustration: PawCare Guide
+
 Leave it plain. No sugar, no cinnamon, no peanut butter unless it is xylitol-free and counted in the day's calories. On a hot afternoon, frozen wedges buy twenty quiet minutes and cost nothing.
 
-::: photo | assets/src/apple-serving.jpg | A small shaggy terrier on a linen rug takes one diced cube of apple from a hand, a shallow dish of diced apple beside it. | Dice to pea size for a dog under 7 kg or a flat-faced breed: a hard wedge is a choking shape at any size. | Illustration: PawCare Guide
+::: photo | assets/src/apple-serving.jpg | A small shaggy terrier on a linen rug takes one diced cube of apple from a hand, a shallow dish of diced apple beside it. | Dice to pea size for a dog under 15 lb (7 kg) or a flat-faced breed: a hard wedge is a choking shape at any size. | Illustration: PawCare Guide
 
 A peeled apple is easier on a sensitive stomach and a little lower in fibre. An unpeeled one has more fibre and more to chew. Both are fine, and neither is worth arguing about.
 
@@ -108,6 +110,8 @@ A peeled apple is easier on a sensitive stomach and a little lower in fibre. An 
 | Pie, crumble, caramel apples | No | Fat, sugar, sometimes raisins, and nutmeg - myristicin is toxic to dogs |
 | Sweetened dried apple | No | Added sugar and sulphites a dog has no use for |
 | Apple-flavoured dental chews | Read the packet | The flavour tells you nothing about the rest of the ingredients |
+
+::: photo | assets/src/apple-skip.jpg | A glass of apple juice, a bowl of applesauce, a plate of dried apple rings and a slice of apple crumble pie on a linen cloth. | Juice, sauce, dried rings, pie: four ways an apple stops being a treat. None of them is on the safe list, and the label - where the added sugar and the xylitol hide - is the only part worth reading. | Illustration: PawCare Guide
 
 The most dangerous thing on that list is not an apple. **Xylitol**, a sweetener in sugar-free gum, some nut butters and some baked goods, can drop a dog's blood sugar far enough to cause seizures within an hour. Read the label. If you suspect xylitol, that is an emergency clinic, not a wait-and-see.
 
@@ -130,7 +134,7 @@ In the United States, the ASPCA Animal Poison Control Center takes owner calls a
 Print this and put it where the apples live.
 
 - Core, seeds, stem and leaves out. Every time.
-- Under 7 kg: dice to pea size. No round slices, ever.
+- Under 15 lb (7 kg): dice to pea size. No round slices, ever.
 - One medium apple is about 95 kcal - a quarter of a small dog's day.
 - All treats together stay under 10% of daily calories.
 - Small dog: 3 wedges maximum. Medium: 5. Large: 9–12. Less if there are other treats.
@@ -142,6 +146,8 @@ Print this and put it where the apples live.
 ## What about cats?
 
 A cat can eat a pea-sized piece of plain apple and come to no harm, because the fruit is not toxic to them either. They just have no use for it: cats are obligate carnivores, many object to the texture, and the sugar does nothing helpful. Skin off, seeds out, one small piece if your cat insists on investigating. Never leave a whole apple with a cat, and never let either species near anything containing xylitol.
+
+::: photo | assets/src/apple-cat.jpg | A grey tabby cat on a linen rug, nose lowered to a single small piece of apple on a cream saucer. | A cat will investigate a piece of apple, sniff it twice and walk away. That is also the correct portion for a cat: one small piece, and no second helping. | Illustration: PawCare Guide
 
 ## Frequently asked questions
 

@@ -610,9 +610,9 @@ section.block { padding-block: clamp(2.2rem, 5vw, 3.6rem); }
   color: var(--muted); font-weight: 600; margin: 0 0 .45rem;
 }
 .weight-main { display: flex; align-items: baseline; gap: .3rem; margin: 0; }
-.weight-kg { font-family: var(--serif); font-size: 1.9rem; font-weight: 600; letter-spacing: -.03em; line-height: 1; }
+.weight-num { font-family: var(--serif); font-size: 1.9rem; font-weight: 600; letter-spacing: -.03em; line-height: 1; }
 .weight-unit { font-family: var(--serif); font-size: .95rem; color: var(--ink-2); }
-.weight-lb { font-size: .74rem; color: var(--muted); margin: .2rem 0 .8rem; }
+.weight-alt { font-size: .74rem; color: var(--muted); margin: .2rem 0 .8rem; }
 .weight-bar {
   position: relative; height: .3rem; background: var(--line-soft); border-radius: 999px; overflow: hidden; margin-bottom: .75rem;
 }
