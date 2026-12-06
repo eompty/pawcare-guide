@@ -1041,6 +1041,8 @@ def build_robots() -> str:
         "Google-Extended",
         "Applebot-Extended",
         "CCBot",
+        "Mediapartners-Google",
+        "AdsBot-Google",
         "Bingbot",
         "Googlebot",
     ]

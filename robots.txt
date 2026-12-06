@@ -36,6 +36,12 @@ Allow: /
 User-agent: CCBot
 Allow: /
 
+User-agent: Mediapartners-Google
+Allow: /
+
+User-agent: AdsBot-Google
+Allow: /
+
 User-agent: Bingbot
 Allow: /
 

@@ -462,6 +462,21 @@ tbody td:first-child { font-weight: 500; color: var(--ink); }
 }
 .callout-warn { border-left-color: var(--accent); background: var(--accent-wash); }
 
+.callout-card {
+  border: 1px dashed var(--line);
+  border-left: 3px solid var(--green);
+  background: var(--surface);
+}
+.callout-card .callout-title {
+  font-family: var(--serif);
+  font-size: 1rem;
+  letter-spacing: 0;
+  text-transform: none;
+}
+.callout-card ul { padding-left: 1.1rem; }
+.callout-card li { font-size: .93rem; }
+.callout-card li::marker { content: "\2610  "; color: var(--muted); font-size: .85em; }
+
 /* FAQ */
 .post-faq { margin-top: 3rem; padding-top: 1.6rem; border-top: 1px solid var(--line); max-width: var(--measure); }
 .post-faq h2 { font-size: clamp(1.4rem, 1.2rem + .8vw, 1.75rem); margin-bottom: 1rem; }
