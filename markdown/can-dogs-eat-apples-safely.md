@@ -51,7 +51,7 @@ Apples are mostly water and sugar with a bit of fibre, and their real value as a
 | Fibre | 2.4 g | Mostly in the peel; helps digestion and keeps stools firm |
 | Vitamin C | 4.6 mg | Dogs synthesise their own, so treat this as a bonus rather than a reason |
 | Potassium | 107 mg | Useful in a balanced diet, not a selling point on its own |
-| Fat, sodium | ~0 g, ~1 mg | The actual advantage over shop treats |
+| Fat / sodium | ≈0 g / ≈1 mg | The actual advantage over shop treats |
 
 Source: USDA FoodData Central, apples, raw, with skin.
 

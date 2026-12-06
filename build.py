@@ -142,6 +142,15 @@ def inline(text: str) -> str:
     text = html.escape(text, quote=False)
     # typographic punctuation, applied before any tags are inserted
     text = text.replace("'", "\u2019")
+    if '"' in text:
+        out, opening = [], True
+        for ch in text:
+            if ch == '"':
+                out.append("\u201c" if opening else "\u201d")
+                opening = not opening
+            else:
+                out.append(ch)
+        text = "".join(out)
     text = re.sub(r"\s-\s", " \u2013 ", text)
     text = re.sub(r"\s\u2014\s", " \u2014 ", text)
     text = re.sub(
