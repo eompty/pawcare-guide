@@ -336,8 +336,9 @@ section.block { padding-block: clamp(2.2rem, 5vw, 3.6rem); }
 .guide-thumb { display: none; }
 
 @media (min-width: 760px) {
-  .guide-row { grid-template-columns: 2.4rem 1fr 10rem 6.5rem; align-items: center; padding: 1.3rem 0; }
-  .guide-meta { grid-column: auto; text-align: right; padding-top: 0; }
+  .guide-row { grid-template-columns: 2.4rem 1fr 10rem 6.5rem; align-items: start; padding: 1.3rem 0; }
+  .guide-meta { grid-column: auto; text-align: right; padding-top: .55rem; }
+  .guide-num { padding-top: .5rem; }
   .guide-thumb {
     display: block; width: 6.5rem; height: 4.3rem; overflow: hidden;
     border: 1px solid var(--line); border-radius: var(--radius); background: var(--paper-2);
@@ -541,9 +542,13 @@ section.block { padding-block: clamp(2.2rem, 5vw, 3.6rem); }
 .figure--photo figcaption { border-top: 0; padding: .65rem 0 0; display: flex; justify-content: space-between; gap: 1rem; }
 
 /* apple parts diagram */
-.parts { display: grid; gap: 1.4rem; align-items: center; }
+.parts { display: grid; gap: 1.4rem; align-items: start; }
 .parts-art { max-width: 16rem; margin-inline: auto; }
 .parts-art svg { width: 100%; height: auto; display: block; }
+.parts-caption {
+  font-size: .68rem; letter-spacing: .12em; text-transform: uppercase;
+  color: var(--muted); text-align: center; margin: .2rem 0 0;
+}
 .parts-list { list-style: none; margin: 0; padding: 0; display: grid; gap: .1rem; }
 .parts-list li {
   display: grid; grid-template-columns: .7rem 1fr; gap: .55rem .7rem;
@@ -585,10 +590,11 @@ section.block { padding-block: clamp(2.2rem, 5vw, 3.6rem); }
 }
 
 /* weight cards */
-.weights-grid { display: grid; gap: .7rem; grid-template-columns: 1fr; }
+.weights-grid { display: grid; gap: .9rem; grid-template-columns: 1fr; }
 .weight-card {
   border: 1px solid var(--line); border-radius: var(--radius);
-  padding: .9rem 1rem 1rem; background: var(--paper);
+  padding: 1rem 1.15rem 1.05rem; background: var(--paper);
+  display: flex; flex-direction: column;
 }
 .weight-size {
   font-size: .62rem; letter-spacing: .16em; text-transform: uppercase;
@@ -603,17 +609,21 @@ section.block { padding-block: clamp(2.2rem, 5vw, 3.6rem); }
 }
 .weight-bar span { position: absolute; left: 0; top: 0; bottom: 0; background: var(--brand); border-radius: 999px; }
 .weight-bar span::after { content: ""; position: absolute; right: 0; top: 0; bottom: 0; width: 10%; background: var(--clay); opacity: .9; }
-.weight-rows { display: grid; grid-template-columns: 1fr auto; gap: .1rem .6rem; margin: 0 0 .7rem; font-size: .78rem; }
+.weight-rows { display: grid; grid-template-columns: 1fr auto; gap: .15rem .6rem; margin: 0 0 .85rem; font-size: .82rem; }
 .weight-rows dt { color: var(--muted); }
 .weight-rows dd { margin: 0; font-variant-numeric: tabular-nums; text-align: right; color: var(--ink-2); }
-.weight-serve { display: flex; align-items: center; gap: .4rem; margin: 0; font-size: .8rem; color: var(--ink); font-weight: 500; }
-.weight-serve svg { width: 1rem; height: 1rem; flex: none; color: var(--clay); }
+.weight-serve { display: flex; align-items: flex-start; gap: .45rem; margin: auto 0 0; font-size: .8rem; color: var(--ink); font-weight: 500; line-height: 1.4; }
+.weight-serve svg { width: .95rem; height: .95rem; flex: none; color: var(--clay); margin-top: .1rem; }
 
 @media (min-width: 560px) {
   .weights-grid { grid-template-columns: 1fr 1fr; }
 }
-@media (min-width: 900px) {
-  .weights-grid { grid-template-columns: repeat(4, 1fr); }
+@media (min-width: 820px) {
+  .weights-grid { grid-template-columns: 1fr 1fr; gap: 1rem; }
+}
+
+@media (min-width: 1180px) {
+  .post-body .prose .figure { width: calc(100% + 8rem); max-width: none; }
 }
 
 /* tables */

@@ -69,7 +69,7 @@ The working number from veterinary nutrition guidance, including the WSAVA Globa
 
 To turn that into apple, start from maintenance calories: resting energy requirement is 70 x body weight in kg^0.75, multiplied by about 1.6 for a neutered adult at ideal weight. One wedge - an eighth of a medium apple - is about 23 g and 12 kcal.
 
-| Dog's weight | Daily calories (estimate) | 10% treat budget | Apple that fits, at most | Sensible daily serving |
+| Weight | kcal / day | 10% budget | Max apple | Typical serving |
 | --- | --- | --- | --- | --- |
 | 5 kg / 11 lb | 375 kcal | 37 kcal | 3 wedges (68 g) | 1 wedge, diced |
 | 10 kg / 22 lb | 630 kcal | 63 kcal | 5 wedges (114 g) | 2–3 wedges |

@@ -557,6 +557,8 @@ def parse_front_matter(text: str) -> tuple[dict, str]:
 
 
 def load_posts() -> list[dict]:
+    global _PREFIX
+    _PREFIX = "../"  # guide bodies are rendered as posts/<slug>.html
     posts = []
     for path in sorted((ROOT / "posts").glob("*.md")):
         meta, body = parse_front_matter(path.read_text(encoding="utf-8"))
