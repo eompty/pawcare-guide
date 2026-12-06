@@ -1,0 +1,10 @@
+# ads.txt - Authorized Digital Sellers
+#
+# Nothing is authorised yet: this site currently runs no advertising.
+# When an AdSense (or other) account is approved, add the line the network gives
+# you, in this form:
+#
+#   google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
+#
+# Keep one seller per line, no trailing spaces, and leave this comment block in
+# place so the next person knows what goes here.

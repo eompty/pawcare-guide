@@ -1,0 +1,192 @@
+# PawCare Guide - full text
+
+> Short, source-cited guides to dog and cat nutrition, behavior and preventive health, with the numbers and the veterinary source behind every answer.
+
+Source: https://eompty.github.io/pawcare-guide/  |  Licence: quote with attribution and a link.
+
+---
+
+## Can Dogs Eat Apples? How Much Is Safe, and What to Avoid
+
+URL: https://eompty.github.io/pawcare-guide/posts/can-dogs-eat-apples-safely.html
+Published: 2026-12-05  |  Last reviewed: 2026-12-05  |  Category: Nutrition
+Summary: Yes, plain apple wedges are safe for most dogs. Core it, lose the seeds, and keep apple inside the 10% treat budget: the weight-by-weight math.
+
+### Key points
+- Yes, the flesh and skin of a washed apple are safe for most dogs, and apples appear on the ASPCA’s non-toxic side of the fence once the seeds and core are gone.
+- Cut out the core, stem, leaves and every seed. Seeds carry a cyanogenic compound, but the core is what actually causes trouble – it is a choking and blockage shape.
+- Match the amount to body weight, not to enthusiasm. A 10 kg dog gets roughly 630 kcal a day, so its entire treat budget is about 63 kcal: five apple wedges, and fewer if it also gets chews or training treats.
+
+A dog can hear an apple being cut from two rooms away. The first wedge hits the board and there is a nose at your knee; by the time you sit down, the dog has already decided that the core is the interesting part.
+
+It is also the part to keep away from them. The flesh is fine. Nearly every apple problem a dog runs into comes from the two things people do not eat: the core and the seeds. Get those out of the way and the rest is arithmetic - how much, for a dog that size, without wrecking the calorie budget for the day.
+
+### What is safe, and what goes in the bin
+
+Peel it or leave the skin on. Wash it either way. Then remove all four of these, every single time:
+
+**The seeds.** Apple seeds contain amygdalin, a compound that releases cyanide when it is chewed and broken down. Merck's toxicology reference describes acute cyanide poisoning as fast-moving and often fatal, which is the reason the seeds are binned rather than counted.
+
+**The core.** Fibrous, tough, and roughly the diameter of a small dog's throat. This is the part that actually sends dogs to the clinic - a lodged chunk, an obstruction, a dog gagging under the table. Not poison. Physics.
+
+**The stem and the leaves.** The stem is a choking hazard and the leaves hold the same cyanogenic compounds as the seeds. Neither belongs in a bowl.
+
+A single swallowed seed is not an emergency. Veterinary guidance treats an accidental seed or two as unlikely to cause harm, because a dog would need to chew a large number of them finely enough to release a dose that matters. Which is why the practical rule is easier than the toxicology: core the apple and there are no seeds left to think about.
+
+Two kinds of dogs need a different answer from the one below. A dog with diabetes, a history of pancreatitis, or a weight-loss plan is on a carbohydrate and calorie budget that fruit has to fit into; ask your vet before adding it. A dog under about 7 kg, or a flat-faced breed, needs apple diced to pea size, because a hard wedge is a choking shape no matter how small the dog is.
+
+### What an apple gives a dog
+
+Apples are mostly water and sugar with a bit of fibre, and their real value as a treat is what they do not have: no added fat, no salt, and a fraction of the calories in a biscuit the same size. Per 100 g of raw apple with skin:
+
+| Nutrient | Per 100 g | What it means in the bowl |
+| --- | --- | --- |
+| Energy | 52 kcal | A medium apple (182 g) lands at about 95 kcal |
+| Sugars | 10.4 g | 19 g in a medium apple, which is why wedges beat whole fruit |
+| Fibre | 2.4 g | Mostly in the peel; helps digestion and keeps stools firm |
+| Vitamin C | 4.6 mg | Dogs synthesise their own, so treat this as a bonus rather than a reason |
+| Potassium | 107 mg | Useful in a balanced diet, not a selling point on its own |
+| Fat, sodium | ~0 g, ~1 mg | The actual advantage over shop treats |
+
+Source: USDA FoodData Central, apples, raw, with skin.
+
+The chew does a little mechanical cleaning of the tooth surface. A little. Peel can wedge between the back teeth, and none of this replaces a brush, so check your dog's mouth if they are the type to collect debris.
+
+### How much apple, by body weight
+
+The working number from veterinary nutrition guidance, including the WSAVA Global Nutrition Toolkit, is that treats of all kinds stay under about **10% of daily calories**. Everything else on the plate is the complete diet doing its job.
+
+To turn that into apple, start from maintenance calories: resting energy requirement is 70 x body weight in kg^0.75, multiplied by about 1.6 for a neutered adult at ideal weight. A sixteenth of a medium apple - one wedge - is roughly 11 g and 12 kcal.
+
+| Dog's weight | Daily calories (estimate) | 10% treat budget | Apple that fits, at most | Sensible daily serving |
+| --- | --- | --- | --- | --- |
+| 5 kg / 11 lb | 375 kcal | 37 kcal | 3 wedges (35 g) | 1 wedge, diced |
+| 10 kg / 22 lb | 630 kcal | 63 kcal | 5 wedges (60 g) | 2-3 wedges |
+| 20 kg / 44 lb | 1,060 kcal | 106 kcal | 9 wedges (105 g) | 3-4 wedges |
+| 30 kg / 66 lb | 1,440 kcal | 144 kcal | 12 wedges (135 g) | 4-5 wedges |
+
+The "at most" column assumes apple is the only treat that dog sees all day, which is rarely true. The last column is what most households actually want: enough pieces to feel like a treat, with room left for the dental chew and the three training rewards that follow.
+
+Puppies, pregnant or nursing dogs, working dogs and dogs on a diet move those calorie numbers by 30% or more in either direction. That is not a figure to average at home; it is the number your vet already has for your dog.
+
+One warning sign that people miss: a dog who gets a whole apple every evening and starts producing soft, pale stool is not "adjusting". The fibre load has tipped past what the gut wants. Skip the apple for two days and it usually settles.
+
+### How to serve it
+
+Wash the apple the way you would for yourself, rubbing the skin under running water. Core it. Cut away the stem and any leaf. Then size the pieces to the mouth in front of you: wedges for a retriever, pea-sized cubes for a terrier, nothing round and nothing whole.
+
+Leave it plain. No sugar, no cinnamon, no peanut butter unless it is xylitol-free and counted in the day's calories. On a hot afternoon, frozen wedges buy twenty quiet minutes and cost nothing.
+
+A peeled apple is easier on a sensitive stomach and a little lower in fibre. An unpeeled one has more fibre and more to chew. Both are fine, and neither is worth arguing about.
+
+### What to skip
+
+| Product | Verdict | Why |
+| --- | --- | --- |
+| Plain wedges, cored | Yes, in budget | Low calorie, safe, useful |
+| Unsweetened applesauce | A small spoon, rarely | Less fibre, more concentrated sugar; check the label |
+| Apple juice, cider | No | Sugar without fibre, and cider can be alcoholic |
+| Pie, crumble, caramel apples | No | Fat, sugar, sometimes raisins, and nutmeg - myristicin is toxic to dogs |
+| Sweetened dried apple | No | Added sugar and sulphites a dog has no use for |
+| Apple-flavoured dental chews | Read the packet | The flavour tells you nothing about the rest of the ingredients |
+
+The most dangerous thing on that list is not an apple. **Xylitol**, a sweetener in sugar-free gum, some nut butters and some baked goods, can drop a dog's blood sugar far enough to cause seizures within an hour. Read the label. If you suspect xylitol, that is an emergency clinic, not a wait-and-see.
+
+### When to call the vet, and when to just watch
+
+This is the table worth photographing and keeping. Most apple incidents are harmless; the trick is telling the two apart in the first ten minutes.
+
+| What you see | What it probably is | What to do |
+| --- | --- | --- |
+| Gagging, pawing at the mouth, noisy or laboured breathing | A chunk or core lodged in the throat | Emergency clinic now. Do not wait for a callback |
+| Repeated vomiting, drooling, hard or swollen belly | Obstruction or severe upset | Vet today, same day |
+| Tremors, weakness, collapse | Possible cyanide or xylitol exposure | Emergency clinic now |
+| One soft stool, dog otherwise bright and drinking | Too much fruit at once | No treats for 24 hours, free access to water, watch |
+| Ate a core an hour ago and is eating normally | Core may pass on its own | Watch for 24-48 hours; call if vomiting or pain starts |
+| Ate pie, cake or anything with raisins | Raisin toxicity, plus fat and sugar | Call your vet or poison control now, even if the dog looks fine |
+
+In the United States, the ASPCA Animal Poison Control Center takes owner calls at (888) 426-4435; a consultation fee applies. For a dog who cannot breathe, skip the phone and drive.
+
+::: card | The fridge card
+Print this and put it where the apples live.
+
+- Core, seeds, stem and leaves out. Every time.
+- Under 7 kg: dice to pea size. No round slices, ever.
+- One medium apple is about 95 kcal - a fifth of a small dog's day.
+- All treats together stay under 10% of daily calories.
+- Small dog: 3 wedges maximum. Medium: 5. Large: 9-12. Less if there are other treats.
+- No pie, cider, caramel, or sweetened sauce. Check everything for xylitol.
+- Choking or a hard belly means the emergency clinic, not a phone call.
+- Keep the poison hotline number on the fridge: (888) 426-4435.
+:::
+
+### What about cats?
+
+A cat can eat a pea-sized piece of plain apple and come to no harm, because the fruit is not toxic to them either. They just have no use for it: cats are obligate carnivores, many object to the texture, and the sugar does nothing helpful. Skin off, seeds out, one small piece if your cat insists on investigating. Never leave a whole apple with a cat, and never let either species near anything containing xylitol.
+
+### Frequently asked questions
+
+### Can dogs eat apple skin?
+
+Yes. A washed skin is safe and holds most of the fibre. Peel it only for a dog with a sensitive stomach or a habit of collecting peel between the back teeth.
+
+### Can dogs eat apple seeds?
+
+No. Apple seeds contain amygdalin, which releases cyanide when chewed hard enough. An accidental seed or two is unlikely to harm a dog, but seeds should never be part of a serving, and a dog that has chewed through a handful should be watched and checked by a vet.
+
+### How much apple is too much for a dog?
+
+Past about 10% of daily calories, or past the point where the stool loosens. In practice: one or two wedges for a small dog, two or three for a medium dog, four or five for a large one. Too much at once shows up as gas or soft stool within a day.
+
+### Can puppies eat apples?
+
+Yes, in small amounts once they are eating solid food well. Dice it very small, remove every seed and all of the core, and count it inside the puppy's daily allowance - a growing puppy needs its complete diet far more than it needs fruit.
+
+### Is apple good for a dog's teeth?
+
+A little, on the surface. Chewing scrubs the crowns, but periodontal disease starts at the gumline where a wedge cannot reach, so it is a snack and not a dental plan.
+
+### Can dogs eat applesauce?
+
+Plain, unsweetened applesauce is safe by the spoonful and is a common way to hide a pill. Check for xylitol and added sugar, and remember it has less fibre and more concentrated sugar than a fresh wedge.
+
+### Do apples help with a dog's bad breath?
+
+For about as long as the chew lasts. Bad breath that keeps coming back is usually dental disease or something systemic, and it needs a vet's look rather than more fruit.
+
+### What happens if a dog eats a whole apple?
+
+Usually a soft stool and nothing more. The core is the part to watch, so monitor for gagging, repeated vomiting or a painful abdomen over the next day, and call your vet if any of those start.
+
+### FAQ
+Q: Can dogs eat apple skin?
+A: Yes. A washed skin is safe and holds most of the fibre. Peel it only for a dog with a sensitive stomach or a habit of collecting peel between the back teeth.
+
+Q: Can dogs eat apple seeds?
+A: No. Apple seeds contain amygdalin, which releases cyanide when chewed hard enough. An accidental seed or two is unlikely to harm a dog, but seeds should never be part of a serving, and a dog that has chewed through a handful should be watched and checked by a vet.
+
+Q: How much apple is too much for a dog?
+A: Past about 10% of daily calories, or past the point where the stool loosens. In practice: one or two wedges for a small dog, two or three for a medium dog, four or five for a large one. Too much at once shows up as gas or soft stool within a day.
+
+Q: Can puppies eat apples?
+A: Yes, in small amounts once they are eating solid food well. Dice it very small, remove every seed and all of the core, and count it inside the puppy’s daily allowance – a growing puppy needs its complete diet far more than it needs fruit.
+
+Q: Is apple good for a dog’s teeth?
+A: A little, on the surface. Chewing scrubs the crowns, but periodontal disease starts at the gumline where a wedge cannot reach, so it is a snack and not a dental plan.
+
+Q: Can dogs eat applesauce?
+A: Plain, unsweetened applesauce is safe by the spoonful and is a common way to hide a pill. Check for xylitol and added sugar, and remember it has less fibre and more concentrated sugar than a fresh wedge.
+
+Q: Do apples help with a dog’s bad breath?
+A: For about as long as the chew lasts. Bad breath that keeps coming back is usually dental disease or something systemic, and it needs a vet’s look rather than more fruit.
+
+Q: What happens if a dog eats a whole apple?
+A: Usually a soft stool and nothing more. The core is the part to watch, so monitor for gagging, repeated vomiting or a painful abdomen over the next day, and call your vet if any of those start.
+
+Sources:
+- ASPCA Animal Poison Control, "People Foods to Avoid Feeding Your Pets" (apple seeds) - https://www.aspca.org/pet-care/animal-poison-control/people-foods-avoid-feeding-your-pets
+- American Kennel Club, "Can Dogs Eat Apples? How to Safely Feed Apples to Dogs", reviewed June 2026 - https://www.akc.org/expert-advice/nutrition/can-dogs-eat-apples/
+- Merck Veterinary Manual, "Cyanide Poisoning in Animals", reviewed June 2026 - https://www.merckvetmanual.com/toxicology/cyanide-poisoning/cyanide-poisoning-in-animals
+- WSAVA Global Nutrition Guidelines and toolkit - https://wsava.org/global-guidelines/global-nutrition-guidelines/
+- WSAVA, "Calorie Needs for Healthy Adult Dogs" - https://wsava.org/wp-content/uploads/2020/07/Calorie-Needs-for-Healthy-Adult-Dogs-updated-July-2020.pdf
+- USDA FoodData Central, "Apples, raw, with skin" - https://fdc.nal.usda.gov/

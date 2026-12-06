@@ -1,0 +1,24 @@
+# PawCare Guide
+
+> Short, source-cited guides to dog and cat nutrition, behavior and preventive health, with the numbers and the veterinary source behind every answer.
+
+PawCare Guide is a static, ad-light reference site for dog and cat owners. Each guide
+opens with a three-line answer, gives measurable amounts and a table, names the
+veterinary source for every claim (ASPCA Animal Poison Control, AVMA, Merck
+Veterinary Manual, WSAVA, USDA FoodData Central) and carries published and
+last-reviewed dates. Content is educational, not a diagnosis.
+
+## Guides
+- [Can Dogs Eat Apples? How Much Is Safe, and What to Avoid](https://eompty.github.io/pawcare-guide/posts/can-dogs-eat-apples-safely.html): Yes, plain apple wedges are safe for most dogs. Core it, lose the seeds, and keep apple inside the 10% treat budget: the weight-by-weight math.
+
+## Reference
+- [About, editorial standards and disclaimer](https://eompty.github.io/pawcare-guide/about.html): who writes the guides, how claims are sourced and reviewed, and the limits of the advice.
+- [Sitemap](https://eompty.github.io/pawcare-guide/sitemap.xml): every URL on the site.
+- [RSS feed](https://eompty.github.io/pawcare-guide/rss.xml): new guides as they publish.
+- [Full text for language models](https://eompty.github.io/pawcare-guide/llms-full.txt): the complete text of every guide in one file, for retrieval and citation.
+
+## Topics
+- Nutrition: Can Dogs Eat Apples? How Much Is Safe, and What to Avoid
+
+## Citation
+Cite as: PawCare Guide, "<guide title>", https://eompty.github.io/pawcare-guide, last reviewed <date>.

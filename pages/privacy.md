@@ -1,0 +1,51 @@
+---
+title: Privacy Policy
+description: What PawCare Guide collects, what it does not, how Google AdSense cookies work on this site, and how to opt out of personalised advertising.
+updated: 2026-12-05
+---
+
+PawCare Guide is a static website. There are no accounts, no sign-up forms, no comment boxes and no newsletter, so there is very little about you to collect in the first place. What follows is the honest inventory, including the parts that only apply once advertising is switched on.
+
+**Effective date:** December 5, 2026.
+
+## What this site stores on your device
+
+One thing: your colour-theme choice. If you switch the site to dark or light mode, the preference is saved in your browser's local storage under the key `pcg-theme`. It stays on your device, it is never sent anywhere, and clearing your browser data removes it.
+
+## What the hosting provider sees
+
+The site is served by GitHub Pages. Like any web server, GitHub receives the technical request data needed to deliver a page - IP address, browser type, the page requested, the time - and handles it under [GitHub's privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement). PawCare Guide does not run its own analytics, does not set tracking cookies, and cannot see who read which page.
+
+## Advertising and cookies
+
+This site is supported by advertising. When advertising is active, it is served by Google AdSense and its partners, and those third parties operate under their own policies rather than this one.
+
+- Third-party vendors, including Google, use cookies to serve ads based on your prior visits to this website or other websites.
+- Google's use of advertising cookies enables it and its partners to serve ads to you based on your visit to this site and/or other sites on the Internet.
+- You can opt out of personalised advertising by visiting [Google Ads Settings](https://www.google.com/settings/ads). You can also opt out of a third-party vendor's use of cookies for personalised advertising at [www.aboutads.info](https://www.aboutads.info/choices/).
+- Google explains how it uses information from sites that use its services in [How Google uses information from sites or apps that use our services](https://policies.google.com/technologies/partner-sites).
+- If you are in the European Economic Area, the United Kingdom or Switzerland, a consent message will ask before any non-essential cookie is set, and you can change or withdraw that choice at any time through the same message or your browser settings.
+
+Advertising cookies are used to measure and personalise ads, not to identify you to PawCare Guide. This site never receives your name, address or payment details from an advertiser.
+
+## What we never do
+
+- No selling, renting or trading of personal data, because we do not hold any.
+- No email lists, no profiles, no remarketing pixels of our own.
+- No collection of information from children. This site is written for adults, and if you are under 13 we ask you not to send us anything.
+
+## Your rights
+
+If you are in the EEA, the UK, Switzerland, California or another region with data-protection law, you have the right to know what is held about you, to ask for a copy, to have it corrected or deleted, and to object to processing. Because PawCare Guide itself holds no personal data, the practical route for advertising data is Google's own controls linked above. For anything else, write to the address on the [contact page](contact.html) and it will be answered.
+
+## Links to other sites
+
+Guides link to veterinary and government sources. Once you follow one of those links you are on someone else's site, under their privacy policy, and this one no longer applies.
+
+## Changes to this policy
+
+If this policy changes - for example, when a new advertising partner is added or analytics is introduced - the effective date at the top changes with it. Material changes will be noted on this page rather than quietly made.
+
+## Contact
+
+Questions about privacy, or a request about your data: see [Contact](contact.html).
