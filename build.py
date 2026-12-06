@@ -219,9 +219,12 @@ def photo_variants(rel: str) -> dict:
             im.save(webp, "WEBP", quality=78, method=6)
         with Image.open(jpg) as probe:
             h = probe.height
+            # the master may be narrower than the widest step; record what the file
+            # really is, so the srcset descriptor and the img box stay exact
+            actual = probe.width
         if master is None:
-            master = (width, h)
-        variants.append((width, "assets/img/%s" % jpg.name, "assets/img/%s" % webp.name, h))
+            master = (actual, h)
+        variants.append((actual, "assets/img/%s" % jpg.name, "assets/img/%s" % webp.name, h))
 
     # widest variant first is what srcset wants; the intrinsic box comes from the widest
     variants.sort(key=lambda v: v[0])
