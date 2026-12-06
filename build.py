@@ -1245,6 +1245,7 @@ def cards_block(post: dict) -> str:
         n,
         "".join(figures),
         n,
+        n,
         prefix,
         post["slug"],
         save_name,
