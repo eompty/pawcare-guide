@@ -645,6 +645,12 @@ tbody td { font-variant-numeric: tabular-nums; }
 tbody tr:last-child td { border-bottom: 0; }
 tbody td:first-child { font-weight: 500; color: var(--ink); }
 
+@media (max-width: 560px) {
+  table { min-width: 0; font-size: .8rem; }
+  thead th { padding: .55rem .45rem; font-size: .6rem; letter-spacing: .06em; }
+  tbody td { padding: .55rem .45rem; }
+}
+
 /* callouts */
 .callout {
   border: 1px solid var(--line); border-left: 3px solid var(--brand);
