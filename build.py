@@ -393,7 +393,6 @@ def load_posts() -> list[dict]:
     for path in sorted((ROOT / "posts").glob("*.md")):
         meta, body = parse_front_matter(path.read_text(encoding="utf-8"))
         slug = meta.get("slug") or path.stem
-        rendered = md_to_html(body)
 
         tldr = meta.get("tldr") or []
         sources = []
@@ -420,6 +419,12 @@ def load_posts() -> list[dict]:
                         "a_text": strip_tags(answer_html),
                     }
                 )
+
+        # the FAQ is rendered once, as the accordion, so drop it from the body
+        body_without_faq = body
+        if faq_match:
+            body_without_faq = body[: faq_match.start()] + body[faq_match.end():]
+        rendered = md_to_html(body_without_faq)
 
         toc = [
             (m.group(1), strip_tags(m.group(2)))
@@ -715,8 +720,8 @@ def build_index(posts: list[dict]) -> str:
     body = f"""
 <section class="hero">
   <div class="wrap hero-inner">
-    <p class="hero-kicker">{esc(SITE['tagline'])}</p>
-    <h1>What the evidence says about <em>feeding,<br> walking and worrying</em> about your pet.</h1>
+    <p class="hero-kicker">An independent reference for dog and cat owners</p>
+    <h1>What the evidence says about <em>feeding, walking and worrying</em> about your pet.</h1>
     <p class="hero-lede">One question per guide, answered in the first three lines, with the
       numbers and the veterinary sources that back them. No listicles, no guessing.</p>
     <p class="hero-cta"><a class="btn" href="#guides">Read the guides</a>
