@@ -1887,6 +1887,8 @@ def main() -> None:
     (ROOT / "disclaimer.html").write_text(
         build_page("disclaimer.md", "WebPage"), encoding="utf-8"
     )
+    for extra in ("preview-mobile.html", "preview-mobile2.html"):
+        pass
     (ROOT / "404.html").write_text(build_404(), encoding="utf-8")
     for post in posts:
         (ROOT / "posts" / ("%s.html" % post["slug"])).write_text(
