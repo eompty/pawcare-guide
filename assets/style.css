@@ -623,7 +623,8 @@ section.block { padding-block: clamp(2.2rem, 5vw, 3.6rem); }
 }
 
 @media (min-width: 1180px) {
-  .post-body .prose .figure { width: calc(100% + 8rem); max-width: none; }
+  /* figures may use the room between the text measure and the column edge */
+  .post-body .prose .figure { width: calc(100% + 5rem); max-width: none; }
 }
 
 /* tables */
