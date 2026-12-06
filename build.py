@@ -225,6 +225,21 @@ def photo_markup(rel: str, alt: str, sizes: str, eager: bool = False) -> str:
     )
 
 
+def thumb_markup(rel: str, alt: str, width: int = 480) -> str:
+    """The smallest photo variant, for list thumbnails that are ~100 px wide."""
+    info = photo_variants(rel)
+    pick = info["variants"][0]
+    for variant in info["variants"]:
+        if variant[0] >= width:
+            pick = variant
+            break
+    return (
+        '<picture><source type="image/webp" srcset="%s%s">'
+        '<img src="%s%s" width="%d" height="%d" alt="%s" loading="lazy" decoding="async"></picture>'
+        % (_PREFIX, pick[2], _PREFIX, pick[1], pick[0], pick[3], esc(alt))
+    )
+
+
 def figure_block(name: str, title: str, deck: str, caption: str) -> str:
     path = ROOT / "assets" / "figures" / (name + ".html")
     if not path.exists():
@@ -824,9 +839,7 @@ def guide_row(post: dict, index: int) -> str:
     """One line of the editorial index: number, title, summary, meta, plate."""
     thumb = ""
     if post.get("hero_image"):
-        thumb = photo_markup(
-            post["hero_image"], post.get("image_alt") or "", "104px"
-        )
+        thumb = thumb_markup(post["hero_image"], post.get("image_alt") or "")
     return """
     <a class="guide-row" href="posts/{{slug}}.html" data-category="{{cat}}">
       <span class="guide-num">{{num}}</span>
