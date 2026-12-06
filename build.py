@@ -651,7 +651,10 @@ HEADER = """
   <div class="wrap head-inner">
     <a class="brand" href="{{home}}" aria-label="{{name}} - home">
       <span class="brand-mark">{{mark}}</span>
-      <span class="brand-word"><span>PawCare</span><span class="brand-thin">Guide</span></span>
+      <span class="brand-lock">
+        <span class="brand-word"><span>PawCare</span><span class="brand-thin">Guide</span></span>
+        <span class="brand-by">by EomBlog</span>
+      </span>
     </a>
     <nav class="site-nav" aria-label="Main">
       <a href="{{home}}#guides">Guides</a>
@@ -672,7 +675,9 @@ FOOTER = """
   <div class="wrap foot-inner">
     <div class="foot-brand">
       <span class="brand-mark">{{mark}}</span><strong>{{name}}</strong>
-      <p>Independent, source-cited pet care notes. Written and edited by {{author}}.</p>
+      <span class="brand-by">by EomBlog</span>
+      <p>Independent, source-cited pet care notes. Written and edited by {{author}},
+        published by EomBlog at <a href="{{home}}">eomblog.com</a>.</p>
     </div>
     <nav aria-label="Footer">
       <a href="{{home}}">Home</a>
@@ -689,7 +694,7 @@ FOOTER = """
       (ASPCA Animal Poison Control, (888) 426-4435) if you suspect poisoning.
       &copy; {{year}} {{name}}. All rights reserved.
     </p>
-    <p class="foot-colophon">Set in Fraunces and Inter. Built as static HTML, no trackers.</p>
+    <p class="foot-colophon">PawCare Guide is a publication of EomBlog &middot; eomblog.com. Set in Fraunces and Inter. Static HTML, no trackers.</p>
   </div>
 </footer>
 """
@@ -906,6 +911,11 @@ def build_index(posts: list[dict]) -> str:
             "height": 630,
         },
         "description": SITE["description"],
+        "parentOrganization": {
+            "@type": "Organization",
+            "name": SITE.get("publisher", "EomBlog"),
+            "url": SITE.get("publisher_url", "https://eomblog.com"),
+        },
         "sameAs": ["https://github.com/eompty"],
     }
     item_list = {
@@ -1834,7 +1844,7 @@ def make_og_cards(posts: list[dict]) -> None:
 
     _share_card(
         home_photo,
-        "Dog and cat care, sourced",
+        "PawCare Guide \u00b7 by EomBlog",
         "Answer first. Sources named.",
         host,
         out_dir / "pawcare-guide.jpg",

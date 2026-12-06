@@ -9,7 +9,10 @@ The aim here is a third answer: what the veterinary sources actually say, with t
 
 ## Who writes it
 
-The guides are written and edited by the PawCare Guide editorial desk, run by the site's owner and published under the GitHub account [@eompty](https://github.com/eompty). It is an independent project, not a clinic, a brand, or a pet-food company, and no manufacturer pays for placement or review.
+PawCare Guide is published by **EomBlog** at [eomblog.com](https://eomblog.com), and that is the
+name on the domain in your address bar. The guides are written and edited by the PawCare Guide
+editorial desk, run by the site's owner and published under the GitHub account
+[@eompty](https://github.com/eompty). It is an independent project, not a clinic, a brand, or a pet-food company, and no manufacturer pays for placement or review.
 
 The site is deliberately small. One editor, one standard, no guest posts written to carry a product link.
 

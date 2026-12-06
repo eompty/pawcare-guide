@@ -162,9 +162,14 @@ p:last-child { margin-bottom: 0; }
 .brand:hover { color: var(--ink); }
 .brand-mark { width: 1.72rem; height: 1.72rem; flex: none; color: var(--brand); }
 .brand-mark svg { width: 100%; height: 100%; display: block; }
+.brand-lock { display: inline-flex; flex-direction: column; gap: .18rem; }
 .brand-word {
   font-family: var(--serif); font-size: 1.3rem; font-weight: 600;
   letter-spacing: -.025em; line-height: 1; display: inline-flex; gap: .32rem; align-items: baseline;
+}
+.brand-by {
+  font-size: .56rem; letter-spacing: .18em; text-transform: uppercase;
+  color: var(--muted); line-height: 1; font-weight: 500;
 }
 .brand-word .brand-thin { font-weight: 400; font-style: italic; color: var(--brand); letter-spacing: -.02em; }
 
@@ -208,7 +213,11 @@ html[data-theme="dark"] .theme-icon {
 }
 @media (max-width: 420px) {
   .site-nav a:nth-child(4) { display: none; }
+  .site-nav a:nth-child(5) { display: none; }
+  .site-nav { gap: .7rem; }
   .brand-mark { width: 1.5rem; height: 1.5rem; }
+  .brand-word { font-size: 1.08rem; }
+  .brand-by { font-size: .5rem; letter-spacing: .14em; }
 }
 
 /* --- home hero --------------------------------------------------------- */
@@ -795,6 +804,7 @@ tbody td:first-child { font-weight: 500; color: var(--ink); }
 .foot-brand { display: flex; flex-wrap: wrap; align-items: center; gap: .55rem; }
 .foot-brand .brand-mark { width: 1.4rem; height: 1.4rem; }
 .foot-brand strong { font-family: var(--serif); font-size: 1.1rem; font-weight: 600; letter-spacing: -.02em; }
+.foot-brand .brand-by { margin-left: .1rem; }
 .foot-brand p { flex-basis: 100%; color: var(--muted); font-size: .86rem; max-width: 34rem; margin: .2rem 0 0; }
 .site-foot nav { display: flex; flex-wrap: wrap; gap: .8rem 1.1rem; font-size: .76rem; letter-spacing: .05em; text-transform: uppercase; }
 .site-foot nav a { color: var(--ink-2); text-decoration: none; }
