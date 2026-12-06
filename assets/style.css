@@ -323,7 +323,7 @@ section.block { padding-block: clamp(2.2rem, 5vw, 3.6rem); }
 
 /* --- guide index (list, not cards) ------------------------------------ */
 
-.guide-index { border-top: 1px solid var(--line); }
+.guide-index { }
 .guide-row {
   display: grid; grid-template-columns: 2.2rem 1fr; gap: .25rem .9rem;
   align-items: start; padding: 1.15rem 0; border-bottom: 1px solid var(--line);
@@ -369,7 +369,7 @@ section.block { padding-block: clamp(2.2rem, 5vw, 3.6rem); }
 
 /* --- topics ------------------------------------------------------------ */
 
-.topics { border-top: 1px solid var(--line); }
+.topics { }
 .topic-list { list-style: none; margin: 0; padding: 0; }
 .topic-list li {
   display: flex; justify-content: space-between; align-items: baseline; gap: 1rem;
@@ -380,7 +380,7 @@ section.block { padding-block: clamp(2.2rem, 5vw, 3.6rem); }
 
 /* --- editorial standards --------------------------------------------- */
 
-.eeat { border-top: 1px solid var(--line); }
+.eeat { }
 .eeat-inner { display: grid; gap: 2rem; }
 .eeat h2 { font-size: clamp(1.6rem, 1.3rem + 1vw, 2.15rem); letter-spacing: -.03em; max-width: 20ch; }
 .eeat p { color: var(--ink-2); max-width: 46ch; }
