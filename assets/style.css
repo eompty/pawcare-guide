@@ -495,6 +495,14 @@ tbody td:first-child { font-weight: 500; color: var(--ink); }
 }
 .post-faq details[open] summary::after { content: "–"; }
 .post-faq summary:hover { color: var(--accent); }
+.post-faq .faq-q {
+  display: inline;
+  margin: 0;
+  font-family: var(--serif);
+  font-size: 1.02rem;
+  font-weight: 600;
+  line-height: 1.35;
+}
 .faq-answer { padding: 0 0 .9rem; color: var(--ink-2); font-size: .96rem; max-width: 38rem; }
 .faq-answer > :last-child { margin-bottom: 0; }
 

@@ -812,7 +812,7 @@ def build_post(post: dict) -> str:
         for s in post["sources"]
     )
     faq_html = "".join(
-        "<details><summary>%s</summary><div class=\"faq-answer\">%s</div></details>"
+        '<details><summary><h3 class="faq-q">%s</h3></summary><div class="faq-answer">%s</div></details>'
         % (esc(item["q"]), item["a_html"])
         for item in post["faq"]
     )
