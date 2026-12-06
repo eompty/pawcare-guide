@@ -59,6 +59,8 @@ Apples are mostly water and sugar with a bit of fibre, and their real value as a
 | Potassium | 107 mg | Useful in a balanced diet, not a selling point on its own |
 | Fat / sodium | ≈0 g / ≈1 mg | The actual advantage over shop treats |
 
+::: figure | apple-budget | One apple, one day | What a whole apple costs a 10 kg dog, and how far the same apple goes in wedges. | The treat budget is 10% of 630 kcal, the maintenance estimate for a 10 kg neutered adult; a wedge is about an eighth of a medium apple.
+
 Source: USDA FoodData Central, apples, raw, with skin.
 
 The chew does a little mechanical cleaning of the tooth surface. A little. Peel can wedge between the back teeth, and none of this replaces a brush, so check your dog's mouth if they are the type to collect debris.
@@ -85,6 +87,8 @@ One warning sign that people miss: a dog who gets a whole apple every evening an
 ::: figure | apple-weights | How much apple, by body weight | Four dog sizes, one glance each. The dark tip of every bar is the 10% treat budget. | Calories are maintenance estimates for a neutered adult at ideal weight (70 x kg^0.75 x 1.6); one wedge is about 23 g and 12 kcal. Round your own dog's weight to the nearest card, then take one card less rather than more.
 
 ## How to serve it
+
+::: figure | apple-steps | Four steps, one apple | The same four moves every time, whichever dog is at your feet. | Sized for the dog in front of you: wedges for a retriever, pea-sized cubes for a terrier, and nothing round and nothing whole for anyone.
 
 Wash the apple the way you would for yourself, rubbing the skin under running water. Core it. Cut away the stem and any leaf. Then size the pieces to the mouth in front of you: wedges for a retriever, pea-sized cubes for a terrier, nothing round and nothing whole.
 

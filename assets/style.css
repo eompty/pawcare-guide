@@ -815,3 +815,61 @@ tbody td:first-child { font-weight: 500; color: var(--ink); }
   a { color: #000; text-decoration: underline; }
   a[href^="http"]::after { content: " (" attr(href) ")"; font-size: 8pt; color: #555; }
 }
+
+/* --- figure: the 10% budget ------------------------------------------- */
+
+.budget { display: grid; gap: .9rem; }
+.budget-row {
+  display: grid; grid-template-columns: 1fr; gap: .35rem;
+  padding-bottom: .8rem; border-bottom: 1px solid var(--line-soft);
+}
+.budget-row:last-of-type { border-bottom: 0; }
+.budget-label { font-size: .84rem; font-weight: 600; color: var(--ink); }
+.budget-sub { font-weight: 400; color: var(--muted); font-size: .76rem; margin-left: .3rem; }
+.budget-track { position: relative; height: .85rem; background: var(--line-soft); border-radius: 2px; overflow: hidden; }
+.budget-fill { position: absolute; inset: 0 auto 0 0; background: var(--brand); border-radius: 2px; }
+.budget-fill--apple { background: var(--clay); }
+.budget-value { font-size: .78rem; color: var(--ink-2); font-variant-numeric: tabular-nums; }
+
+@media (min-width: 560px) {
+  .budget-row { grid-template-columns: 13.5rem 1fr 4.2rem; align-items: center; gap: .8rem; }
+  .budget-value { text-align: right; }
+}
+
+.budget-note { font-size: .86rem; color: var(--ink-2); margin: .3rem 0 0; max-width: 46ch; }
+
+.wedges { display: flex; gap: .2rem; align-items: flex-end; flex-wrap: wrap; margin-top: .4rem; }
+.wedge { position: relative; display: grid; place-items: center; width: 3.1rem; }
+.wedge svg { width: 1.6rem; height: 1.6rem; color: var(--brand); }
+.wedge--cut svg { color: var(--clay); }
+.wedge em {
+  font-style: normal; font-size: .62rem; color: var(--muted);
+  font-variant-numeric: tabular-nums; margin-top: .15rem;
+}
+.budget-axis {
+  display: flex; justify-content: space-between; gap: 1rem;
+  font-size: .66rem; letter-spacing: .1em; text-transform: uppercase;
+  color: var(--muted); margin: 0; border-top: 1px solid var(--line-soft); padding-top: .5rem;
+}
+
+/* --- figure: four steps ------------------------------------------------ */
+
+.steps {
+  list-style: none; margin: 0; padding: 0;
+  display: grid; gap: 1.1rem; grid-template-columns: 1fr 1fr;
+  counter-reset: none;
+}
+.steps li { display: grid; gap: .2rem; align-content: start; }
+.step-icon { display: block; width: 2.84rem; height: 2.84rem; color: var(--brand); margin-bottom: .35rem; }
+.step-icon svg { width: 100%; height: 100%; }
+.step-num {
+  font-size: .6rem; letter-spacing: .16em; text-transform: uppercase;
+  color: var(--muted); font-weight: 600;
+}
+.steps .step-title { font-size: 1rem; margin: .1rem 0 .3rem; letter-spacing: -.01em; }
+.prose .steps .step-note, .step-note { font-size: .84rem; color: var(--ink-2); margin: 0; line-height: 1.45; }
+
+@media (min-width: 720px) {
+  .steps { grid-template-columns: repeat(4, 1fr); gap: 1.3rem; }
+  .steps li { border-top: 1px solid var(--line); padding-top: .8rem; }
+}
