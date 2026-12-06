@@ -1342,13 +1342,14 @@ def contact_form() -> str:
       </select>
     </div>
     <div class="field">
-      <label for="cf-message">Message <span class="hint">The page address helps if it is about a guide.</span></label>
+      <label for="cf-message">Message</label>
+      <p class="field-hint">The page address helps if it is about a guide.</p>
       <textarea id="cf-message" name="message" required maxlength="4000"></textarea>
     </div>
 
     <div class="hp" aria-hidden="true">
-      <label for="cf-company">Company</label>
-      <input type="text" id="cf-company" name="_honey" tabindex="-1" autocomplete="off">
+      <label for="cf-company" aria-hidden="true">Leave this field empty</label>
+      <input type="text" id="cf-company" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
     </div>
 
     <input type="hidden" name="_subject" value="PawCare Guide: contact form">
