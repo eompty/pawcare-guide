@@ -1,4 +1,5 @@
-/* PawCare Guide - small progressive enhancements: theme toggle, topic filter. */
+/* PawCare Guide - small progressive enhancements:
+   theme toggle, topic filter, and the spam-gated contact form. */
 (function () {
   "use strict";
 
@@ -36,10 +37,10 @@
 
   /* ---- topic filter -------------------------------------------------- */
   var grid = document.getElementById("guideGrid");
-  if (!grid) return;
-
   var chips = Array.prototype.slice.call(document.querySelectorAll("[data-filter]"));
-  var cards = Array.prototype.slice.call(grid.querySelectorAll(".card"));
+  var cards = grid
+    ? Array.prototype.slice.call(grid.querySelectorAll(".guide-row"))
+    : [];
   var note = document.getElementById("emptyNote");
 
   function apply(filter) {
@@ -55,14 +56,79 @@
     if (note) note.hidden = shown !== 0;
   }
 
-  chips.forEach(function (chip) {
-    chip.addEventListener("click", function () {
-      apply(chip.getAttribute("data-filter"));
-      try {
-        var url = new URL(window.location.href);
-        url.hash = "guides";
-        history.replaceState({}, "", url);
-      } catch (e) {}
+  if (grid) {
+    chips.forEach(function (chip) {
+      chip.addEventListener("click", function () {
+        apply(chip.getAttribute("data-filter"));
+        try {
+          var url = new URL(window.location.href);
+          url.hash = "guides";
+          history.replaceState({}, "", url);
+        } catch (e) {}
+      });
     });
+  }
+
+  /* ---- contact form --------------------------------------------------
+     The endpoint is kept base64'd in the page so the address is not plain
+     text for a scraper. The button starts disabled; a form that has not
+     loaded this script cannot submit anywhere. */
+  var form = document.querySelector(".contact-form");
+  if (!form) return;
+
+  var submit = form.querySelector('button[type="submit"]');
+  var status = document.getElementById("formStatus");
+  var started = Date.now();
+  var sentNote = form.getAttribute("data-sent-note") || "Message sent. Thank you.";
+
+  function say(message, kind) {
+    if (!status) return;
+    status.textContent = message;
+    status.className = "form-status is-shown" + (kind ? " is-" + kind : "");
+  }
+
+  function decode(value) {
+    try {
+      return decodeURIComponent(
+        Array.prototype.map
+          .call(atob(value), function (c) {
+            return "%" + ("00" + c.charCodeAt(0).toString(16)).slice(-2);
+          })
+          .join("")
+      );
+    } catch (e) {
+      return "";
+    }
+  }
+
+  var endpoint = decode(form.getAttribute("data-endpoint") || "");
+  if (endpoint) {
+    form.setAttribute("action", endpoint);
+    if (submit) submit.disabled = false;
+  }
+
+  if (/[?&]sent=1\b/.test(window.location.search)) {
+    say(sentNote, "ok");
+    if (form.parentNode) {
+      var h = form.querySelector("h2");
+      if (h) h.textContent = "Thank you";
+    }
+  }
+
+  form.addEventListener("submit", function (event) {
+    var honey = form.querySelector('[name="_honey"]');
+    if ((honey && honey.value.trim() !== "") || !endpoint) {
+      event.preventDefault();
+      return;
+    }
+    if (Date.now() - started < 3000) {
+      event.preventDefault();
+      say("One moment - the form is still warming up. Please send again.", "error");
+      return;
+    }
+    if (submit) {
+      submit.disabled = true;
+      submit.textContent = "Sending…";
+    }
   });
 })();

@@ -35,6 +35,8 @@ A single swallowed seed is not an emergency. Veterinary guidance treats an accid
 
 Two kinds of dogs need a different answer from the one below. A dog with diabetes, a history of pancreatitis, or a weight-loss plan is on a carbohydrate and calorie budget that fruit has to fit into; ask your vet before adding it. A dog under about 7 kg, or a flat-faced breed, needs apple diced to pea size, because a hard wedge is a choking shape no matter how small the dog is.
 
+::: figure | apple-parts | The apple, part by part | One cored apple sorted in a glance: what goes in the bowl, and what goes in the bin. | The colours in the diagram match the swatches above. "Danger" here means choking, blockage or cyanide, not a small upset stomach.
+
 ### What an apple gives a dog
 
 Apples are mostly water and sugar with a bit of fibre, and their real value as a treat is what they do not have: no added fat, no salt, and a fraction of the calories in a biscuit the same size. Per 100 g of raw apple with skin:
@@ -71,9 +73,13 @@ Puppies, pregnant or nursing dogs, working dogs and dogs on a diet move those ca
 
 One warning sign that people miss: a dog who gets a whole apple every evening and starts producing soft, pale stool is not "adjusting". The fibre load has tipped past what the gut wants. Skip the apple for two days and it usually settles.
 
+::: figure | apple-weights | How much apple, by body weight | Four dog sizes, one glance each. The dark tip of every bar is the 10% treat budget. | Calories are maintenance estimates for a neutered adult at ideal weight (70 x kg^0.75 x 1.6); one wedge is about 23 g and 12 kcal. Round your own dog's weight to the nearest card, then take one card less rather than more.
+
 ### How to serve it
 
 Wash the apple the way you would for yourself, rubbing the skin under running water. Core it. Cut away the stem and any leaf. Then size the pieces to the mouth in front of you: wedges for a retriever, pea-sized cubes for a terrier, nothing round and nothing whole.
+
+::: photo | assets/src/apple-serving.jpg | A small shaggy terrier on a linen rug takes one diced cube of apple from a hand, a shallow dish of diced apple beside it. | Dice to pea size for a dog under 7 kg or a flat-faced breed: a hard wedge is a choking shape at any size. | Illustration: PawCare Guide
 
 Leave it plain. No sugar, no cinnamon, no peanut butter unless it is xylitol-free and counted in the day's calories. On a hot afternoon, frozen wedges buy twenty quiet minutes and cost nothing.
 

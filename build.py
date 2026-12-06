@@ -28,6 +28,7 @@ import re
 import sys
 from datetime import datetime, timezone
 from pathlib import Path
+import urllib.parse
 from urllib.parse import urlparse
 
 ROOT = Path(__file__).resolve().parent
@@ -133,6 +134,138 @@ def strip_tags(fragment: str) -> str:
 
 
 # --------------------------------------------------------------------------
+# figures, photos and the responsive image pipeline
+# --------------------------------------------------------------------------
+
+# Set by build_post so that every asset path inside a guide resolves from
+# posts/<slug>.html.
+_PREFIX = ""
+_FIG_COUNT = 0
+PHOTO_WIDTHS = (480, 960, 1600)
+
+
+def reset_figures() -> None:
+    global _FIG_COUNT
+    _FIG_COUNT = 0
+
+
+def next_figure() -> int:
+    global _FIG_COUNT
+    _FIG_COUNT += 1
+    return _FIG_COUNT
+
+
+def photo_variants(rel: str) -> dict:
+    """Resize one source photo into the widths the pages use, as WebP + JPEG.
+
+    Returns {"variants": [(width, jpg, webp, height), ...], "width": W, "height": H}
+    where the paths are relative to the site root. Files are only rebuilt when the
+    source is newer, so a rebuild of the site is cheap.
+    """
+    src = ROOT / rel
+    out_dir = ROOT / "assets" / "img"
+    out_dir.mkdir(parents=True, exist_ok=True)
+    src_mtime = src.stat().st_mtime
+
+    try:
+        from PIL import Image  # noqa: WPS433 (optional dependency)
+    except Exception:
+        Image = None  # type: ignore[assignment]
+
+    master: tuple[int, int] | None = None
+    variants = []
+    for width in PHOTO_WIDTHS:
+        jpg = out_dir / ("%s-%d.jpg" % (src.stem, width))
+        webp = out_dir / ("%s-%d.webp" % (src.stem, width))
+        if Image is None:
+            master = master or (0, 0)
+            variants.append((width, rel, rel, 0))
+            continue
+        if not jpg.exists() or jpg.stat().st_mtime < src_mtime or not webp.exists():
+            im = Image.open(src).convert("RGB")
+            if im.width > width:
+                im = im.resize((width, round(im.height * width / im.width)), Image.LANCZOS)
+            im.save(jpg, "JPEG", quality=82, optimize=True, progressive=True)
+            im.save(webp, "WEBP", quality=78, method=6)
+        with Image.open(jpg) as probe:
+            h = probe.height
+        if master is None:
+            master = (width, h)
+        variants.append((width, "assets/img/%s" % jpg.name, "assets/img/%s" % webp.name, h))
+
+    # widest variant first is what srcset wants; the intrinsic box comes from the widest
+    variants.sort(key=lambda v: v[0])
+    widest = variants[-1] if variants else (1200, rel, rel, 800)
+    return {
+        "variants": variants,
+        "width": widest[0],
+        "height": widest[3],
+    }
+
+
+def photo_markup(rel: str, alt: str, sizes: str, eager: bool = False) -> str:
+    info = photo_variants(rel)
+    webps = ", ".join("%s%s %dw" % (_PREFIX, v[2], v[0]) for v in info["variants"])
+    jpgs = ", ".join("%s%s %dw" % (_PREFIX, v[1], v[0]) for v in info["variants"])
+    biggest = info["variants"][-1]
+    loading = "eager" if eager else "lazy"
+    priority = ' fetchpriority="high"' if eager else ""
+    return (
+        "<picture>"
+        '<source type="image/webp" srcset="%s" sizes="%s">'
+        '<img src="%s%s" srcset="%s" sizes="%s" width="%d" height="%d" alt="%s"'
+        ' loading="%s" decoding="async"%s>'
+        "</picture>"
+        % (
+            webps, sizes,
+            _PREFIX, biggest[1], jpgs, sizes,
+            info["width"], info["height"], esc(alt),
+            loading, priority,
+        )
+    )
+
+
+def figure_block(name: str, title: str, deck: str, caption: str) -> str:
+    path = ROOT / "assets" / "figures" / (name + ".html")
+    if not path.exists():
+        return '<p class="empty-note">Missing figure: %s</p>' % esc(name)
+    body = path.read_text(encoding="utf-8")
+    num = next_figure()
+    head = '<div class="figure-head"><span class="figure-num">Figure %d</span>' % num
+    if title:
+        head += '<h3 class="figure-title">%s</h3>' % inline(title)
+    if deck:
+        head += '<p class="figure-deck">%s</p>' % inline(deck)
+    head += "</div>"
+    cap = '<figcaption>%s</figcaption>' % inline(caption) if caption else ""
+    return (
+        '<figure class="figure" id="figure-%d"><div class="figure-body">%s%s</div>%s</figure>'
+        % (num, head, body, cap)
+    )
+
+
+def photo_block(rel: str, alt: str, caption: str, credit: str = "") -> str:
+    if not (ROOT / rel).exists():
+        return '<p class="empty-note">Missing photo: %s</p>' % esc(rel)
+    num = next_figure()
+    sizes = "(min-width: 1040px) 640px, (min-width: 720px) 62vw, 100vw"
+    cap_bits = []
+    if caption:
+        cap_bits.append('<span><strong class="fig-label">Figure %d</strong> %s</span>' % (num, inline(caption)))
+    if credit:
+        cap_bits.append('<span>%s</span>' % inline(credit))
+    return (
+        '<figure class="figure figure--photo" id="figure-%d">'
+        '<div class="plate-frame">%s</div>%s</figure>'
+        % (
+            num,
+            photo_markup(rel, alt, sizes),
+            "<figcaption>%s</figcaption>" % "".join(cap_bits) if cap_bits else "",
+        )
+    )
+
+
+# --------------------------------------------------------------------------
 # markdown (the small subset this site uses)
 # --------------------------------------------------------------------------
 
@@ -220,6 +353,23 @@ def md_to_html(md: str, heading_offset: int = 0) -> str:
                 '<pre><code class="language-%s">%s</code></pre>'
                 % (esc(lang), html.escape("\n".join(buf)))
             )
+            continue
+
+        # ::: figure | name | title | deck | caption
+        # ::: photo  | path | alt | caption | credit
+        # ::: form   | contact
+        if stripped.startswith(":::") and re.match(r":::\s*(figure|photo|form)\s*\|", stripped):
+            pieces = [p.strip() for p in stripped.strip(":").split("|")]
+            kind = pieces[0].strip()
+            args = pieces[1:]
+            args += [""] * (5 - len(args))
+            i += 1
+            if kind == "figure":
+                out.append(figure_block(args[0], args[1], args[2], args[3]))
+            elif kind == "photo":
+                out.append(photo_block(args[0], args[1], args[2], args[3]))
+            else:
+                out.append(contact_form())
             continue
 
         # ::: note | Title ... :::
@@ -466,9 +616,14 @@ def load_posts() -> list[dict]:
                 "html": rendered,
                 "faq": faq,
                 "toc": toc,
+                "figures": rendered.count('<figure class="figure'),
                 "og_image": meta.get("og_image", ""),
                 "hero_image": meta.get("hero_image", ""),
                 "image_alt": meta.get("image_alt", ""),
+                "hero_caption": meta.get("hero_caption", ""),
+                "og_hook": meta.get("og_hook", ""),
+                "og_deck": meta.get("og_deck", ""),
+                "hero_credit": meta.get("hero_credit", ""),
             }
         )
     posts.sort(key=lambda p: p["date"], reverse=True)
@@ -479,31 +634,28 @@ def load_posts() -> list[dict]:
 # shared chrome
 # --------------------------------------------------------------------------
 
-PAW = (
-    '<svg class="paw" viewBox="0 0 24 24" aria-hidden="true" focusable="false">'
-    '<path d="M7.2 10.4c1.1-.5 1.7-1.9 1.4-3.3C8.3 5.8 7.2 4.8 6 5'
-    'c-1.1.2-1.8 1.5-1.6 2.9.2 1.3 1.1 2.3 2.2 2.5.2 0 .4 0 .6 0Z"'
-    ' fill="currentColor"/><path d="M12 8.6c1.1 0 2-1.2 2-2.7S13.1 3.2 12 3.2'
-    's-2 1.2-2 2.7 1 2.7 2 2.7Z" fill="currentColor"/>'
-    '<path d="M16.8 10.4c.2 0 .4 0 .6 0 1.1-.2 2-1.2 2.2-2.5'
-    'C19.8 6.5 19.1 5.2 18 5c-1.2-.2-2.3.8-2.6 2.1-.3 1.4.3 2.8 1.4 3.3Z"'
-    ' fill="currentColor"/><path d="M12 11.6c-2.9 0-5.2 2.4-5.6 5.3'
-    '-.2 1.4.8 2.6 2.2 2.6.9 0 1.7-.5 2.4-.9.6-.3 1.2-.5 1.9-.5'
-    's1.3.2 1.9.5c.7.4 1.5.9 2.4.9 1.4 0 2.4-1.2 2.2-2.6'
-    '-.4-2.9-2.7-5.3-5.6-5.3Z" fill="currentColor"/></svg>'
+# The brandmark: an arch (the vault of a reference/reading room) holding a single
+# apple pip. Drawn as one solid shape so it stays legible at 16 px in a favicon.
+BRANDMARK = (
+    '<svg viewBox="0 0 32 32" role="img" aria-hidden="true" focusable="false">'
+    '<path fill="currentColor" d="M5.6 27.4V15.2a10.4 10.4 0 0 1 20.8 0v12.2H22V15.2'
+    'a6.4 6.4 0 0 0-12.8 0v12.2H5.6Z"/>'
+    '<path fill="currentColor" d="M16 13.4c2.6 2.2 4.1 4.2 4.1 6.3a4.1 4.1 0 0 1-8.2 0'
+    'c0-2.1 1.5-4.1 4.1-6.3Z"/></svg>'
 )
 
 HEADER = """
 <header class="site-head">
   <div class="wrap head-inner">
-    <a class="brand" href="{{home}}">
-      <span class="brand-mark">{{paw}}</span>
-      <span class="brand-text"><strong>{{name}}</strong><em>{{tagline}}</em></span>
+    <a class="brand" href="{{home}}" aria-label="{{name}} - home">
+      <span class="brand-mark">{{mark}}</span>
+      <span class="brand-word"><span>PawCare</span><span class="brand-thin">Guide</span></span>
     </a>
     <nav class="site-nav" aria-label="Main">
       <a href="{{home}}#guides">Guides</a>
       <a href="{{home}}#topics">Topics</a>
       <a href="{{about}}">About</a>
+      <a href="{{contact}}">Contact</a>
       <a href="{{rss}}">RSS</a>
       <button class="theme-toggle" type="button" id="themeToggle" aria-label="Switch colour theme" title="Switch colour theme">
         <span class="theme-icon" aria-hidden="true"></span>
@@ -517,7 +669,7 @@ FOOTER = """
 <footer class="site-foot">
   <div class="wrap foot-inner">
     <div class="foot-brand">
-      <span class="brand-mark">{{paw}}</span><strong>{{name}}</strong>
+      <span class="brand-mark">{{mark}}</span><strong>{{name}}</strong>
       <p>Independent, source-cited pet care notes. Written and edited by {{author}}.</p>
     </div>
     <nav aria-label="Footer">
@@ -535,6 +687,7 @@ FOOTER = """
       (ASPCA Animal Poison Control, (888) 426-4435) if you suspect poisoning.
       &copy; {{year}} {{name}}. All rights reserved.
     </p>
+    <p class="foot-colophon">Set in Fraunces and Inter. Built as static HTML, no trackers.</p>
   </div>
 </footer>
 """
@@ -553,7 +706,7 @@ def shell(
     body_class: str = "",
     noindex: bool = False,
 ) -> str:
-    og_image = og_image or url("assets/og/pawcare-guide.png")
+    og_image = og_image or url("assets/og/pawcare-guide.jpg")
     head = """
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -621,10 +774,11 @@ def shell(
         HEADER,
         home=prefix + "index.html",
         about=prefix + "about.html",
+        contact=prefix + "contact.html",
         rss=url("rss.xml"),
         name=esc(SITE["name"]),
         tagline=esc(SITE["tagline"]),
-        paw=PAW,
+        mark=BRANDMARK,
     )
     footer = fill(
         FOOTER,
@@ -638,7 +792,7 @@ def shell(
         llms=url("llms.txt"),
         name=esc(SITE["name"]),
         author=esc(SITE["author"]),
-        paw=PAW,
+        mark=BRANDMARK,
         year=str(datetime.now().year),
     )
     return (
@@ -678,7 +832,34 @@ def card(post: dict) -> str:
     )
 
 
+def guide_row(post: dict, index: int) -> str:
+    """One line of the editorial index: number, title, summary, meta, plate."""
+    thumb = ""
+    if post.get("hero_image"):
+        thumb = photo_markup(
+            post["hero_image"], post.get("image_alt") or "", "104px"
+        )
+    return """
+    <a class="guide-row" href="posts/{{slug}}.html" data-category="{{cat}}">
+      <span class="guide-num">{{num}}</span>
+      <span class="guide-body">
+        <h3 class="guide-title">{{title}}</h3>
+        <p class="guide-sum">{{sum}}</p>
+      </span>
+      <span class="guide-meta">{{cat}} &middot; {{read}} min</span>
+      <span class="guide-thumb">{{thumb}}</span>
+    </a>""".replace("{{slug}}", post["slug"]).replace(
+        "{{cat}}", esc(post["category"])
+    ).replace("{{num}}", "%02d" % index).replace(
+        "{{title}}", esc(post["title"])
+    ).replace(
+        "{{sum}}", esc(post["tldr"][0] if post["tldr"] else post["description"])
+    ).replace("{{read}}", esc(post["reading"] or "6")).replace("{{thumb}}", thumb)
+
+
 def build_index(posts: list[dict]) -> str:
+    global _PREFIX
+    _PREFIX = ""
     featured = posts[0]
     categories = sorted({p["category"] for p in posts})
     chips = ['<button class="chip is-active" type="button" data-filter="all">All guides</button>']
@@ -688,13 +869,36 @@ def build_index(posts: list[dict]) -> str:
             % (esc(cat), esc(cat))
         )
 
-    cards = "\n".join(card(p) for p in posts)
+    rows = "\n".join(guide_row(p, i + 1) for i, p in enumerate(posts))
     topics_html = "\n".join(
         '<li><span class="topic-name">%s</span><span class="topic-count">%d guide%s</span></li>'
         % (esc(cat), sum(1 for p in posts if p["category"] == cat),
            "" if sum(1 for p in posts if p["category"] == cat) == 1 else "s")
         for cat in categories
     )
+
+    home_hero = SITE.get("home_hero", "")
+    if home_hero and (ROOT / home_hero).exists():
+        plate = photo_markup(
+            home_hero,
+            SITE.get("home_hero_alt", "A still life of apple wedges on linen"),
+            "(min-width: 860px) 40vw, 100vw",
+            eager=True,
+        )
+        plate_note = SITE.get("home_hero_note", "Plate 01 &middot; Apples, cored")
+    else:
+        plate = photo_markup(
+            featured["hero_image"], featured.get("image_alt") or "",
+            "(min-width: 860px) 40vw, 100vw", eager=True,
+        )
+        plate_note = "Plate 01"
+
+    bit_list = ["%s min read" % esc(featured["reading"] or "6")]
+    if featured.get("figures"):
+        bit_list.append("%d figures" % featured["figures"])
+    if featured["sources"]:
+        bit_list.append("%d sources" % len(featured["sources"]))
+    feature_meta = "".join("<span>%s</span>" % bit for bit in bit_list)
 
     website = {
         "@context": "https://schema.org",
@@ -709,12 +913,12 @@ def build_index(posts: list[dict]) -> str:
     organization = {
         "@context": "https://schema.org",
         "@type": "Organization",
-        "@id": url("#organization"),
+        "@id": url() + "#organization",
         "name": SITE["name"],
         "url": url(),
         "logo": {
             "@type": "ImageObject",
-            "url": url("assets/og/pawcare-guide.png"),
+            "url": url("assets/og/pawcare-guide.jpg"),
             "width": 1200,
             "height": 630,
         },
@@ -736,72 +940,90 @@ def build_index(posts: list[dict]) -> str:
         ],
     }
 
+    feature_art = ""
+    if featured["hero_image"]:
+        feature_art = photo_markup(
+            featured["hero_image"], featured.get("image_alt") or "",
+            "(min-width: 820px) 55vw, 100vw",
+        )
+
     body = f"""
 <section class="hero">
-  <div class="wrap hero-inner">
-    <p class="hero-kicker">An independent reference for dog and cat owners</p>
-    <h1>What the evidence says about <em>feeding, walking and worrying</em> about your pet.</h1>
-    <p class="hero-lede">One question per guide, answered in the first three lines, with the
-      numbers and the veterinary sources that back them. No listicles, no guessing.</p>
-    <p class="hero-cta"><a class="btn" href="#guides">Read the guides</a>
-      <a class="btn btn-quiet" href="about.html">How we write them</a></p>
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <p class="kicker">An independent reference for dog and cat owners</p>
+      <h1>What the evidence says about <em>feeding, walking and worrying</em> about your pet.</h1>
+      <p class="hero-lede">One question per guide, answered in the first three lines, with the
+        numbers and the veterinary sources behind them.</p>
+      <p class="hero-cta"><a class="btn" href="#guides">Read the guides</a>
+        <a class="btn btn-quiet" href="about.html">How we write them</a></p>
+    </div>
+    <figure class="hero-plate">
+      <div class="plate-frame">{plate}</div>
+      <figcaption><span>{plate_note}</span><span>PawCare Guide</span></figcaption>
+    </figure>
   </div>
 </section>
 
-<section class="wrap featured" aria-labelledby="featured-title">
-  <p class="section-kicker" id="featured-title">Latest</p>
+<section class="wrap block" aria-labelledby="featured-title">
+  <div class="section-head">
+    <h2 id="featured-title">Latest</h2>
+    <p class="section-note">Issue 01 &middot; December 2026</p>
+  </div>
   <a class="feature" href="posts/{featured['slug']}.html">
-    <div class="feature-art" aria-hidden="true">
-      <img src="{featured.get('hero_image') or 'assets/art/apple.svg'}" alt="" width="360" height="360">
+    <div class="feature-art">
+      <span class="plate-num">Fig. 01</span>
+      {feature_art}
     </div>
     <div class="feature-copy">
-      <span class="card-kicker">{esc(featured['category'])}</span>
+      <p class="kicker">{esc(featured['category'])}</p>
       <h2>{esc(featured['title'])}</h2>
       <p>{esc(featured['description'])}</p>
-      <span class="card-meta">{esc(featured['reading'] or '6')} min read &middot; {human_date(featured['date'])}</span>
+      <p class="feature-meta">{feature_meta}</p>
+      <span class="feature-more">Read the guide</span>
     </div>
   </a>
 </section>
 
-<section class="wrap" id="guides" aria-labelledby="guides-title">
+<section class="wrap block" id="guides" aria-labelledby="guides-title">
   <div class="section-head">
     <h2 id="guides-title">All guides</h2>
     <div class="chips" role="group" aria-label="Filter by topic">
       {''.join(chips)}
     </div>
   </div>
-  <div class="grid" id="guideGrid">
-    {cards}
+  <div class="guide-index" id="guideGrid">
+    {rows}
   </div>
   <p class="empty-note" id="emptyNote" hidden>No guides in this topic yet.</p>
 </section>
 
-<section class="wrap topics" id="topics" aria-labelledby="topics-title">
+<section class="wrap block topics" id="topics" aria-labelledby="topics-title">
   <div class="section-head"><h2 id="topics-title">Topics</h2></div>
   <ul class="topic-list">
     {topics_html}
   </ul>
 </section>
 
-<section class="wrap eeat" aria-labelledby="eeat-title">
+<section class="wrap block eeat" aria-labelledby="eeat-title">
   <div class="eeat-inner">
     <div>
-      <p class="section-kicker">Who writes this</p>
+      <p class="kicker">Who writes this</p>
       <h2 id="eeat-title">Small site, clear rules</h2>
       <p>{esc(SITE['name'])} is written and edited by {esc(SITE['author'])}, a pet owner who
         builds these guides from primary veterinary sources: the ASPCA Animal Poison Control
         list, AVMA guidance, the Merck Veterinary Manual, WSAVA nutrition guidelines and
         peer-reviewed veterinary journals.</p>
       <p>Every guide follows the same shape: the answer first, the reasoning with real numbers,
-        a table you can act on, and links to the source of each claim. Where the evidence is
+        figures you can act on, and links to the source of each claim. Where the evidence is
         thin, the guide says so instead of inventing certainty.</p>
-      <p class="eeat-actions"><a class="link-arrow" href="about.html">Editorial standards, review process and disclaimer</a></p>
+      <p><a class="link-arrow" href="about.html">Editorial standards, review process and disclaimer</a></p>
     </div>
     <ul class="eeat-facts">
-      <li><strong>Answer first.</strong> Three-line summary at the top of every guide.</li>
-      <li><strong>Sources named.</strong> ASPCA, AVMA, Merck Vet Manual, WSAVA, USDA.</li>
-      <li><strong>Dated.</strong> Published and last-reviewed dates on every page.</li>
-      <li><strong>Honest limits.</strong> Educational only; your vet decides for your pet.</li>
+      <li><span class="fact-num">01</span><span><strong>Answer first.</strong>Three-line summary at the top of every guide.</span></li>
+      <li><span class="fact-num">02</span><span><strong>Sources named.</strong>ASPCA, AVMA, Merck Vet Manual, WSAVA, USDA.</span></li>
+      <li><span class="fact-num">03</span><span><strong>Dated.</strong>Published and last-reviewed dates on every page.</span></li>
+      <li><span class="fact-num">04</span><span><strong>Honest limits.</strong>Educational only; your vet decides for your pet.</span></li>
     </ul>
   </div>
 </section>
@@ -821,6 +1043,8 @@ def build_index(posts: list[dict]) -> str:
 
 
 def build_post(post: dict) -> str:
+    global _PREFIX
+    _PREFIX = "../"
     prefix = "../"
     tldr_html = "".join("<li>%s</li>" % inline(t) for t in post["tldr"])
     toc_html = "".join(
@@ -840,14 +1064,53 @@ def build_post(post: dict) -> str:
         for t in post["tags"]
     )
 
+    hero_html = ""
+    if post["hero_image"] and (ROOT / post["hero_image"]).exists():
+        hero_html = """
+    <figure class="post-hero">
+      <div class="plate-frame">%s</div>
+      <figcaption><span>%s</span><span>%s</span></figcaption>
+    </figure>""" % (
+            photo_markup(
+                post["hero_image"],
+                post.get("image_alt") or post["title"],
+                "(min-width: 1000px) 960px, 100vw",
+                eager=True,
+            ),
+            inline(post.get("hero_caption") or ""),
+            inline(post.get("hero_credit") or "Illustration: PawCare Guide"),
+        )
+
+    canonical = url("posts/%s.html" % post["slug"])
+    share_image = post["og_image"] or url("assets/og/pawcare-guide.jpg")
+    share_html = (
+        '<div class="share"><span>Share</span>'
+        '<a href="https://twitter.com/intent/tweet?url=%s&text=%s" rel="noopener">X</a>'
+        '<a href="https://pinterest.com/pin/create/button/?url=%s&media=%s&description=%s" rel="noopener">Pinterest</a>'
+        '<a href="https://www.facebook.com/sharer/sharer.php?u=%s" rel="noopener">Facebook</a>'
+        "</div>"
+        % (
+            urllib.parse.quote(canonical, safe=""),
+            urllib.parse.quote(post["title"], safe=""),
+            urllib.parse.quote(canonical, safe=""),
+            urllib.parse.quote(share_image, safe=""),
+            urllib.parse.quote(post["title"], safe=""),
+            urllib.parse.quote(canonical, safe=""),
+        )
+    )
+
+    images = [share_image]
+    if post["hero_image"]:
+        images.insert(0, url("assets/img/%s-1600.jpg" % Path(post["hero_image"]).stem))
+
     article_ld = {
         "@context": "https://schema.org",
         "@type": "Article",
-        "@id": url("posts/%s.html" % post["slug"]) + "#article",
+        "@id": canonical + "#article",
         "headline": post["title"],
         "description": post["description"],
         "abstract": post["tldr"][0] if post["tldr"] else post["description"],
-        "image": [post["og_image"] or url("assets/og/pawcare-guide.png")],
+        "image": images,
         "datePublished": iso_date(post["date"]),
         "dateModified": iso_date(post["updated"]),
         "inLanguage": "en",
@@ -857,16 +1120,13 @@ def build_post(post: dict) -> str:
         "wordCount": len(strip_tags(post["html"]).split()),
         "author": {"@id": url("about.html") + "#author"},
         "publisher": {"@id": url() + "#organization"},
-        "mainEntityOfPage": {
-            "@type": "WebPage",
-            "@id": url("posts/%s.html" % post["slug"]),
-        },
+        "mainEntityOfPage": {"@type": "WebPage", "@id": canonical},
         "isPartOf": {"@id": url() + "#website"},
     }
     faq_ld = {
         "@context": "https://schema.org",
         "@type": "FAQPage",
-        "@id": url("posts/%s.html" % post["slug"]) + "#faq",
+        "@id": canonical + "#faq",
         "inLanguage": "en",
         "mainEntity": [
             {
@@ -888,12 +1148,7 @@ def build_post(post: dict) -> str:
                 "name": post["category"],
                 "item": url() + "#guides",
             },
-            {
-                "@type": "ListItem",
-                "position": 3,
-                "name": post["title"],
-                "item": url("posts/%s.html" % post["slug"]),
-            },
+            {"@type": "ListItem", "position": 3, "name": post["title"], "item": canonical},
         ],
     }
     head_extra = "\n".join([jsonld(article_ld), jsonld(faq_ld), jsonld(crumbs_ld)])
@@ -925,12 +1180,13 @@ def build_post(post: dict) -> str:
       <h1>{esc(post['title'])}</h1>
       <p class="post-standfirst">{esc(post['description'])}</p>
       <p class="post-meta">
-        <span>By {esc(SITE['author'])}</span>
+        <span class="byline">{esc(SITE['author'])}</span>
         <span>Published <time datetime="{post['date']}">{human_date(post['date'])}</time></span>
-        <span>Last reviewed <time datetime="{post['updated']}">{human_date(post['updated'])}</time></span>
+        <span>Reviewed <time datetime="{post['updated']}">{human_date(post['updated'])}</time></span>
         <span>{esc(post['reading'] or '6')} min read</span>
       </p>
     </header>
+    {hero_html}
 
     <aside class="tldr" aria-labelledby="tldr-title">
       <p class="tldr-title" id="tldr-title">The short answer</p>
@@ -969,6 +1225,7 @@ def build_post(post: dict) -> str:
 
     <footer class="post-foot">
       <div class="tag-row">{tags_html}</div>
+      {share_html}
       <p><a class="link-arrow" href="../index.html#guides">All guides</a></p>
     </footer>
   </div>
@@ -977,7 +1234,7 @@ def build_post(post: dict) -> str:
     return shell(
         title="%s | %s" % (post["title"], SITE["name"]),
         description=post["description"],
-        canonical=url("posts/%s.html" % post["slug"]),
+        canonical=canonical,
         body=body,
         prefix=prefix,
         og_type="article",
@@ -1032,6 +1289,123 @@ def build_page(md_name: str, schema_type: str = "WebPage", extra_ld: dict | None
         body=body,
         head_extra=jsonld(ld),
         body_class="page-%s" % slug,
+    )
+
+
+# --------------------------------------------------------------------------
+# contact form (backend-less, spam-gated)
+# --------------------------------------------------------------------------
+
+def contact_form() -> str:
+    """The contact form.
+
+    The form posts to FormSubmit, which forwards each submission to the editor's
+    inbox. The endpoint is stored base64'd in site.config.json so the address is
+    not sitting in plain text for a scraper to lift, and the action is set by
+    assets/main.js; the submit button stays disabled until it is. The honeypot
+    field plus a minimum fill time turn away most bots before that.
+    """
+    endpoint_b64 = SITE.get("contact_endpoint_b64", "")
+    next_url = url("contact.html") + "?sent=1"
+    topics = [
+        "A correction to a guide",
+        "A question about my pet",
+        "A privacy or data request",
+        "Something else",
+    ]
+    options = "".join('<option value="%s">%s</option>' % (esc(t), esc(t)) for t in topics)
+    return f"""
+<div class="form-card" id="contact-form">
+  <h2>Send a message</h2>
+  <p class="form-intro">Corrections, questions and privacy requests. Write in English or
+    Korean; replies come from the editor, usually within a few days.</p>
+
+  <form class="contact-form" method="POST" action="" data-endpoint="{endpoint_b64}" data-sent-note="Message sent. Thank you - it is in the editor's inbox.">
+    <div class="field">
+      <label for="cf-name">Your name</label>
+      <input type="text" id="cf-name" name="name" required maxlength="80" autocomplete="name">
+    </div>
+    <div class="field">
+      <label for="cf-email">Email</label>
+      <input type="email" id="cf-email" name="email" required maxlength="120" autocomplete="email">
+    </div>
+    <div class="field">
+      <label for="cf-topic">What is this about?</label>
+      <select id="cf-topic" name="topic" required>
+        {options}
+      </select>
+    </div>
+    <div class="field">
+      <label for="cf-message">Message <span class="hint">The page address helps if it is about a guide.</span></label>
+      <textarea id="cf-message" name="message" required maxlength="4000"></textarea>
+    </div>
+
+    <div class="hp" aria-hidden="true">
+      <label for="cf-company">Company</label>
+      <input type="text" id="cf-company" name="_honey" tabindex="-1" autocomplete="off">
+    </div>
+
+    <input type="hidden" name="_subject" value="PawCare Guide: contact form">
+    <input type="hidden" name="_template" value="table">
+    <input type="hidden" name="_captcha" value="false">
+    <input type="hidden" name="_next" value="{next_url}">
+
+    <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+    <div class="form-foot">
+      <button class="btn" type="submit" disabled>Send message</button>
+      <p class="form-note">No email address is published on this page. Your message goes
+        straight to the editor's inbox and is not used for anything else.</p>
+    </div>
+    <noscript>
+      <p class="form-note">This form needs JavaScript. You can also open an issue at
+        <a href="https://github.com/eompty">github.com/eompty</a>.</p>
+    </noscript>
+  </form>
+</div>
+"""
+
+
+def build_contact() -> str:
+    raw = (ROOT / "pages" / "contact.md").read_text(encoding="utf-8")
+    meta, body_md = parse_front_matter(raw)
+    ld = {
+        "@context": "https://schema.org",
+        "@type": "ContactPage",
+        "@id": url("contact.html"),
+        "name": meta.get("title", "Contact"),
+        "url": url("contact.html"),
+        "description": meta.get("description", SITE["description"]),
+        "inLanguage": "en",
+        "isPartOf": {"@id": url() + "#website"},
+        "publisher": {"@id": url() + "#organization"},
+    }
+    body = f"""
+<div class="wrap page-wrap">
+  <nav class="crumbs" aria-label="Breadcrumb">
+    <a href="index.html">Home</a><span aria-hidden="true">/</span>
+    <span>Contact</span>
+  </nav>
+  <header class="page-head">
+    <p class="kicker">Contact</p>
+    <h1>{esc(meta.get('title', 'Contact'))}</h1>
+    <p class="post-standfirst">{esc(meta.get('description', ''))}</p>
+  </header>
+
+  <div class="contact-grid">
+    {contact_form()}
+    <aside class="contact-aside">
+      {md_to_html(body_md)}
+    </aside>
+  </div>
+</div>
+"""
+    return shell(
+        title="%s | %s" % (meta.get("title", "Contact"), SITE["name"]),
+        description=meta.get("description", SITE["description"]),
+        canonical=url("contact.html"),
+        body=body,
+        head_extra=jsonld(ld),
+        body_class="page-contact",
     )
 
 
@@ -1303,102 +1677,213 @@ def build_404() -> str:
 # --------------------------------------------------------------------------
 
 
+FONT_DIR = ROOT / "tools" / "fonts"
+CREAM = (247, 243, 236)
+INK = (23, 22, 15)
+PINE = (34, 65, 47)
+CLAY = (168, 69, 44)
+
+
+def _font(name: str, size: int):
+    from PIL import ImageFont
+
+    return ImageFont.truetype(str(FONT_DIR / name), size)
+
+
+def _wrap(draw, text: str, font, width: int) -> list[str]:
+    words, lines, line = text.split(), [], ""
+    for word in words:
+        trial = (line + " " + word).strip()
+        if draw.textlength(trial, font=font) <= width:
+            line = trial
+        else:
+            if line:
+                lines.append(line)
+            line = word
+    if line:
+        lines.append(line)
+    return lines
+
+
+def _cover(path: Path, width: int, height: int):
+    """Crop-to-fill, so a 3:2 photo fits any card without stretching."""
+    from PIL import Image
+
+    im = Image.open(path).convert("RGB")
+    scale = max(width / im.width, height / im.height)
+    im = im.resize((round(im.width * scale), round(im.height * scale)), Image.LANCZOS)
+    left = (im.width - width) // 2
+    top = (im.height - height) // 2
+    return im.crop((left, top, left + width, top + height))
+
+
+def _draw_mark(draw, x: float, y: float, size: float, color, weight: float) -> None:
+    """The arch-and-pip brandmark, drawn with lines so it works on any background."""
+    r = size / 2
+    cx = x + r
+    draw.arc([x, y, x + size, y + size], 180, 360, fill=color, width=round(weight))
+    draw.line([(x + weight / 2, y + r), (x + weight / 2, y + size)], fill=color, width=round(weight))
+    draw.line([(x + size - weight / 2, y + r), (x + size - weight / 2, y + size)], fill=color, width=round(weight))
+    pip_w = size * 0.25
+    pip_top = y + size * 0.46
+    draw.polygon(
+        [
+            (cx, pip_top),
+            (cx - pip_w / 2, pip_top + size * 0.3),
+            (cx + pip_w / 2, pip_top + size * 0.3),
+        ],
+        fill=color,
+    )
+    draw.ellipse(
+        [cx - pip_w / 2, pip_top + size * 0.18, cx + pip_w / 2, pip_top + size * 0.5],
+        fill=color,
+    )
+
+
+def _shade_bottom(img, from_ratio: float = 0.3, alpha: int = 252):
+    from PIL import Image, ImageDraw
+
+    W, H = img.size
+    overlay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    d = ImageDraw.Draw(overlay)
+    start = int(H * from_ratio)
+    for y in range(start, H):
+        t = (y - start) / max(1, H - start)
+        d.line([(0, y), (W, y)], fill=(18, 17, 14, int(alpha * (t ** 1.25))))
+    return Image.alpha_composite(img.convert("RGBA"), overlay)
+
+
+def _share_card(photo: Path | None, kicker: str, title: str, footer: str, out: Path,
+                W: int = 1200, H: int = 630, title_size: int = 70, mark: bool = True) -> None:
+    """A 1200x630 Open Graph card: photo, bottom shade, kicker, serif headline."""
+    from PIL import Image, ImageDraw
+
+    if photo and photo.exists():
+        base = _cover(photo, W, H)
+        img = _shade_bottom(base)
+    else:
+        img = Image.new("RGBA", (W, H), CREAM + (255,))
+        d0 = ImageDraw.Draw(img)
+        d0.rectangle([0, 0, W, 10], fill=PINE)
+
+    draw = ImageDraw.Draw(img)
+    pad = 72
+    f_kick = _font("Inter-500.ttf", 21)
+    f_title = _font("Fraunces-600.ttf", title_size)
+    f_foot = _font("Inter-400.ttf", 19)
+
+    if mark:
+        # the top of the frame decides whether the mark reads better in ink or cream
+        light_top = True
+        if photo and photo.exists():
+            corner = img.convert("L").crop((0, 0, 300, 150))
+            light_top = (sum(corner.getdata()) / (300 * 150)) > 128
+        _draw_mark(draw, pad, 46, 44, PINE if light_top else CREAM, 6)
+
+    kicker = kicker.upper()
+    title_lines = _wrap(draw, title, f_title, W - pad * 2)
+    line_h = round(title_size * 1.12)
+    block_h = len(title_lines) * line_h
+    y_title = H - pad - 34 - block_h
+    draw.text((pad, y_title - 40), kicker, font=f_kick, fill=(236, 226, 208) if photo else PINE)
+    for i, line in enumerate(title_lines):
+        draw.text((pad, y_title + i * line_h), line, font=f_title, fill=CREAM if photo else INK)
+    draw.text((pad, H - pad + 2), footer, font=f_foot, fill=(228, 219, 203) if photo else (114, 105, 91))
+    img.convert("RGB").save(out, format="JPEG", quality=86, optimize=True, progressive=True)
+
+
+def _pin_card(photo: Path | None, kicker: str, title: str, deck: str, footer: str, out: Path) -> None:
+    """A 2:3 vertical card for Pinterest: photo on top, hook and promise below."""
+    from PIL import Image, ImageDraw
+
+    W, H = 1000, 1500
+    img = Image.new("RGBA", (W, H), CREAM + (255,))
+    top_h = 800
+    if photo and photo.exists():
+        img.paste(_cover(photo, W, top_h), (0, 0))
+    draw = ImageDraw.Draw(img)
+
+    pad = 78
+    _draw_mark(draw, pad, top_h + 48, 38, PINE, 5)
+    draw.text((pad + 54, top_h + 56), "PAWCARE GUIDE", font=_font("Inter-500.ttf", 20), fill=PINE)
+    draw.text((pad, top_h + 110), kicker.upper(), font=_font("Inter-500.ttf", 20), fill=CLAY)
+
+    # title: largest size that fits three lines above the deck
+    y_title = top_h + 152
+    room = 1250 - y_title
+    chosen, lines = 88, []
+    for size in range(88, 55, -4):
+        f = _font("Fraunces-600.ttf", size)
+        lines = _wrap(draw, title, f, W - pad * 2)
+        if len(lines) <= 3 and len(lines) * round(size * 1.1) <= room:
+            chosen = size
+            break
+    line_h = round(chosen * 1.1)
+    for i, line in enumerate(lines[:3]):
+        draw.text((pad, y_title + i * line_h), line, font=_font("Fraunces-600.ttf", chosen), fill=INK)
+
+    f_deck = _font("Inter-400.ttf", 32)
+    y_deck = y_title + len(lines[:3]) * line_h + 18
+    for i, line in enumerate(_wrap(draw, deck, f_deck, W - pad * 2)[:2]):
+        draw.text((pad, y_deck + i * 44), line, font=f_deck, fill=(59, 56, 46))
+
+    draw.line([(pad, H - 118), (W - pad, H - 118)], fill=(220, 208, 188), width=2)
+    draw.text((pad, H - 92), footer, font=_font("Inter-400.ttf", 23), fill=(114, 105, 91))
+    img.convert("RGB").save(out, format="JPEG", quality=86, optimize=True, progressive=True)
+
+
 def make_og_cards(posts: list[dict]) -> None:
     try:
-        from PIL import Image, ImageDraw, ImageFont
+        from PIL import Image, ImageDraw  # noqa: F401
     except Exception:
         print("  (Pillow not installed: skipping OG card images)")
         return
 
     out_dir = ROOT / "assets" / "og"
     out_dir.mkdir(parents=True, exist_ok=True)
+    host = HOST + PATH_PREFIX
 
-    serif_candidates = [
-        "/usr/share/fonts/truetype/liberation/LiberationSerif-Bold.ttf",
-        "/usr/share/fonts/truetype/liberation/LiberationSerif-Regular.ttf",
-        "/usr/share/fonts/truetype/dejavu/DejaVuSerif-Bold.ttf",
-        "/usr/share/fonts/truetype/freefont/FreeSerifBold.ttf",
-    ]
-    sans_candidates = [
-        "/usr/share/fonts/truetype/liberation/LiberationSans-Regular.ttf",
-        "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",
-        "/usr/share/fonts/truetype/freefont/FreeSans.ttf",
-    ]
+    home_photo = None
+    for candidate in (SITE.get("home_hero"), posts[0]["hero_image"] if posts else ""):
+        if candidate and (ROOT / candidate).exists():
+            home_photo = ROOT / candidate
+            break
 
-    def first_existing(paths):
-        for p in paths:
-            if Path(p).exists():
-                return str(p)
-        return None
-
-    serif = first_existing(serif_candidates)
-    sans = first_existing(sans_candidates)
-    if not serif or not sans:
-        print("  (no usable TTF found: skipping OG card images)")
-        return
-
-    W, H = 1200, 630
-    BG, INK, MUTED, ACCENT = (247, 243, 236), (25, 23, 19), (107, 98, 87), (168, 64, 42)
-
-    def wrap(draw, text, font, width):
-        words, lines, line = text.split(), [], ""
-        for w in words:
-            trial = (line + " " + w).strip()
-            if draw.textlength(trial, font=font) <= width:
-                line = trial
-            else:
-                if line:
-                    lines.append(line)
-                line = w
-        if line:
-            lines.append(line)
-        return lines
-
-    def draw_card(filename, kicker, title, footer):
-        img = Image.new("RGB", (W, H), BG)
-        d = ImageDraw.Draw(img)
-        d.rectangle([0, 0, W, 14], fill=ACCENT)
-        f_kick = ImageFont.truetype(sans, 26)
-        f_title = ImageFont.truetype(serif, 72)
-        f_foot = ImageFont.truetype(sans, 26)
-        d.text((80, 84), kicker.upper(), font=f_kick, fill=ACCENT)
-        lines = wrap(d, title, f_title, W - 160)[:4]
-        y = 150
-        for line in lines:
-            d.text((80, y), line, font=f_title, fill=INK)
-            y += 84
-        d.text((80, H - 108), footer, font=f_foot, fill=MUTED)
-        # paw mark
-        cx, cy, r = W - 120, H - 110, 11
-        for dx, dy, rr in ((-26, -14, 10), (-9, -24, 10), (9, -24, 10), (26, -14, 10), (0, 6, 20)):
-            d.ellipse([cx + dx - rr, cy + dy - rr, cx + dx + rr, cy + dy + rr], fill=ACCENT)
-        img.save(out_dir / filename, optimize=True)
-
-    draw_card(
-        "pawcare-guide.png",
+    _share_card(
+        home_photo,
         "Dog and cat care, sourced",
         "Answer first. Sources named.",
-        HOST + PATH_PREFIX,
+        host,
+        out_dir / "pawcare-guide.jpg",
     )
-    for post in posts:
-        draw_card(
-            "%s.png" % post["slug"],
-            "%s - %s" % (SITE["name"], post["category"]),
-            post["title"],
-            HOST + PATH_PREFIX,
-        )
-        post["og_image"] = url("assets/og/%s.png" % post["slug"])
 
-    # home-screen icon
-    icon = Image.new("RGB", (180, 180), ACCENT)
+    for post in posts:
+        photo = ROOT / post["hero_image"] if post["hero_image"] else None
+        _share_card(
+            photo,
+            "%s \u00b7 %s" % (SITE["name"], post["category"]),
+            post["title"],
+            host,
+            out_dir / ("%s.jpg" % post["slug"]),
+            title_size=64,
+        )
+        _pin_card(
+            photo,
+            post["category"],
+            post.get("og_hook") or post["title"],
+            post.get("og_deck") or post["description"],
+            host + "/posts/%s.html" % post["slug"],
+            out_dir / ("%s-pinterest.jpg" % post["slug"]),
+        )
+        post["og_image"] = url("assets/og/%s.jpg" % post["slug"])
+
+    # home-screen icon: the brandmark in cream on pine
+    size = 180
+    icon = Image.new("RGB", (size, size), PINE)
     di = ImageDraw.Draw(icon)
-    cream = (247, 243, 236)
-    for cx, cy, rx, ry in ((58, 70, 15, 19), (90, 60, 15, 19), (122, 70, 15, 19),
-                          (146, 96, 14, 17), (34, 96, 14, 17)):
-        di.ellipse([cx - rx, cy - ry, cx + rx, cy + ry], fill=cream)
-    di.ellipse([90 - 40, 128 - 34, 90 + 40, 128 + 34], fill=cream)
+    _draw_mark(di, 40, 46, 100, CREAM, 13)
     icon.save(ROOT / "assets" / "apple-touch-icon.png", optimize=True)
-    print("  OG cards: assets/og/*.png")
+    print("  OG cards: assets/og/*.jpg")
 
 
 # --------------------------------------------------------------------------
@@ -1412,14 +1897,7 @@ def main() -> None:
     # rebuild post pages once og_image paths are known
     (ROOT / "index.html").write_text(build_index(posts), encoding="utf-8")
     (ROOT / "about.html").write_text(build_about(posts), encoding="utf-8")
-    (ROOT / "contact.html").write_text(
-        build_page(
-            "contact.md",
-            "ContactPage",
-            {"mainEntity": {"@type": "Organization", "@id": url() + "#organization"}},
-        ),
-        encoding="utf-8",
-    )
+    (ROOT / "contact.html").write_text(build_contact(), encoding="utf-8")
     (ROOT / "privacy.html").write_text(
         build_page("privacy.md", "PrivacyPolicy"), encoding="utf-8"
     )

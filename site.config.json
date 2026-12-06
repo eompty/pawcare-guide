@@ -6,6 +6,10 @@
   "description": "Short, source-cited guides to dog and cat nutrition, behavior and preventive health, with the numbers and the veterinary source behind every answer.",
   "author": "PawCare Guide Editorial",
   "email": "eomblog@gmail.com",
+  "contact_endpoint_b64": "aHR0cHM6Ly9mb3Jtc3VibWl0LmNvL2VvbWJsb2dAZ21haWwuY29t",
+  "home_hero": "assets/src/apple-plate.jpg",
+  "home_hero_alt": "A cored apple cut into thick wedges on linen, beside a small dish holding the stem and seeds",
+  "home_hero_note": "Plate 01 &middot; Apples, cored",
   "lang": "en",
   "locale": "en_US",
   "published": "2026-12-05"
