@@ -75,6 +75,7 @@ pages/about.md        the E-E-A-T page: who writes, standards, disclaimer
 assets/style.css      the whole design, light and dark
 assets/main.js        theme toggle and topic filter
 assets/og/            generated social cards
+markdown/             raw Markdown copies of each guide (for AI agents, rel=alternate)
 ads.txt               AdSense placeholder, safe to leave as comments
 llms.txt, llms-full.txt, sitemap.xml, robots.txt, rss.xml   generated
 ```

@@ -16,7 +16,7 @@ last-reviewed dates. Content is educational, not a diagnosis.
 - [Sitemap](https://eompty.github.io/pawcare-guide/sitemap.xml): every URL on the site.
 - [RSS feed](https://eompty.github.io/pawcare-guide/rss.xml): new guides as they publish.
 - [Full text for language models](https://eompty.github.io/pawcare-guide/llms-full.txt): the complete text of every guide in one file, for retrieval and citation.
-
+- Raw Markdown of any guide: swap the post path for `/markdown/<slug>.md`, linked from each page as `rel="alternate" type="text/markdown"`.
 ## Topics
 - Nutrition: Can Dogs Eat Apples? How Much Is Safe, and What to Avoid
 

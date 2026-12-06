@@ -695,6 +695,7 @@ def build_index(posts: list[dict]) -> str:
             "height": 630,
         },
         "description": SITE["description"],
+        "sameAs": ["https://github.com/eompty"],
     }
     item_list = {
         "@context": "https://schema.org",
@@ -872,6 +873,21 @@ def build_post(post: dict) -> str:
         ],
     }
     head_extra = "\n".join([jsonld(article_ld), jsonld(faq_ld), jsonld(crumbs_ld)])
+    head_extra += (
+        "\n    <meta property=\"article:published_time\" content=\"%s\">"
+        "\n    <meta property=\"article:modified_time\" content=\"%s\">"
+        "\n    <meta property=\"article:section\" content=\"%s\">"
+        "\n    <meta property=\"article:author\" content=\"%s\">"
+        "\n    <link rel=\"alternate\" type=\"text/markdown\" href=\"../markdown/%s.md\" title=\"%s\">"
+        % (
+            iso_date(post["date"]),
+            iso_date(post["updated"]),
+            esc(post["category"]),
+            esc(SITE["author"]),
+            post["slug"],
+            esc(post["title"]),
+        )
+    )
 
     body = f"""
 <article class="post">
@@ -1169,6 +1185,8 @@ def build_llms(posts: list[dict]) -> str:
         "- [RSS feed](%s): new guides as they publish." % url("rss.xml"),
         "- [Full text for language models](%s): the complete text of every guide in one"
         " file, for retrieval and citation." % url("llms-full.txt"),
+        "- Raw Markdown of any guide: swap the post path for `/markdown/<slug>.md`,"
+        " linked from each page as `rel=\"alternate\" type=\"text/markdown\"`."
         "",
         "## Topics",
     ]
@@ -1394,6 +1412,18 @@ def main() -> None:
     (ROOT / "llms.txt").write_text(build_llms(posts), encoding="utf-8")
     (ROOT / "llms-full.txt").write_text(build_llms_full(posts), encoding="utf-8")
     (ROOT / "robots.txt").write_text(build_robots(), encoding="utf-8")
+
+    # raw Markdown copies, for agents that would rather read the source than the HTML
+    md_dir = ROOT / "markdown"
+    md_dir.mkdir(exist_ok=True)
+    for post in posts:
+        (md_dir / (post["slug"] + ".md")).write_text(
+            post["path"].read_text(encoding="utf-8"), encoding="utf-8"
+        )
+    keep = {p["slug"] for p in posts}
+    for stale in md_dir.glob("*.md"):
+        if stale.stem not in keep:
+            stale.unlink()
 
     cname = build_cname()
     if cname:
