@@ -171,6 +171,14 @@ def strip_tags(fragment: str) -> str:
 # posts/<slug>.html.
 _PREFIX = ""
 _FIG_COUNT = 0
+DEFAULT_SOURCE_NOTE = (
+    "Figures are rounded for readability; check the linked source for the full data."
+)
+DEFAULT_DISCLAIMER = (
+    "This guide is educational. If your dog is showing signs of hypothermia or frostbite, "
+    "is struggling to breathe, or has eaten something toxic, call your vet or an emergency "
+    "clinic now."
+)
 PHOTO_WIDTHS = (480, 960, 1600)
 
 
@@ -720,6 +728,8 @@ def load_posts() -> list[dict]:
         body_without_faq = body
         if faq_match:
             body_without_faq = body[: faq_match.start()] + body[faq_match.end():]
+        # every guide numbers its own figures from 1, whatever order the posts load in
+        reset_figures()
         rendered = md_to_html(body_without_faq)
 
         carousel_slides, carousel_head = load_carousel(path)
@@ -759,6 +769,8 @@ def load_posts() -> list[dict]:
                 "og_hook": meta.get("og_hook", ""),
                 "og_deck": meta.get("og_deck", ""),
                 "hero_credit": meta.get("hero_credit", ""),
+                "source_note": meta.get("source_note", ""),
+                "disclaimer": meta.get("disclaimer", ""),
                 "carousel": carousel_slides,
                 "carousel_head": carousel_head,
             }
@@ -1434,16 +1446,11 @@ def build_post(post: dict) -> str:
     <section class="post-sources" aria-labelledby="sources-title">
       <h2 id="sources-title">Sources</h2>
       <ol>{sources_html}</ol>
-      <p class="source-note">Figures are rounded for readability; check the linked source for the
-        full data. Nutritional values are for raw apple with skin, per 100&nbsp;g,
-        from USDA FoodData Central.</p>
+      <p class="source-note">{esc(post['source_note'] or DEFAULT_SOURCE_NOTE)}</p>
     </section>
 
     <aside class="post-disclaimer">
-      <p><strong>Not veterinary advice.</strong> This guide is educational. Feeding amounts
-        depend on your dog's weight, age, health and the rest of their diet, so confirm any
-        change with your veterinarian. If your dog is choking, vomiting repeatedly, or has eaten
-        something containing xylitol, call your vet or an emergency clinic now.</p>
+      <p><strong>Not veterinary advice.</strong> {esc(post['disclaimer'] or DEFAULT_DISCLAIMER)}</p>
     </aside>
 
     <footer class="post-foot">
@@ -1788,8 +1795,8 @@ def build_llms(posts: list[dict]) -> str:
         " at %s. Each guide" % (SITE["name"], SITE.get("publisher", "EomBlog"),
                                 SITE.get("base_url", "https://eomblog.com")),
         "opens with a three-line answer, gives measurable amounts and a table, names the",
-        "veterinary source for every claim (ASPCA Animal Poison Control, AVMA, Merck",
-        "Veterinary Manual, WSAVA, USDA FoodData Central) and carries published and",
+        "veterinary source for every claim (AVMA, AAHA, Cornell, Merck Veterinary Manual,",
+        "ASPCA, WSAVA, USDA FoodData Central) and carries published and",
         "last-reviewed dates. Content is educational, not a diagnosis.",
         "",
         "## Guides",
