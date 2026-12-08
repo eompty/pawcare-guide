@@ -173,6 +173,10 @@ clickbait, no invented numbers, and the headline must be one that the guide actu
 
 ## Checklist before pushing
 
+- [ ] Header bar checked from 320 px up: the mark, `PawCare Guide / by EomBlog`, `Guides`,
+      `Topics`, `RSS` and the theme button all sit on one line with at least 12 px of air at the
+      right edge (`python3 tools/headcheck.py` prints the margin for every width). `About` and
+      `Contact` step out of the bar below 700 px and 560 px and stay in the footer.
 - [ ] Hero image present, alt text written, caption says something.
 - [ ] Three or more photographs in total (hero included), and two or more infographics.
 - [ ] Summary carousel present: 4 or 5 cards, every number matching the body text, `alt` on
@@ -180,6 +184,7 @@ clickbait, no invented numbers, and the headline must be one that the guide actu
 - [ ] Every number in a figure matches the body text and the linked source.
 - [ ] Units are US-first (`lb`, `oz`, `cups`, `°F`) with the metric in parentheses; nutrient
       masses stay in `g`/`mg`.
-- [ ] Checked at 375 px, 768 px and 1440 px, and in dark mode; no horizontal overflow at 375 px,
-      and at 1440 x 900 the whole summary block (heading, card, controls) fits one screen.
+- [ ] Checked at 320 px, 375 px, 768 px and 1440 px, and in dark mode; no horizontal overflow at
+      any of them, and at 1440 x 900 the whole summary block (heading, card, controls) fits one
+      screen.
 - [ ] `python3 build.py --strict` and `python3 tools/verify.py` both clean.
