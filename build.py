@@ -806,6 +806,14 @@ HEADER = """
 </header>
 """
 
+# One button on every page. It sits outside <main> and is revealed by CSS once
+# the reader is 400px down; main.js only toggles the class and scrolls.
+TO_TOP = """
+<button class="to-top" type="button" data-to-top aria-label="Back to top" title="Back to top">
+  <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 18.4V6.3M6.7 11.6 12 6.3l5.3 5.3" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+</button>
+"""
+
 FOOTER = """
 <footer class="site-foot">
   <div class="wrap foot-inner">
@@ -942,9 +950,10 @@ def shell(
     )
     return (
         "<!doctype html>\n<html lang=\"%s\">\n<head>%s</head>\n"
-        "<body class=\"%s\">\n%s\n<main id=\"main\">\n%s\n</main>\n%s\n"
+        "<body class=\"%s\">\n%s\n<main id=\"main\">\n%s\n</main>\n%s\n%s\n"
         '<script src="%sassets/main.js?v=%s" defer></script>\n</body>\n</html>\n'
-        % (SITE["lang"], head, body_class, header, body, footer, prefix, asset_version("main.js"))
+        % (SITE["lang"], head, body_class, header, body, footer, TO_TOP,
+           prefix, asset_version("main.js"))
     )
 
 
