@@ -226,28 +226,39 @@ html[data-theme="dark"] .theme-icon {
 }
 
 @media (max-width: 700px) {
-  .site-nav { gap: .85rem; }
+  .head-inner { gap: .8rem; }
+  .site-nav { gap: .9rem; }
   .site-nav a { font-size: .68rem; letter-spacing: .07em; }
+  /* About lives in the footer; the bar keeps the labels a phone can still read */
   .site-nav a:nth-child(3) { display: none; }
   .brand-word { font-size: 1.16rem; }
 }
-@media (max-width: 420px) {
+@media (max-width: 560px) {
+  /* Contact steps out too. Guides, Topics, RSS and the theme button stay at
+     every width down to 320px, so the last button is never cut off. */
   .site-nav a:nth-child(4) { display: none; }
-  .site-nav a:nth-child(5) { display: none; }
-  .site-nav { gap: .7rem; }
+  .site-nav { gap: .75rem; }
   .brand-mark { width: 1.5rem; height: 1.5rem; }
   .brand-word { font-size: 1.08rem; }
   .brand-by { font-size: .5rem; letter-spacing: .14em; }
 }
-@media (max-width: 380px) {
+@media (max-width: 400px) {
   /* the header has to stay on one line: below this the brand comes down a step */
+  .head-inner { gap: .55rem; }
   .site-nav { gap: .55rem; }
-  .brand-mark { width: 1.35rem; height: 1.35rem; }
-  .brand-word { font-size: 1rem; }
+  .site-nav a { font-size: .62rem; letter-spacing: .03em; }
+  .brand { gap: .45rem; }
+  .brand-word { font-size: .98rem; }
 }
-@media (max-width: 340px) {
-  /* one more label steps aside so 320px still fits without a sideways scroll */
-  .site-nav a:nth-child(2) { display: none; }
+@media (max-width: 345px) {
+  .head-inner { gap: .5rem; }
+  .site-nav { gap: .45rem; }
+  .site-nav a { font-size: .58rem; letter-spacing: .02em; }
+  .brand { gap: .4rem; }
+  .brand-mark { width: 1.2rem; height: 1.2rem; }
+  .brand-word { font-size: .9rem; letter-spacing: -.03em; }
+  .brand-by { font-size: .46rem; letter-spacing: .1em; }
+  .theme-toggle { width: 1.9rem; height: 1.9rem; }
 }
 
 /* --- home hero --------------------------------------------------------- */
