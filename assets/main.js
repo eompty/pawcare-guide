@@ -35,6 +35,41 @@
     if (!root.getAttribute("data-theme")) paint();
   });
 
+  /* ---- back to top ----------------------------------------------------
+     The button is in the markup of every page; here it fades in once the
+     reader is about a screen down, stands aside at the footer so it never
+     covers the last lines, and returns to the top on a tap. */
+  var toTop = document.querySelector("[data-to-top]");
+  if (toTop) {
+    var foot = document.querySelector(".site-foot");
+    var topFrame = false;
+
+    function paintToTop() {
+      var y = window.pageYOffset || document.documentElement.scrollTop || 0;
+      var atFoot = foot ? foot.getBoundingClientRect().top < window.innerHeight - 8 : false;
+      toTop.classList.toggle("is-on", y > 400 && !atFoot);
+    }
+
+    function queueToTop() {
+      if (topFrame) return;
+      topFrame = true;
+      window.requestAnimationFrame(function () {
+        topFrame = false;
+        paintToTop();
+      });
+    }
+
+    window.addEventListener("scroll", queueToTop, { passive: true });
+    window.addEventListener("resize", queueToTop, { passive: true });
+
+    toTop.addEventListener("click", function () {
+      var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      window.scrollTo({ top: 0, behavior: reduce ? "auto" : "smooth" });
+    });
+
+    paintToTop();
+  }
+
   /* ---- topic filter -------------------------------------------------- */
   var grid = document.getElementById("guideGrid");
   var chips = Array.prototype.slice.call(document.querySelectorAll("[data-filter]"));
