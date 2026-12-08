@@ -226,28 +226,39 @@ html[data-theme="dark"] .theme-icon {
 }
 
 @media (max-width: 700px) {
-  .site-nav { gap: .85rem; }
+  .head-inner { gap: .8rem; }
+  .site-nav { gap: .9rem; }
   .site-nav a { font-size: .68rem; letter-spacing: .07em; }
+  /* About lives in the footer; the bar keeps the labels a phone can still read */
   .site-nav a:nth-child(3) { display: none; }
   .brand-word { font-size: 1.16rem; }
 }
-@media (max-width: 420px) {
+@media (max-width: 560px) {
+  /* Contact steps out too. Guides, Topics, RSS and the theme button stay at
+     every width down to 320px, so the last button is never cut off. */
   .site-nav a:nth-child(4) { display: none; }
-  .site-nav a:nth-child(5) { display: none; }
-  .site-nav { gap: .7rem; }
+  .site-nav { gap: .75rem; }
   .brand-mark { width: 1.5rem; height: 1.5rem; }
   .brand-word { font-size: 1.08rem; }
   .brand-by { font-size: .5rem; letter-spacing: .14em; }
 }
-@media (max-width: 380px) {
+@media (max-width: 400px) {
   /* the header has to stay on one line: below this the brand comes down a step */
+  .head-inner { gap: .55rem; }
   .site-nav { gap: .55rem; }
-  .brand-mark { width: 1.35rem; height: 1.35rem; }
-  .brand-word { font-size: 1rem; }
+  .site-nav a { font-size: .62rem; letter-spacing: .03em; }
+  .brand { gap: .45rem; }
+  .brand-word { font-size: .98rem; }
 }
-@media (max-width: 340px) {
-  /* one more label steps aside so 320px still fits without a sideways scroll */
-  .site-nav a:nth-child(2) { display: none; }
+@media (max-width: 345px) {
+  .head-inner { gap: .5rem; }
+  .site-nav { gap: .45rem; }
+  .site-nav a { font-size: .58rem; letter-spacing: .02em; }
+  .brand { gap: .4rem; }
+  .brand-mark { width: 1.2rem; height: 1.2rem; }
+  .brand-word { font-size: .9rem; letter-spacing: -.03em; }
+  .brand-by { font-size: .46rem; letter-spacing: .1em; }
+  .theme-toggle { width: 1.9rem; height: 1.9rem; }
 }
 
 /* --- home hero --------------------------------------------------------- */
@@ -579,7 +590,6 @@ section.block { padding-block: clamp(2.2rem, 5vw, 3.6rem); }
 .figure--photo .plate-frame { overflow: hidden; border: 1px solid var(--line); border-radius: var(--radius); background: var(--paper-2); aspect-ratio: 3 / 2; }
 .figure--photo img { width: 100%; height: 100%; object-fit: cover; }
 .figure--photo figcaption { border-top: 0; padding: .65rem 0 0; display: flex; justify-content: space-between; gap: 1rem; }
-.figure--photo figcaption > span:first-child { min-width: 0; }
 .figure--photo figcaption > span:last-child { flex: none; white-space: nowrap; }
 @media (max-width: 560px) {
   /* on a phone the credit sits under the caption instead of squeezing it into a column */
@@ -1095,53 +1105,3 @@ tbody td:first-child { font-weight: 500; color: var(--ink); }
   .steps { grid-template-columns: repeat(4, 1fr); gap: 1.3rem; }
   .steps li { border-top: 1px solid var(--line); padding-top: .8rem; }
 }
-
-/* --- figure: daily water --------------------------------------------- */
-
-.water-bar span::after { display: none; }
-
-.h2o { display: grid; gap: .85rem; }
-.h2o-row { display: grid; gap: .3rem; }
-.h2o-label { font-size: .84rem; font-weight: 600; margin: 0; display: flex; gap: .4rem; align-items: baseline; flex-wrap: wrap; }
-.h2o-label span { font-weight: 400; color: var(--muted); font-size: .74rem; }
-.h2o-track { display: flex; height: 1.05rem; border-radius: 2px; overflow: hidden; background: var(--line-soft); }
-.h2o-food { background: var(--clay); }
-.h2o-bowl { background: var(--brand); }
-.h2o-value { font-size: .78rem; color: var(--ink-2); margin: 0; font-variant-numeric: tabular-nums; }
-.h2o-value span { color: var(--muted); margin-left: .35rem; font-size: .72rem; }
-.h2o-key { list-style: none; display: flex; flex-wrap: wrap; gap: .4rem 1rem; margin: .2rem 0 0; padding: 0; font-size: .74rem; color: var(--ink-2); }
-.h2o-key li { display: flex; align-items: center; gap: .4rem; }
-.h2o-swatch { width: .7rem; height: .7rem; border-radius: 2px; display: inline-block; }
-.h2o-sw-food { background: var(--clay); }
-.h2o-sw-bowl { background: var(--brand); }
-.h2o-axis { font-size: .7rem; color: var(--muted); margin: .1rem 0 0; border-top: 1px solid var(--line-soft); padding-top: .5rem; }
-
-@media (min-width: 560px) {
-  .h2o-row { grid-template-columns: 7.5rem 1fr 9rem; align-items: center; gap: .8rem; }
-  .h2o-value { text-align: right; }
-  .h2o-value span { display: block; margin: .1rem 0 0; }
-}
-
-.numlist { list-style: none; margin: 0; padding: 0; display: grid; gap: .85rem; }
-.numlist li { display: grid; grid-template-columns: 1.9rem 1fr; gap: .7rem; border-top: 1px solid var(--line-soft); padding-top: .8rem; }
-.numlist li:first-child { border-top: 0; padding-top: 0; }
-.numlist-num { font-family: var(--serif); font-size: .95rem; color: var(--clay); font-variant-numeric: tabular-nums; }
-.numlist-name { display: block; font-size: .95rem; font-weight: 600; letter-spacing: -.01em; margin-bottom: .15rem; }
-.numlist-copy { font-size: .84rem; color: var(--ink-2); margin: 0; line-height: 1.5; }
-
-.thresh { display: grid; gap: .55rem; }
-.thresh-track { display: flex; height: 1.45rem; border-radius: 3px; overflow: hidden; }
-.thresh-zone { display: flex; align-items: center; justify-content: center; min-width: 0; }
-.thresh-zone span { font-size: .58rem; letter-spacing: .09em; text-transform: uppercase; font-weight: 700; color: var(--surface); padding: 0 .15rem; overflow: hidden; white-space: nowrap; }
-.z-low { background: var(--sand); }
-.z-low span { color: var(--muted); }
-.z-ok { background: var(--brand); }
-.z-grey { background: color-mix(in srgb, var(--clay) 42%, var(--paper)); }
-.z-flag { background: var(--clay); }
-.thresh-ticks { position: relative; height: 1.35rem; font-size: .62rem; color: var(--muted); font-variant-numeric: tabular-nums; }
-.thresh-ticks span { position: absolute; top: 0; transform: translateX(-50%); display: grid; gap: .05rem; text-align: center; white-space: nowrap; }
-.thresh-ticks span:first-child { transform: none; text-align: left; }
-.thresh-ticks em { font-style: italic; color: var(--clay); font-size: .58rem; }
-.thresh-legend { list-style: none; margin: .1rem 0 0; padding: 0; display: grid; gap: .35rem; font-size: .78rem; color: var(--ink-2); line-height: 1.45; }
-.thresh-legend b { color: var(--ink); }
-.thresh-axis { display: flex; justify-content: space-between; gap: 1rem; font-size: .64rem; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); margin: 0; border-top: 1px solid var(--line-soft); padding-top: .45rem; }
