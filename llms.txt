@@ -9,6 +9,7 @@ Veterinary Manual, WSAVA, USDA FoodData Central) and carries published and
 last-reviewed dates. Content is educational, not a diagnosis.
 
 ## Guides
+- [Why Does My Dog Keep Licking Their Paws? 8 Causes and How to Stop It](https://eomblog.com/posts/why-does-my-dog-lick-paws.html): Constant paw licking is an itch, an infection, a pain or a habit - and the number of paws narrows it fast. Eight causes, the two-week test, and when to call.
 - [Can Dogs Eat Apples? How Much Is Safe, and What to Avoid](https://eomblog.com/posts/can-dogs-eat-apples-safely.html): Yes, plain apple wedges are safe for most dogs. Core it, lose the seeds, and keep apple inside the 10% treat budget: the weight-by-weight math.
 
 ## Reference
@@ -18,6 +19,7 @@ last-reviewed dates. Content is educational, not a diagnosis.
 - [Full text for language models](https://eomblog.com/llms-full.txt): the complete text of every guide in one file, for retrieval and citation.
 - Raw Markdown of any guide: swap the post path for `/markdown/<slug>.md`, linked from each page as `rel="alternate" type="text/markdown"`.
 ## Topics
+- Behavior: Why Does My Dog Keep Licking Their Paws? 8 Causes and How to Stop It
 - Nutrition: Can Dogs Eat Apples? How Much Is Safe, and What to Avoid
 
 ## Citation

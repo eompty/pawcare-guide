@@ -1105,3 +1105,173 @@ tbody td:first-child { font-weight: 500; color: var(--ink); }
   .steps { grid-template-columns: repeat(4, 1fr); gap: 1.3rem; }
   .steps li { border-top: 1px solid var(--line); padding-top: .8rem; }
 }
+
+/* --- figure: one paw, or four ---------------------------------------- */
+
+.splitpaw { display: grid; gap: .9rem; }
+.splitpaw-col {
+  border: 1px solid var(--line);
+  border-top: 3px solid var(--clay);
+  border-radius: var(--radius);
+  background: var(--paper);
+  padding: 1rem 1.05rem 1.1rem;
+}
+.splitpaw-col--wide { border-top-color: var(--brand); }
+.splitpaw-count {
+  font-size: .6rem;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  font-weight: 700;
+  color: var(--muted);
+  margin: 0 0 .25rem;
+}
+.splitpaw-title { font-size: 1.24rem; margin: 0 0 .6rem; }
+.splitpaw-list { list-style: none; margin: 0 0 .8rem; padding: 0; display: grid; gap: .45rem; }
+.splitpaw-list li {
+  font-size: .82rem;
+  color: var(--ink-2);
+  line-height: 1.45;
+  padding-left: .9rem;
+  position: relative;
+}
+.splitpaw-list li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: .52rem;
+  width: .38rem;
+  height: .38rem;
+  border-radius: 50%;
+  background: var(--clay);
+}
+.splitpaw-col--wide .splitpaw-list li::before { background: var(--brand); }
+.splitpaw-note {
+  margin: 0;
+  padding-top: .55rem;
+  border-top: 1px solid var(--line);
+  font-size: .74rem;
+  color: var(--ink-2);
+  line-height: 1.45;
+}
+
+@media (min-width: 700px) {
+  .splitpaw { grid-template-columns: 1fr 1fr; gap: 1rem; }
+}
+
+/* --- figure: the lick loop ------------------------------------------- */
+
+.loop { list-style: none; margin: 0; padding: 0; display: grid; gap: .9rem; counter-reset: none; }
+.loop li {
+  display: grid;
+  grid-template-columns: 1.55rem 1fr;
+  gap: .55rem;
+  border-left: 1px solid var(--line);
+  padding-left: 0;
+}
+.loop-num {
+  font-family: var(--serif);
+  font-size: .9rem;
+  color: var(--clay);
+  background: var(--surface);
+  align-self: start;
+  padding: .12rem 0 .1rem;
+  font-variant-numeric: tabular-nums;
+}
+.loop-name { font-size: .98rem; margin: 0 0 .2rem; letter-spacing: -.01em; }
+.loop-body p { font-size: .8rem; color: var(--ink-2); line-height: 1.5; margin: 0; }
+.loop-back .loop-name { color: var(--clay-ink); }
+.loop-return {
+  margin: .9rem 0 0;
+  padding-top: .6rem;
+  border-top: 1px solid var(--line);
+  font-size: .76rem;
+  color: var(--muted);
+  display: flex;
+  gap: .45rem;
+  align-items: baseline;
+}
+.loop-return span { color: var(--clay); font-size: 1rem; line-height: 1; }
+
+/* --- figure: eight causes -------------------------------------------- */
+
+.causes8 { display: grid; gap: .7rem; }
+.cause8 {
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--paper);
+  padding: .85rem .95rem .9rem;
+  display: grid;
+  grid-template-columns: 1.7rem 1fr;
+  column-gap: .6rem;
+}
+.cause8-num {
+  grid-row: 1 / span 3;
+  font-family: var(--serif);
+  font-size: .95rem;
+  color: var(--clay);
+  margin: 0;
+  font-variant-numeric: tabular-nums;
+}
+.cause8-name { font-size: .95rem; margin: 0 0 .3rem; letter-spacing: -.01em; }
+.cause8-sign, .cause8-move { font-size: .77rem; color: var(--ink-2); line-height: 1.45; margin: 0 0 .3rem; }
+.cause8-move { margin-bottom: 0; }
+.cause8-sign span, .cause8-move span {
+  display: block;
+  font-size: .54rem;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  font-weight: 700;
+  color: var(--muted);
+  margin-bottom: .05rem;
+}
+.cause8-move span { color: var(--brand); }
+
+@media (min-width: 660px) {
+  .causes8 { grid-template-columns: 1fr 1fr; gap: .8rem; }
+}
+
+/* --- figure: two weeks, then eight ----------------------------------- */
+
+.phases { display: grid; gap: .9rem; }
+.phase {
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--paper);
+  padding: .95rem 1rem 1rem;
+}
+.phase-time {
+  font-size: .58rem;
+  letter-spacing: .13em;
+  text-transform: uppercase;
+  font-weight: 700;
+  color: var(--clay-ink);
+  margin: 0 0 .25rem;
+}
+.phase-name { font-size: 1.1rem; margin: 0 0 .55rem; }
+.phase-bar { height: .55rem; background: var(--line-soft); border-radius: 2px; overflow: hidden; margin-bottom: .7rem; }
+.phase-bar span { display: block; height: 100%; background: var(--clay); }
+.phase--long .phase-bar span { background: var(--brand); }
+.phase-list { list-style: none; margin: 0 0 .75rem; padding: 0; display: grid; gap: .35rem; }
+.phase-list li { font-size: .79rem; color: var(--ink-2); line-height: 1.45; padding-left: .85rem; position: relative; }
+.phase-list li::before { content: ""; position: absolute; left: 0; top: .5rem; width: .32rem; height: .32rem; border-radius: 50%; background: var(--muted); }
+.phase-check {
+  margin: 0;
+  padding-top: .55rem;
+  border-top: 1px solid var(--line);
+  font-size: .75rem;
+  color: var(--ink-2);
+  line-height: 1.45;
+}
+.phase-check b { color: var(--ink); }
+
+@media (min-width: 660px) {
+  .phases { grid-template-columns: 1fr 1.35fr; gap: 1rem; }
+}
+
+/* Inside .prose, a bare `h3` rule outranks a single class, so figure headings
+   need to restate their size here or every figure title grows and gains a top margin. */
+.figure h3 { margin-top: 0; margin-bottom: .3rem; }
+.figure .splitpaw-title { font-size: 1.24rem; margin: 0 0 .6rem; }
+.figure .loop-name { font-size: .98rem; margin: 0 0 .2rem; }
+.figure .cause8-name { font-size: .95rem; margin: 0 0 .3rem; }
+.figure .phase-name { font-size: 1.1rem; margin: 0 0 .55rem; }
