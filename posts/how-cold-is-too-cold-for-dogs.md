@@ -2,8 +2,8 @@
 title: How Cold Is Too Cold for Dogs? A Winter Walk Chart by Size, Coat and Wind Chill
 description: Below 45 °F some dogs start to chill, and below 20 °F every dog is at risk. The walk chart by size, the first signs, and the check at the door.
 slug: how-cold-is-too-cold-for-dogs
-date: 2026-12-07
-updated: 2026-12-07
+date: 2026-12-08
+updated: 2026-12-08
 category: Safety
 tags: cold weather, winter, hypothermia, frostbite, dog walking
 reading: 15
