@@ -1105,3 +1105,162 @@ tbody td:first-child { font-weight: 500; color: var(--ink); }
   .steps { grid-template-columns: repeat(4, 1fr); gap: 1.3rem; }
   .steps li { border-top: 1px solid var(--line); padding-top: .8rem; }
 }
+
+/* --- figure: the seven colors of vomit ------------------------------ */
+
+.vcol { display: grid; gap: .8rem; }
+.vcol-card {
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--paper);
+  padding: .8rem .9rem .85rem;
+}
+.vcol-swatch {
+  display: inline-block;
+  width: .95rem;
+  height: .95rem;
+  border-radius: 50%;
+  border: 1px solid rgba(0, 0, 0, .2);
+  margin-right: .5rem;
+  vertical-align: baseline;
+  transform: translateY(.06rem);
+}
+.vcol-sw-foam { background: #f7f0e2; }
+.vcol-sw-yellow { background: #dfb63c; }
+.vcol-sw-green { background: #6f7d3a; }
+.vcol-sw-brown { background: #7c5537; }
+.vcol-sw-red { background: #9c2f24; }
+.vcol-sw-coffee { background: #453628; }
+.vcol-sw-clear { background: #dde5e1; }
+.vcol-name { font-size: 1.02rem; margin: 0 0 .35rem; letter-spacing: -.015em; display: flex; align-items: baseline; }
+.vcol-row { font-size: .8rem; color: var(--ink-2); line-height: 1.45; margin: 0 0 .45rem; }
+.vcol-row span {
+  display: block;
+  font-size: .56rem;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  font-weight: 700;
+  color: var(--muted);
+  margin-bottom: .08rem;
+}
+.vcol-row--flag {
+  color: var(--clay-ink);
+  border-top: 1px solid var(--line-soft);
+  padding-top: .5rem;
+  margin-top: .55rem;
+  margin-bottom: 0;
+}
+.vcol-row--flag span { color: var(--clay-ink); }
+
+@media (min-width: 640px) {
+  .vcol { grid-template-columns: repeat(2, 1fr); gap: .9rem; }
+}
+
+/* --- figure: vomit or regurgitation --------------------------------- */
+
+.vor { display: grid; gap: .9rem; }
+.vor-col {
+  border: 1px solid var(--line);
+  border-top: 3px solid var(--clay);
+  border-radius: var(--radius);
+  background: var(--paper);
+  padding: 1rem 1.05rem 1.1rem;
+}
+.vor-col--quiet { border-top-color: var(--brand); }
+.vor-kicker {
+  font-size: .58rem;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  font-weight: 700;
+  color: var(--muted);
+  margin: 0 0 .25rem;
+}
+.vor-title { font-size: 1.28rem; margin: 0 0 .65rem; }
+.vor-list { list-style: none; margin: 0 0 .85rem; padding: 0; display: grid; gap: .55rem; }
+.vor-list li { font-size: .82rem; color: var(--ink-2); line-height: 1.45; }
+.vor-list b {
+  display: block;
+  font-size: .58rem;
+  letter-spacing: .11em;
+  text-transform: uppercase;
+  color: var(--ink);
+  font-weight: 700;
+  margin-bottom: .06rem;
+}
+.vor-point {
+  margin: 0;
+  padding-top: .6rem;
+  border-top: 1px solid var(--line);
+  font-size: .76rem;
+  color: var(--clay-ink);
+}
+.vor-col--quiet .vor-point { color: var(--brand-ink); }
+
+@media (min-width: 680px) {
+  .vor { grid-template-columns: 1fr 1fr; gap: 1rem; }
+}
+
+/* --- figure: the first 48 hours ------------------------------------- */
+
+.vclock {
+  list-style: none;
+  margin: 0 0 0 .4rem;
+  padding: 0;
+  border-left: 1px solid var(--line);
+  display: grid;
+}
+.vclock li {
+  position: relative;
+  padding: 0 0 1.15rem 1.15rem;
+}
+.vclock li:last-child { padding-bottom: 0; }
+.vclock li::before {
+  content: "";
+  position: absolute;
+  left: -5px;
+  top: .42rem;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: var(--clay);
+  box-shadow: 0 0 0 3px var(--surface);
+}
+.vclock-time {
+  font-size: .6rem;
+  letter-spacing: .13em;
+  text-transform: uppercase;
+  font-weight: 700;
+  color: var(--clay-ink);
+}
+.vclock-name { font-size: 1rem; margin: .15rem 0 .2rem; letter-spacing: -.01em; }
+.vclock-body p { font-size: .8rem; color: var(--ink-2); line-height: 1.5; margin: 0; max-width: 46ch; }
+
+/* --- figure: the work-up ladder ------------------------------------- */
+
+.vladder { list-style: none; margin: 0; padding: 0; display: grid; gap: .8rem; }
+.vladder li {
+  display: grid;
+  grid-template-columns: 2.1rem 1fr;
+  gap: .75rem;
+  border-top: 1px solid var(--line-soft);
+  padding-top: .8rem;
+}
+.vladder li:first-child { border-top: 0; padding-top: 0; }
+.vladder-num {
+  font-family: var(--serif);
+  font-size: 1.45rem;
+  line-height: 1;
+  color: var(--clay);
+  font-variant-numeric: tabular-nums;
+}
+.vladder-name { font-size: 1.02rem; margin: 0 0 .25rem; letter-spacing: -.01em; }
+.vladder-q { font-size: .78rem; font-weight: 600; color: var(--ink); margin: 0 0 .2rem; line-height: 1.4; }
+.vladder-when { font-size: .78rem; color: var(--ink-2); margin: 0; line-height: 1.45; }
+
+/* Inside .prose, a bare `h3` rule outranks a single class, so figure headings
+   need to restate their size here or every figure title grows and gains a top margin. */
+.figure h3 { margin-top: 0; margin-bottom: .3rem; }
+.figure .vcol-name { font-size: 1.02rem; margin: 0 0 .35rem; }
+.figure .vor-title { font-size: 1.28rem; margin: 0 0 .65rem; }
+.figure .vclock-name { font-size: 1rem; margin: .15rem 0 .2rem; }
+.figure .vladder-name { font-size: 1.02rem; margin: 0 0 .25rem; }

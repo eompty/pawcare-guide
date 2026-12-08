@@ -9,6 +9,7 @@ Veterinary Manual, WSAVA, USDA FoodData Central) and carries published and
 last-reviewed dates. Content is educational, not a diagnosis.
 
 ## Guides
+- [Dog Vomiting Colors: What Yellow, White, Brown, and Blood Actually Mean](https://eomblog.com/posts/dog-vomiting-color-guide.html): The color of your dog's vomit narrows the cause to a short list - bile, foam, food, fresh blood or digested blood. What each one means, and when to drive.
 - [Can Dogs Eat Apples? How Much Is Safe, and What to Avoid](https://eomblog.com/posts/can-dogs-eat-apples-safely.html): Yes, plain apple wedges are safe for most dogs. Core it, lose the seeds, and keep apple inside the 10% treat budget: the weight-by-weight math.
 
 ## Reference
@@ -18,6 +19,7 @@ last-reviewed dates. Content is educational, not a diagnosis.
 - [Full text for language models](https://eomblog.com/llms-full.txt): the complete text of every guide in one file, for retrieval and citation.
 - Raw Markdown of any guide: swap the post path for `/markdown/<slug>.md`, linked from each page as `rel="alternate" type="text/markdown"`.
 ## Topics
+- Health: Dog Vomiting Colors: What Yellow, White, Brown, and Blood Actually Mean
 - Nutrition: Can Dogs Eat Apples? How Much Is Safe, and What to Avoid
 
 ## Citation
