@@ -1,0 +1,41 @@
+<div class="layout">
+  <div class="layout-art">
+    <svg viewBox="0 0 300 210" role="img" aria-labelledby="layout-title layout-desc">
+      <title id="layout-title">A floor plan showing two litter boxes in separate quiet rooms, away from food and water</title>
+      <desc id="layout-desc">Three rooms. Start room with a litter box in a corner that has two open sides. A second room with food and water bowls. A third room with a second litter box. Arrows show a clear exit from each box.</desc>
+
+      <rect class="lay-wall" x="8" y="8" width="284" height="194"/>
+      <line class="lay-wall" x1="168" y1="8" x2="168" y2="104"/>
+      <line class="lay-wall" x1="8" y1="104" x2="292" y2="104"/>
+
+      <text class="lay-room" x="26" y="28">living room</text>
+      <text class="lay-room" x="182" y="28">kitchen</text>
+      <text class="lay-room" x="26" y="124">hall</text>
+
+      <!-- box 1 -->
+      <rect class="lay-box" x="24" y="40" width="46" height="32" rx="2"/>
+      <text class="lay-label" x="47" y="60" text-anchor="middle">box</text>
+      <path class="lay-arrow" d="M86 56 h26 M106 50 l8 6 -8 6"/>
+
+      <!-- food + water -->
+      <circle class="lay-bowl" cx="206" cy="58" r="9"/>
+      <circle class="lay-bowl" cx="234" cy="58" r="9"/>
+      <text class="lay-label" x="220" y="82" text-anchor="middle">food, water</text>
+
+      <!-- second box -->
+      <rect class="lay-box" x="196" y="140" width="52" height="36" rx="2"/>
+      <text class="lay-label" x="222" y="162" text-anchor="middle">box</text>
+      <path class="lay-arrow" d="M196 158 h-34 M170 152 l-8 6 8 6"/>
+
+      <text class="lay-note" x="20" y="190">two rooms, two exits, no food in sight</text>
+    </svg>
+  </div>
+
+  <ul class="layout-list">
+    <li><b>Two locations.</b> Side-by-side boxes count as one box to a cat.</li>
+    <li><b>Two ways out.</b> A corner with one exit is where a nervous cat gets ambushed.</li>
+    <li><b>Food somewhere else.</b> Never beside the box, and ideally in another room.</li>
+    <li><b>One per floor.</b> A cat should not have to choose between stairs and a clean box.</li>
+    <li><b>Where the cat already goes.</b> Start the box at the chosen spot, then move it slowly.</li>
+  </ul>
+</div>
