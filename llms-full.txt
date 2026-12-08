@@ -14,14 +14,14 @@ Summary: Below 45 °F some dogs start to chill, and below 20 °F every dog is at
 
 ### Key points
 - Below 45 °F (7 °C) some dogs start to chill; below 32 °F (0 °C) small, thin-coated, young, old and sick dogs are at risk; below 20 °F (-7 °C) every dog is, and outings should be short.
-- Minutes are the part you control. Cut a usual walk in half at 32 °F (0 °C), to about eight minutes at 20 °F (-7 °C) and to four at 10 °F (-12 °C), and take one band off again for a tiny, thin, young or old dog.
+- Minutes are the part you control. Cut a usual walk in half at 32 °F (0 °C), to about eight minutes at 20 °F (-7 °C) and to four at 10 °F (-12 °C), and drop one more band for a tiny, thin, young or old dog.
 - The check at the door matters as much as the walk: wipe the feet, legs and belly, look at the pads, ear tips and tail, dry the coat, and warm the dog slowly. Frostbite can take three days to show.
 
-The forecast said 28 °F (-2 °C). The wind said something else: at 15 mph (24 km/h), a 28 °F morning feels like 16 °F (-9 °C), and that is the number standing at the door with the leash.
+The forecast said 28 °F (-2 °C). The wind said something else: at 15 mph (24 km/h), a 28 °F morning feels like 16 °F (-9 °C), and that is the number that matters at the door, leash in hand.
 
 Purdue's veterinarians have a test worth borrowing. If you think your dog is warm enough, put on a thin jacket and stand outside with them for ten minutes. Not walk - stand. A dog trotting up a hill makes its own heat; a dog waiting at a crosswalk does not, and neither do you.
 
-There is no single temperature that answers "too cold", and the veterinary colleges are honest about it. Texas A&M says there is no specific time limit for a given temperature, only that time outside should be restricted. The AVMA says tolerance varies with coat, body fat, activity and health, and tells owners to ask their vet where their dog's limit is. What they do give is a set of thresholds, a set of signs, and a way to think about minutes. Put those together and the decision at the door takes about ten seconds.
+There is no single temperature that answers "too cold," and the veterinary colleges are honest about it. Texas A&M says there is no specific time limit for a given temperature, only that time outside should be restricted. The AVMA says tolerance varies with coat, body fat, activity and health, and tells owners to ask their vet where their dog's limit is. What they do give you is a set of thresholds, a set of signs, and a way to think about minutes. Put those together and the decision at the door takes about ten seconds.
 
 ### The number on your phone is not the number your dog feels
 
@@ -33,7 +33,7 @@ It is still a useful direction, because the gaps are large. On a 30 °F (-1 °C)
 
 Three more things move a dog down a band without the thermometer moving at all:
 
-**A wet coat.** Rain, sleet, wet snow or a fall through ice soaks the fur and the insulation stops working. The Tufts TACC weather scale, used by animal control officers, adds two points of risk for a dog out in rain or sleet - double what it adds for a toy dog. A soaked coat is the single fastest way to turn a safe temperature into a dangerous one.
+**A wet coat.** Rain, sleet, wet snow or a fall through ice soaks the fur, and the insulation stops working. The Tufts TACC weather scale, used by animal control officers, adds two points of risk for a dog out in rain or sleet - double what it adds for a toy dog. A soaked coat is the single fastest way to turn a safe temperature into a dangerous one.
 
 **Standing still.** Heat production is a function of muscle. A trotting dog is a small furnace that keeps itself warm; a dog standing at a curb is not, which is why the walk home into the wind is harder than the walk out.
 
@@ -41,7 +41,7 @@ Three more things move a dog down a band without the thermometer moving at all:
 
 ### What the cold does to a dog, in order
 
-When a dog gets cold, the body makes a decision: keep the core, sacrifice the edges. Blood vessels in the skin and extremities narrow, warm blood is redirected inward, and the ears, paws, tail and belly are the first places to lose. That is why frostbite lands on the tips of the ears and the end of the tail, and why a dog's feet are the first thing to hurt.
+When a dog gets cold, the body makes a decision: keep the core, sacrifice the edges. Blood vessels in the skin and extremities narrow, warm blood is redirected inward, and the ears, paws, tail and belly lose heat first - which is why frostbite lands on the tips of the ears and the end of the tail, and why the feet are the first thing to hurt.
 
 Size does the rest. Heat leaves through skin, and small dogs have far more skin per pound of body to lose it from. By surface area alone, a 10 lb (4.5 kg) dog has roughly 1.6 times the skin per pound of a 40 lb (18 kg) dog - the same geometry that makes a small dog overheat faster in July. Puppies add a second problem: they cannot regulate body temperature as well as adults, and they carry very little fat. Senior dogs, thin dogs and dogs with heart, kidney, hormonal or arthritic disease are in the same group, because their bodies are already spending energy on something else.
 
@@ -49,25 +49,25 @@ Two details are easy to miss. Short-legged dogs get cold faster because their be
 
 ### The walk chart: how long, by size and coat
 
-Here is the part the internet argues about. No veterinary body publishes minute limits by temperature and breed, because the variables (coat, fat, wind, wet, fitness, acclimation) are too many. What the sources do publish are thresholds and ceilings:
+Here is the part the internet argues about. No veterinary body publishes minute limits by temperature and breed, because there are too many variables: coat, fat, wind, wet, fitness, acclimation. What the sources do publish are thresholds and ceilings:
 
-- Below 45 °F (7 °C), some cold-averse dogs begin to be uncomfortable (PetMD).
+- Below 45 °F (7 °C), some cold-averse dogs start to feel uncomfortable (PetMD).
 - Below 40 °F (4 °C), Purdue's veterinarians bring puppies, kittens and short-haired dogs inside.
-- Below 32 °F (0 °C), small, thin-coated, very young, old or sick dogs can be in danger if they stay out too long (PetMD), and frostbite becomes possible at all (VCA).
+- Below 32 °F (0 °C), small, thin-coated, very young, old or sick dogs can be in danger if they stay out too long (PetMD), and frostbite becomes possible (VCA).
 - Below 20 °F (-7 °C), every dog is at risk of hypothermia or frostbite (PetMD), outdoor pets should come in (Purdue), and outings should be no more than about half an hour, progressively less as it drops (Purdue).
 - In extreme cold, AAHA advises several short walks instead of one long one, and says small, senior and short-coated dogs may do best carried out for a bathroom break.
 
-Those thresholds become a plan if you add one rule of your own. Call it the halving rule: count the temperature bands down from a normal walk, and cut the time in half each time you cross one.
+Those thresholds become a plan if you add one rule of your own. Call it the halving rule: start with a normal 30-minute walk, take the first cut at freezing, and halve it again at 20 °F (-7 °C) and at 10 °F (-12 °C).
 
 | Feels-like temperature | Average adult, medium coat | Small, thin-coated, puppy, senior or sick | Large, double-coated, used to cold |
 | --- | --- | --- | --- |
 | 45 °F (7 °C) and above | A usual walk | A usual walk; a coat below 40 °F (4 °C) | A usual walk |
 | 32–45 °F (0 to 7 °C) | 30 minutes | 15 minutes | 30–45 minutes |
 | 20–32 °F (-7 to 0 °C) | 15 minutes | 8 minutes | 30 minutes |
-| 10–20 °F (-12 to -7 °C) | 8 minutes | 4 minutes, or carry the dog to the kerb | 15 minutes |
+| 10–20 °F (-12 to -7 °C) | 8 minutes | 4 minutes, or carry the dog to the curb | 15 minutes |
 | Below 10 °F (-12 °C) | 4 minutes | A bathroom break, then straight in | 8–10 minutes |
 
-The minutes are planning caps, not measured safe limits: start from a 30-minute walk, halve it at each band, and use the published ceilings as the fence around the numbers. A dog that has already had a long walk this morning, a dog on a diet, and a dog that is shivering at minute four all get less.
+The minutes are planning caps, not measured safe limits: start from a 30-minute walk, halve it at freezing and again at each band below, and use the published ceilings as the fence around the numbers. A dog that has already had a long walk this morning, a dog on a diet, and a dog that is shivering at minute four all get less.
 
 ::: figure | cold-walk | One walk, four temperatures | The halving rule for an average adult dog, and where the smaller and hardier dogs sit. | Planning caps built on the published thresholds from PetMD, Purdue and AAHA. No veterinary body publishes minute limits; this is a way to apply the ceilings that are published, not a substitute for watching the dog.
 
@@ -77,21 +77,21 @@ Three practical notes that make the table work:
 
 **Dry paws before you go out.** A paw that is already wet when it hits ice loses heat far faster and hurts more. Keep a dry mat on the inside of the door, not just the outside (Purdue).
 
-**Keep the leash on near water.** A frozen pond edge is not a shortcut, and a dog that goes through thin ice has minutes, not hours. The same goes for a dog that slips a collar on an icy street.
+**Keep the leash on near water.** A frozen pond edge is not a shortcut, and a dog that goes through thin ice has minutes, not hours. On ice, a harness is safer than a collar that can slip over the dog's head.
 
 ### The five signs that end the walk
 
-Cornell's canine health center lists six things worth memorising, and five of them are visible from a leash:
+Cornell's canine health center lists six things worth memorizing; five of them are visible from the end of a leash:
 
 - Shivering
 - Whining or barking
 - A tucked tail or a hunched back
 - Lifting paws off the ground, or a hop on three legs
-- Reluctance to walk, slowing down, or suddenly anxious behaviour
+- Reluctance to walk, slowing down, or suddenly anxious behavior
 
 Any one of them ends the walk. Not shortens it - ends it.
 
-Shivering deserves its own paragraph, because it is the sign people misread in both directions. It is the body's first defence: muscles contract to make heat. But shivering consumes energy and stops working below a core temperature of about 88 °F (31 °C). A dog that was shivering on the pavement and has gone quiet in your arms is not warming up; it is losing the ability to warm itself. That is the moment to stop being polite about the walk and get inside.
+Shivering deserves its own paragraph, because it is the sign people misread in both directions. It is the body's first defense: muscles contract to make heat. But shivering consumes energy and stops working below a core temperature of about 88 °F (31 °C). A dog that was shivering on the pavement and has gone quiet in your arms is not warming up; it is losing the ability to warm itself. That is the moment to stop being polite about the walk and get inside.
 
 The other mistake is trusting the dog's enthusiasm. Huskies and Newfoundlands will lie in snow that would hurt a greyhound, and a dog bred for cold will keep asking to go out long after its ears are at risk. Breed tells you about tolerance, not about damage.
 
@@ -103,9 +103,9 @@ The walk is half the job. The other half happens in the first minute after you c
 
 Start with the towel, not the treat. Wipe the feet, the legs and the belly - the AVMA is specific about all three, because de-icer and antifreeze are picked up on fur as well as pads, and a dog that licks them off gets a second dose. A warm, damp cloth is fine; a bowl of warm water is better if the pavement was heavily salted.
 
-Then look. Pads first: cracked, bleeding, or a piece of ice frozen to the skin. Between the toes next: a ball of ice packed into the fur is a common cause of sudden lameness on a winter walk, and the fix is to melt it out with a warm cloth, not to pull it out. Then the ear tips and the end of the tail, the two places frostbite lands first. Pale, grey, waxy, cold or brittle is a reason to warm the area gently and call the vet; black skin is a reason to go in.
+Then look. Pads first: cracked, bleeding, or a piece of ice frozen to the skin. Between the toes next: a ball of ice packed into the fur is a common cause of sudden lameness on a winter walk, and the fix is to melt it out with a warm cloth, not to pull it out. Then the ear tips and the end of the tail, the two places frostbite lands first. Pale, gray, waxy, cold or brittle is a reason to warm the area gently and call the vet; black skin means the vet today.
 
-::: photo | assets/src/cold-paw-lift.jpg | A small fawn short-coated dog on a city sidewalk lifts one front paw clear of grey pavement scattered with white de-icing salt crystals, with slush at the kerb and blurred storefronts behind. | The first sign is rarely a shiver. A dog that holds a paw up, or hops on three legs, is telling you the pavement is colder or saltier than its pads can take. The walk is over. | Illustration: PawCare Guide
+::: photo | assets/src/cold-paw-lift.jpg | A small fawn short-coated dog on a city sidewalk lifts one front paw clear of gray pavement scattered with white de-icing salt crystals, with slush at the curb and blurred storefronts behind. | The first sign is rarely a shiver. A dog that holds a paw up, or hops on three legs, is telling you the pavement is colder or saltier than its pads can take. The walk is over. | Illustration: PawCare Guide
 
 Then dry the coat. A wet dog loses heat through evaporation long after it is indoors, and a wet sweater is worse than no sweater - the AVMA's advice is several sweaters so that a dry one goes on and the wet one comes off. Towel the belly and the chest, where the snow packs in.
 
@@ -117,7 +117,7 @@ Finally, warm - slowly. A blanket, a warm room, a dog bed away from the door. No
 
 Frostbite is what happens when tissue actually freezes. It starts at 32 °F (0 °C) and below, and it is much more likely in wet or windy weather, because both speed up heat loss from skin that has already lost its blood supply. The places it lands are the ones with the least insulation: the tips of the ears, the feet, the tail, and in some dogs the scrotum.
 
-The early signs are quiet. Skin that looks pale, grey or bluish; skin that feels cold and brittle, or waxy; pain when you touch it. Later, blisters, then blackened skin that dies and eventually sloughs. VCA's warning is the one to keep: the signs may take several days to appear, especially on the tip of the tail or the ears. A dog that came in from a long walk looking fine is not out of the woods until you have looked again the next morning.
+The early signs are quiet. Skin that looks pale, gray or bluish; skin that feels cold and brittle, or waxy; pain when you touch it. Later, blisters, then blackened skin that dies and eventually sloughs. VCA's warning is the one to keep: the signs may take several days to appear, especially on the tip of the tail or the ears. A dog that came in from a long walk looking fine is not out of the woods until you have looked again the next morning.
 
 If you suspect frostbite:
 
@@ -158,13 +158,13 @@ The timeline is what makes it cruel. In the first 30 minutes to 12 hours the dog
 
 Two habits prevent most of it. Clean up any spill on the garage floor or driveway immediately, even a small one, and check under the car after a coolant change. Where you can choose, use a propylene glycol product rather than an ethylene glycol one: it is far less toxic to dogs. Note that US antifreeze has carried a bittering agent since 2012 to discourage drinking, but the Merck manual is clear that it does not stop every animal.
 
-**De-icer and rock salt.** Salt on a paw is an irritant; salt in a mouth is worse, and swallowed de-icer can cause vomiting, mouth ulcers and, for some products, kidney damage - Purdue's clinicians describe de-icer as toxic to the kidneys. Granules also pack between the toes and stay there. Wipe the feet after every walk, keep the containers where a dog cannot reach them, and use a pet-safe product on your own steps if you can. "Pet-safe" is not "edible": it still should not be eaten.
+**De-icer and rock salt.** Salt on a paw is an irritant; salt in the mouth is worse, and swallowed de-icer can cause vomiting, mouth ulcers and, for some products, kidney damage - Purdue's clinicians describe de-icer as toxic to the kidneys. Granules also pack between the toes and stay there. Wipe the feet after every walk, keep the containers where a dog cannot reach them, and use a pet-safe product on your own steps if you can. "Pet-safe" is not "edible": it still should not be eaten.
 
 **The puddle that is not water.** A thin sheet of ice over a pond or a retention basin looks like a path to a dog. A dog that goes through has minutes before the cold water does what cold water does. Keep the leash on anywhere near open water in winter, and do not follow a dog onto ice.
 
 ### Dressing for it: coat, boots and the double-coat myth
 
-A coat works, with one condition: it has to be dry. A wet sweater conducts heat away faster than bare fur, which is why the AVMA suggests more than one so a dry one is always available. A coat should cover the belly and the base of the tail, not just the back - the belly is where a short-legged dog loses most.
+A coat works, with one condition: it has to be dry. A wet sweater conducts heat away faster than bare fur, which is why the AVMA suggests more than one so a dry one is always available. A coat should cover the belly and the base of the tail, not just the back - the belly is where a short-legged dog loses the most heat.
 
 Boots work too, for a different reason. They are not mainly about warmth; they are about salt, ice balls and cuts. Fit matters more than brand: a boot that spins, slips off, or bunches the toes is worse than a bare paw, because a dog that is concentrating on its feet stops walking normally. Measure the paw at the widest point while the dog is standing, and check the fit again after a few minutes of walking.
 
@@ -172,11 +172,11 @@ The double-coat myth is worth repeating every winter. Double-coated breeds - hus
 
 ::: photo | assets/src/cold-kit.jpg | A coiled leather leash, a pair of small black dog boots, a folded cream towel and a small tin of paw balm on a wooden bench by a front door, with a curly dog sitting beside a glass door and snow-covered steps outside. | The winter kit that earns its place by the door: a leash, boots that fit, a towel that stays dry, and a balm that keeps salt off the pads. Leave the sweater out of it - a wet sweater is worse than none. | Illustration: PawCare Guide
 
-A paw balm is worth having, as long as it is understood for what it is. A waxy balm keeps salt and ice from sticking to the pad and helps sore skin heal; it does not warm the paw and it does not buy minutes in the cold. Put it on before the walk, wipe it off with the salt afterwards.
+A paw balm is worth having, as long as you know what it is for. A waxy balm keeps salt and ice from sticking to the pad and helps sore skin heal; it does not warm the paw and it does not buy minutes in the cold. Put it on before the walk, wipe it off with the salt afterwards.
 
 ### If the dog cannot come inside
 
-Some dogs live outdoors, and some owners are away for ten hours. The AVMA's shelter standard is specific: three enclosed sides, a floor raised off the ground, thick dry bedding changed regularly, and a door turned away from the prevailing wind. Water has to be liquid - check it twice a day or use a heated bowl. Space heaters and heat lamps do not belong in a dog house; heated mats can burn a dog that cannot move away.
+Some dogs live outdoors, and some owners are gone for ten hours at a stretch. The AVMA's shelter standard is specific: three enclosed sides, a floor raised off the ground, thick dry bedding changed regularly, and a door turned away from the prevailing wind. Water has to be liquid - check it twice a day or use a heated bowl. Space heaters and heat lamps do not belong in a dog house; heated mats can burn a dog that cannot move away.
 
 Purdue's line is the one to remember: bring outdoor pets in when the temperature drops below 20 °F (-7 °C). Below that, a shelter is a mitigation, not a solution.
 
@@ -188,7 +188,7 @@ Cats have the same physiology and less body to spare, so every threshold above a
 
 ### How cold is too cold to walk a dog?
 
-For most healthy adult dogs, below 45 °F (7 °C) is where cold-averse dogs start to be uncomfortable, below 32 °F (0 °C) is where small, thin-coated, young, old and sick dogs are at risk, and below 20 °F (-7 °C) every dog is at risk of hypothermia or frostbite. In practice, a normal walk becomes a 15-minute walk at 32 °F and an 8-minute walk at 20 °F.
+For most healthy adult dogs, below 45 °F (7 °C) is where cold-averse dogs start to feel uncomfortable, below 32 °F (0 °C) is where small, thin-coated, young, old and sick dogs are at risk, and below 20 °F (-7 °C) every dog is at risk of hypothermia or frostbite. In practice, a normal walk becomes a 15-minute walk at 32 °F and an 8-minute walk at 20 °F.
 
 ### At what temperature should I bring my dog inside?
 
@@ -220,7 +220,7 @@ Yes. Wet fur, wind, a small body, low body fat or an illness can cause hypotherm
 
 ### FAQ
 Q: How cold is too cold to walk a dog?
-A: For most healthy adult dogs, below 45 °F (7 °C) is where cold-averse dogs start to be uncomfortable, below 32 °F (0 °C) is where small, thin-coated, young, old and sick dogs are at risk, and below 20 °F (-7 °C) every dog is at risk of hypothermia or frostbite. In practice, a normal walk becomes a 15-minute walk at 32 °F and an 8-minute walk at 20 °F.
+A: For most healthy adult dogs, below 45 °F (7 °C) is where cold-averse dogs start to feel uncomfortable, below 32 °F (0 °C) is where small, thin-coated, young, old and sick dogs are at risk, and below 20 °F (-7 °C) every dog is at risk of hypothermia or frostbite. In practice, a normal walk becomes a 15-minute walk at 32 °F and an 8-minute walk at 20 °F.
 
 Q: At what temperature should I bring my dog inside?
 A: Bring outdoor dogs in below 20 °F (-7 °C), and bring puppies, kittens and short-haired dogs in below 40 °F (4 °C). Indoors, the question is not the thermostat but the dog: a healthy adult in a warm house is fine, while a thin, old or sick dog may need a bed away from the door and a blanket.
