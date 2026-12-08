@@ -9,6 +9,7 @@ Veterinary Manual, WSAVA, USDA FoodData Central) and carries published and
 last-reviewed dates. Content is educational, not a diagnosis.
 
 ## Guides
+- [How Much Water Should a Dog Drink? A Daily Chart by Body Weight](https://eomblog.com/posts/how-much-water-should-a-dog-drink.html): Most healthy dogs drink 40–60 mL per kilogram a day, or 0.6–0.9 fl oz per pound. The chart by body weight, how to measure, and when to call.
 - [Can Dogs Eat Apples? How Much Is Safe, and What to Avoid](https://eomblog.com/posts/can-dogs-eat-apples-safely.html): Yes, plain apple wedges are safe for most dogs. Core it, lose the seeds, and keep apple inside the 10% treat budget: the weight-by-weight math.
 
 ## Reference
@@ -18,6 +19,7 @@ last-reviewed dates. Content is educational, not a diagnosis.
 - [Full text for language models](https://eomblog.com/llms-full.txt): the complete text of every guide in one file, for retrieval and citation.
 - Raw Markdown of any guide: swap the post path for `/markdown/<slug>.md`, linked from each page as `rel="alternate" type="text/markdown"`.
 ## Topics
+- Everyday Care: How Much Water Should a Dog Drink? A Daily Chart by Body Weight
 - Nutrition: Can Dogs Eat Apples? How Much Is Safe, and What to Avoid
 
 ## Citation

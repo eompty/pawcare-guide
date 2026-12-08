@@ -720,6 +720,7 @@ def load_posts() -> list[dict]:
         body_without_faq = body
         if faq_match:
             body_without_faq = body[: faq_match.start()] + body[faq_match.end():]
+        reset_figures()  # figure numbers count within one guide
         rendered = md_to_html(body_without_faq)
 
         carousel_slides, carousel_head = load_carousel(path)
