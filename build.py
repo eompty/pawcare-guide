@@ -833,7 +833,7 @@ HEADER = """
       <a href="{{about}}">About</a>
       <a href="{{contact}}">Contact</a>
       <a href="{{rss}}">RSS</a>
-      <button class="theme-toggle" type="button" id="themeToggle" aria-label="Switch colour theme" title="Switch colour theme">
+      <button class="theme-toggle" type="button" id="themeToggle" aria-label="Switch color theme" title="Switch color theme">
         <span class="theme-icon" aria-hidden="true"></span>
       </button>
     </nav>

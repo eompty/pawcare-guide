@@ -105,7 +105,7 @@ A single swallowed seed is not an emergency. Veterinary guidance treats an accid
 
 Two kinds of dogs need a different answer from the one below. A dog with diabetes, a history of pancreatitis, or a weight-loss plan is on a carbohydrate and calorie budget that fruit has to fit into; ask your vet before adding it. A dog under about 15 lb (7 kg), or a flat-faced breed, needs apple diced to pea size, because a hard wedge is a choking shape no matter how small the dog is.
 
-::: figure | apple-parts | The apple, part by part | One cored apple sorted in a glance: what goes in the bowl, and what goes in the bin. | The colours in the diagram match the swatches above. "Danger" here means choking, blockage or cyanide, not a small upset stomach.
+::: figure | apple-parts | The apple, part by part | One cored apple sorted in a glance: what goes in the bowl, and what goes in the bin. | The colors in the diagram match the swatches above. "Danger" here means choking, blockage or cyanide, not a small upset stomach.
 
 ## What an apple gives a dog
 
@@ -208,7 +208,7 @@ Print this and put it where the apples live.
 
 A cat can eat a pea-sized piece of plain apple and come to no harm, because the fruit is not toxic to them either. They just have no use for it: cats are obligate carnivores, many object to the texture, and the sugar does nothing helpful. Skin off, seeds out, one small piece if your cat insists on investigating. Never leave a whole apple with a cat, and never let either species near anything containing xylitol.
 
-::: photo | assets/src/apple-cat.jpg | A grey tabby cat on a linen rug, nose lowered to a single small piece of apple on a cream saucer. | A cat will investigate a piece of apple, sniff it twice and walk away. That is also the correct portion for a cat: one small piece, and no second helping. | Illustration: PawCare Guide
+::: photo | assets/src/apple-cat.jpg | A gray tabby cat on a linen rug, nose lowered to a single small piece of apple on a cream saucer. | A cat will investigate a piece of apple, sniff it twice and walk away. That is also the correct portion for a cat: one small piece, and no second helping. | Illustration: PawCare Guide
 
 ## Frequently asked questions
 
