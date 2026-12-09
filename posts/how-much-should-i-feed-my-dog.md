@@ -123,7 +123,7 @@ The **high end** comes from the resting energy requirement (RER) multiplied by 1
 
 Both are defensible. They can differ by about a third for the same dog, which is the honest size of the uncertainty in the question. Rather than pick a winner, treat the gap as the range you are working inside, and use the waist to decide where in it your dog sits. A dog that holds 4 or 5 out of 9 on the body condition scale at 500 kcal is a 500 kcal dog, whatever a table says.
 
-::: figure | food-weights | Four dogs, four daily ranges | The calories a day by body weight, in kilocalories and in cups of a 360 kcal/cup kibble. | Ranges combine the WSAVA table for an average healthy adult with the 1.6 × RER figure for a neutered adult. Cups assume 360 kcal per cup, a common density for adult chicken-and-rice kibble; check the bag, because 300 and 450 kcal per cup both exist.
+::: figure | food-weights | Four dogs, four daily ranges | The calories a day by body weight, in kilocalories, and in cups of a food with 360 kcal per cup. | Ranges combine the WSAVA table for an average healthy adult with the 1.6 × RER figure for a neutered adult. Cups assume 360 kcal per cup, a common density for adult chicken-and-rice kibble; check the bag, because 300 and 450 kcal per cup both exist.
 
 ## The arithmetic, for one dog
 
