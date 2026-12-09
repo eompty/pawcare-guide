@@ -1105,3 +1105,100 @@ tbody td:first-child { font-weight: 500; color: var(--ink); }
   .steps { grid-template-columns: repeat(4, 1fr); gap: 1.3rem; }
   .steps li { border-top: 1px solid var(--line); padding-top: .8rem; }
 }
+
+/* --- figure: where the water comes from --------------------------------- */
+
+.h2o { display: grid; gap: .95rem; }
+.h2o-row { display: grid; gap: .3rem; padding-bottom: .85rem; border-bottom: 1px solid var(--line-soft); }
+.h2o-row:last-of-type { border-bottom: 0; padding-bottom: 0; }
+.h2o-label { font-size: .84rem; font-weight: 600; color: var(--ink); margin: 0; }
+.h2o-label span { display: block; font-weight: 400; font-size: .72rem; color: var(--muted); letter-spacing: .02em; }
+.h2o-track {
+  display: flex; width: 100%; height: .85rem;
+  background: var(--line-soft); border-radius: 2px; overflow: hidden;
+}
+.h2o-food { display: block; height: 100%; background: var(--gold); }
+.h2o-bowl { display: block; height: 100%; background: var(--brand); }
+.h2o-value {
+  font-size: .78rem; color: var(--ink-2); margin: 0;
+  font-variant-numeric: tabular-nums; white-space: nowrap;
+}
+.h2o-value span { display: block; font-size: .68rem; color: var(--muted); }
+.h2o-key {
+  list-style: none; margin: 0; padding: 0;
+  display: grid; gap: .35rem .9rem; grid-template-columns: 1fr 1fr;
+  font-size: .72rem; color: var(--ink-2);
+}
+.h2o-key li { display: flex; align-items: center; gap: .4rem; }
+.h2o-swatch { width: .7rem; height: .7rem; border-radius: 2px; flex: none; display: block; }
+.h2o-sw-food { background: var(--gold); }
+.h2o-sw-bowl { background: var(--brand); }
+.h2o-axis {
+  display: flex; justify-content: space-between; gap: 1rem; margin: 0;
+  font-size: .66rem; letter-spacing: .1em; text-transform: uppercase;
+  color: var(--muted); border-top: 1px solid var(--line-soft); padding-top: .5rem;
+}
+
+@media (min-width: 560px) {
+  .h2o-row { grid-template-columns: 8.5rem 1fr 5.4rem; align-items: center; gap: .9rem; }
+  .h2o-value { text-align: right; }
+  .h2o-value span { font-size: .66rem; }
+}
+
+/* --- figure: four checks, ninety seconds -------------------------------- */
+
+.watercheck {
+  list-style: none; margin: 0; padding: 0;
+  display: grid; gap: 1rem; grid-template-columns: 1fr;
+}
+.watercheck li {
+  display: grid; grid-template-columns: auto 1fr; gap: .1rem .7rem;
+  border-top: 1px solid var(--line); padding-top: .8rem;
+}
+.watercheck-num {
+  font-family: var(--serif); font-size: .82rem; font-weight: 600;
+  color: var(--clay); letter-spacing: .02em; line-height: 1.5;
+}
+.watercheck-name { display: block; font-size: .95rem; font-weight: 600; letter-spacing: -.01em; color: var(--ink); }
+.watercheck-copy { font-size: .82rem; color: var(--ink-2); margin: .2rem 0 0; line-height: 1.45; }
+
+@media (min-width: 640px) {
+  .watercheck { grid-template-columns: 1fr 1fr; gap: 1rem 1.3rem; }
+}
+@media (min-width: 960px) {
+  .watercheck { grid-template-columns: repeat(4, 1fr); }
+}
+
+/* --- figure: the scale vets use ---------------------------------------- */
+
+.thresh-track { display: flex; height: 2.3rem; border-radius: 2px; overflow: hidden; }
+.thresh-zone {
+  display: flex; align-items: center; justify-content: center;
+  font-size: .6rem; letter-spacing: .1em; text-transform: uppercase;
+  font-weight: 600; white-space: nowrap; overflow: hidden;
+}
+.thresh-zone span { padding: 0 .3rem; overflow: hidden; text-overflow: ellipsis; }
+.thresh-zone.z-low { background: var(--paper-2); color: var(--muted); box-shadow: inset -1px 0 0 var(--line); }
+.thresh-zone.z-ok { background: var(--brand-soft); color: var(--brand-ink); }
+.thresh-zone.z-grey { background: var(--sand); color: var(--ink-2); }
+.thresh-zone.z-flag { background: var(--clay); color: var(--surface); }
+.thresh-ticks {
+  position: relative; height: 1.7rem; margin-top: .1rem;
+  font-size: .66rem; color: var(--muted); font-variant-numeric: tabular-nums;
+}
+.thresh-ticks span {
+  position: absolute; top: .35rem; transform: translateX(-50%);
+  display: flex; align-items: baseline; gap: .25rem; white-space: nowrap;
+}
+.thresh-ticks span:first-child { transform: none; }
+.thresh-ticks em { font-style: italic; font-size: .62rem; color: var(--gold); }
+.thresh-legend {
+  list-style: none; margin: .5rem 0 .9rem; padding: 0;
+  display: grid; gap: .4rem; font-size: .8rem; color: var(--ink-2); line-height: 1.45;
+}
+.thresh-legend b { color: var(--ink); font-weight: 600; }
+.thresh-axis {
+  display: flex; justify-content: space-between; gap: 1rem; margin: 0;
+  font-size: .66rem; letter-spacing: .1em; text-transform: uppercase;
+  color: var(--muted); border-top: 1px solid var(--line-soft); padding-top: .5rem;
+}
