@@ -26,11 +26,12 @@ carousel:
   - kind: bars
     kicker: By body weight
     title: The daily range, on the scale
+    unit: fl oz
     rows:
-      - "11 lb (5 kg) | 7–10 | fl oz a day: 0.9–1.3 cups"
-      - "22 lb (10 kg) | 14–20 | fl oz a day: 1.7–2.5 cups"
-      - "44 lb (20 kg) | 27–41 | fl oz a day: 3.4–5.1 cups"
-      - "66 lb (30 kg) | 41–61 | fl oz a day: 5.1–7.6 cups"
+      - "11 lb (5 kg) | 7–10 | 0.9–1.3 cups a day"
+      - "22 lb (10 kg) | 14–20 | 1.7–2.5 cups a day"
+      - "44 lb (20 kg) | 27–41 | 3.4–5.1 cups a day"
+      - "66 lb (30 kg) | 41–61 | 5.1–7.6 cups a day"
     alt: A bar chart of daily water by weight: 7 to 10 fluid ounces at 11 pounds, 14 to 20 at 22 pounds, 27 to 41 at 44 pounds, 41 to 61 at 66 pounds.
     note: For a dog on dry food, nearly all of this comes from the bowl. Canned food can supply a third of the day's total on its own.
   - kind: split
