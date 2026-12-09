@@ -11,6 +11,8 @@ hero_image: assets/src/apple-hero.jpg
 image_alt: A cored apple cut into thin wedges on linen, with the stem and a few seeds kept aside on a small dish
 hero_caption: A cored apple, cut into wedges. The core and the seeds are on the saucer for a reason.
 hero_credit: Illustration: PawCare Guide
+source_note: Figures are rounded for readability; check the linked source for the full data. Nutritional values are for raw apple with skin, per 100 g, from USDA FoodData Central.
+disclaimer: This guide is educational. Feeding amounts depend on your dog's weight, age, health and the rest of their diet, so confirm any change with your veterinarian. If your dog is choking, vomiting repeatedly, or has eaten something containing xylitol, call your vet or an emergency clinic now.
 og_hook: Can dogs eat apples?
 og_deck: Cored, in wedges, inside the 10% treat budget. Here is the weight-by-weight math.
 carousel_title: The guide, on five cards
