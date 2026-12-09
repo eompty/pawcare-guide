@@ -1328,3 +1328,48 @@ tbody td:first-child { font-weight: 500; color: var(--ink); }
   font-size: .66rem; letter-spacing: .1em; text-transform: uppercase;
   color: var(--muted); border-top: 1px solid var(--line-soft); padding-top: .5rem;
 }
+
+/* --- figure: body condition score strip -------------------------------- */
+
+.bcs { display: grid; gap: .55rem; }
+.bcs-track { display: grid; grid-template-columns: repeat(9, 1fr); gap: 2px; }
+.bcs-cell {
+  display: flex; align-items: center; justify-content: center;
+  min-height: 2.3rem; border-radius: 2px;
+  font-size: .82rem; font-weight: 600; font-variant-numeric: tabular-nums;
+}
+.bcs-thin { background: var(--clay-soft); color: var(--clay-ink); }
+.bcs-lean { background: var(--sand); color: var(--ink-2); }
+.bcs-ideal { background: var(--brand); color: var(--surface); }
+.bcs-over { background: var(--sand); color: var(--ink-2); }
+.bcs-high { background: var(--clay-soft); color: var(--clay-ink); }
+.bcs-marks {
+  display: grid; grid-template-columns: repeat(9, 1fr); gap: 2px;
+  font-size: .6rem; letter-spacing: .08em; color: var(--muted);
+  text-align: center; font-variant-numeric: tabular-nums;
+}
+.bcs-key { list-style: none; margin: .55rem 0 0; padding: 0; display: grid; gap: .55rem; }
+.bcs-key li {
+  display: grid; grid-template-columns: .7rem 1fr; gap: .65rem; align-items: start;
+  border-top: 1px solid var(--line-soft); padding-top: .55rem;
+}
+.bcs-dot { width: .6rem; height: .6rem; border-radius: 50%; margin-top: .34rem; }
+.bcs-dot-thin { background: var(--clay-soft); box-shadow: inset 0 0 0 1px var(--clay); }
+.bcs-dot-ideal { background: var(--brand); }
+.bcs-dot-over { background: var(--sand); box-shadow: inset 0 0 0 1px var(--line); }
+.bcs-name { display: block; font-size: .88rem; font-weight: 600; color: var(--ink); }
+.bcs-copy { font-size: .8rem; color: var(--ink-2); line-height: 1.45; margin: .15rem 0 0; }
+
+/* --- figure: the treat budget ------------------------------------------ */
+
+.budget-fill.is-over { background: var(--clay); }
+.budget-mark {
+  position: absolute; top: 0; bottom: 0; left: 52%;
+  border-left: 1px dashed var(--ink-2); opacity: .45;
+}
+
+/* The treat figure names the calories in each label, so the trailing figure is
+   redundant on a phone and is dropped there. */
+@media (max-width: 559px) {
+  .budget--treats .budget-value { display: none; }
+}

@@ -9,6 +9,7 @@ ASPCA, WSAVA, USDA FoodData Central) and carries published and
 last-reviewed dates. Content is educational, not a diagnosis.
 
 ## Guides
+- [How Much Should I Feed My Dog? A Calorie Chart by Weight](https://eomblog.com/posts/how-much-should-i-feed-my-dog.html): A 22 lb (10 kg) dog needs about 470–630 calories a day. The chart by weight, the label math, and the waist check that decides the real portion.
 - [How Much Water Should a Dog Drink? A Daily Chart by Body Weight](https://eomblog.com/posts/how-much-water-should-a-dog-drink.html): Most healthy dogs need 40–60 mL of water per kilogram a day, or 0.6–0.9 fl oz per pound. The chart by body weight, how to measure, and when to call.
 - [How Cold Is Too Cold for Dogs? A Winter Walk Chart by Size, Coat and Wind Chill](https://eomblog.com/posts/how-cold-is-too-cold-for-dogs.html): Below 45 °F some dogs start to chill, and below 20 °F every dog is at risk. The walk chart by size, the first signs, and the check at the door.
 - [Can Dogs Eat Apples? How Much Is Safe, and What to Avoid](https://eomblog.com/posts/can-dogs-eat-apples-safely.html): Yes, plain apple wedges are safe for most dogs. Core it, lose the seeds, and keep apple inside the 10% treat budget: the weight-by-weight math.
@@ -20,9 +21,9 @@ last-reviewed dates. Content is educational, not a diagnosis.
 - [Full text for language models](https://eomblog.com/llms-full.txt): the complete text of every guide in one file, for retrieval and citation.
 - Raw Markdown of any guide: swap the post path for `/markdown/<slug>.md`, linked from each page as `rel="alternate" type="text/markdown"`.
 ## Topics
+- Nutrition: How Much Should I Feed My Dog? A Calorie Chart by Weight; Can Dogs Eat Apples? How Much Is Safe, and What to Avoid
 - Everyday Care: How Much Water Should a Dog Drink? A Daily Chart by Body Weight
 - Safety: How Cold Is Too Cold for Dogs? A Winter Walk Chart by Size, Coat and Wind Chill
-- Nutrition: Can Dogs Eat Apples? How Much Is Safe, and What to Avoid
 
 ## Citation
 Cite as: PawCare Guide, "<guide title>", https://eomblog.com, last reviewed <date>.

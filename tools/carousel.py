@@ -241,6 +241,12 @@ def _mark_no(draw, x: float, y: float, color) -> None:
     draw.line([(x + 23, y + 12), (x + 11, y + 24)], fill=color, width=3)
 
 
+def _mark_dot(draw, x: float, y: float, color) -> None:
+    """A neutral marker: a ring with a dot, for panels that are both problems."""
+    draw.ellipse([x, y, x + 34, y + 34], outline=color, width=3)
+    draw.ellipse([x + 12, y + 12, x + 22, y + 22], fill=color)
+
+
 def slide_split(img, draw, data: dict, page: str, footer: str) -> None:
     """Two tinted panels, safe on the left and danger on the right."""
     frame(draw, page, footer)
@@ -255,6 +261,8 @@ def slide_split(img, draw, data: dict, page: str, footer: str) -> None:
             ("right_label", "right", CLAY, CLAY_SOFT, _mark_no),
         )
     ):
+        if data.get("marks") == "neutral":
+            mark = _mark_dot
         x = PAD + col * (col_w + gap)
         draw.rounded_rectangle([x, top, x + col_w, bottom], radius=6, fill=soft)
         label = data.get(label_key, "Safe" if col == 0 else "Danger").upper()
@@ -290,11 +298,28 @@ def slide_bars(img, draw, data: dict, page: str, footer: str) -> None:
     rows = [[cell.strip() for cell in clean(r).split("|")] for r in data.get("rows", [])]
     if not rows:
         return
-    peak = max((int(re.sub(r"[^0-9]", "", r[1]) or 1) for r in rows if len(r) > 1), default=1)
+    unit = data.get("unit")
+    trim = int(data.get("bar_trim", 0) or 0)
+
+    def bar_value(cell: str) -> int:
+        """The number a bar is drawn to.
+
+        Without a `unit`, a card keeps the original apple behaviour: the digits of the
+        cell read as one number. With a `unit`, a range such as "280-420" is read as a
+        range and the bar is drawn to its middle, which is what a chart of ranges wants.
+        """
+        if unit is None:
+            return int(re.sub(r"[^0-9]", "", cell) or 0)
+        nums = [int(n) for n in re.findall(r"[0-9]+", cell.replace(",", ""))]
+        if not nums:
+            return 0
+        return round(sum(nums) / len(nums))
+
+    peak = max((bar_value(r[1]) for r in rows if len(r) > 1), default=1)
 
     label_w = 290
     bar_x = PAD + label_w + 16
-    bar_w = W - PAD - 190 - bar_x
+    bar_w = W - PAD - 190 - trim - bar_x
     row_h = (bottom - top) / len(rows)
     for i, row in enumerate(rows):
         y = top + round(row_h * i)
@@ -304,11 +329,12 @@ def slide_bars(img, draw, data: dict, page: str, footer: str) -> None:
         value = row[1] if len(row) > 1 else ""
         sub = row[2] if len(row) > 2 else ""
         draw.text((PAD, y + 20), label, font=font(SANS_MED, 28), fill=INK)
-        count = int(re.sub(r"[^0-9]", "", value) or 0)
+        count = bar_value(value)
+        shown = ("%s %s" % (value, unit)).strip() if unit else "%s wedges" % count
         draw.rounded_rectangle([bar_x, y + 24, bar_x + bar_w, y + 58], radius=6, fill=PINE_SOFT)
         filled = max(20, round(bar_w * count / peak)) if peak else 0
         draw.rounded_rectangle([bar_x, y + 24, bar_x + filled, y + 58], radius=6, fill=PINE)
-        draw.text((W - PAD, y + 20), "%s wedges" % count, font=font(SANS_MED, 26), fill=PINE, anchor="ra")
+        draw.text((W - PAD, y + 20), shown, font=font(SANS_MED, 26), fill=PINE, anchor="ra")
         if sub:
             draw.text((bar_x, y + 70), sub, font=font(SANS, 21), fill=MUTED)
 
