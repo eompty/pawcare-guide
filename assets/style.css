@@ -1230,6 +1230,7 @@ tbody td:first-child { font-weight: 500; color: var(--ink); }
 @media (max-width: 430px) {
   /* four legend entries of temperature ranges need the full width on a phone */
   .chill-key { grid-template-columns: 1fr; }
+}
 
 /* --- figure: where the water comes from --------------------------------- */
 
