@@ -1,9 +1,9 @@
 ---
 title: Why Is My Dog Shaking? Nine Causes, and the Ones That Are Emergencies
-description: Shaking runs from a cold floor to a seizure, and the difference shows in a minute. Nine causes, the checks to run at home, and the signs that mean the ER now.
+description: A cold floor or a seizure looks the same from across the room. Nine causes, the sixty-second check, and the signs that mean the emergency clinic today.
 slug: why-is-my-dog-shaking
-date: 2026-12-08
-updated: 2026-12-08
+date: 2026-12-11
+updated: 2026-12-11
 category: Health
 tags: shaking, trembling, shivering, seizures, tremors, poisoning, hypoglycemia, dog health
 reading: 10
@@ -12,14 +12,15 @@ image_alt: A small scruffy tan dog wrapped to the chest in a cream wool blanket,
 hero_caption: A dog wrapped in a blanket and still shivering after ten minutes is a different problem from one that stopped at the door.
 hero_credit: Illustration: PawCare Guide
 og_hook: Why is my dog shaking?
-og_deck: Nine causes, the checks to run at home, and the signs that mean the emergency clinic now.
+og_deck: Nine causes, the sixty-second check, and the signs that mean the emergency clinic today.
+disclaimer: This guide is educational, not a diagnosis. Shaking has a long list of causes and most of them are ordinary, but a dog that is unaware, has a hard belly, or has eaten a toxin needs a clinic now, not a search.
 carousel_title: The guide, on five cards
 carousel_deck: The short version, sized for a phone screen. Swipe through it, then save the card you need - the triage, the causes, the temperature and the five-minute rule.
 carousel:
   - kind: hook
     kicker: The 10-second answer
     title: Why is my dog shaking?
-    lead: Usually cold, fear or excitement, and it stops when the cause does. Shaking that comes with a change in awareness, a hard belly, a toxin, or a temperature under 99 °F (37.2 °C) is a different answer - that is the vet, today.
+    lead: Usually cold, fear or excitement, and it stops when the cause does. Shaking that comes with a change in awareness, a hard belly, a toxin, or a temperature under 99 °F (37.2 °C) is a different answer. That one is the vet, today.
     note: Five cards - the triage, the nine causes, the temperature, the seizure rules, what to bring
     photo: assets/src/shake-hero.jpg
     alt: A small scruffy tan dog wrapped in a cream wool blanket beside a winter window.
@@ -35,21 +36,24 @@ carousel:
     right_label: Go now
     right:
       - Not responsive, or unaware
-      - Pale or grey gums, collapse
+      - Pale or gray gums, collapse
       - Hard, swollen belly, retching
-      - Ate chocolate, gum, bait or mould
+      - Ate chocolate, gum, bait or mold
     alt: Two columns - wait and watch if the shaking stopped when warmed and the dog is bright; go now if the dog is unaware, pale, has a hard belly, or ate a toxin.
     note: A dog that is aware and stops shivering when warm is nearly always in the first column.
-  - kind: bars
+  - kind: scale
     kicker: The thermometer
     title: Where the number sits
-    rows:
-      - "Under 99 | Cold | °F: warm the dog, call the vet"
-      - "100–102.5 | Normal | °F: 37.7–39.2 °C"
-      - "Over 103 | Fever | °F: 39.4 °C and rising"
-      - "Over 104 | Emergency | °F: 40.0 °C, vet now"
-    alt: A scale of dog body temperature: under 99 Fahrenheit is too cold, 100 to 102.5 is normal, over 103 is a fever, over 104 is an emergency.
-    note: 104 °F (40 °C) and 99 °F (37.2 °C) are the two lines vets treat as emergencies. Both directions.
+    axis_label: Dog body temperature, °F
+    min: 96
+    max: 106
+    zones:
+      - "96–99 | Cold | cold | Under 99 °F (37.2 °C) | Hypothermia. Warm the dog and call; a reading that will not come up is the clinic."
+      - "99–102.5 | Normal | ok | 99–102.5 °F (37.2–39.2 °C) | Normal. A small dog, or a dog at rest, sits at the low end."
+      - "102.5–104 | Fever | warn | 102.5–104 °F (39.2–40.0 °C) | A fever, or a hot day. Recheck after ten quiet minutes in a cool room."
+      - "104–106 | Emergency | alarm | Over 104 °F (40.0 °C) | Emergency. Cool the paws and belly, move air, and drive."
+    alt: A thermometer scale of dog body temperature: under 99 Fahrenheit is cold, 99 to 102.5 is normal, 102.5 to 104 is a fever, and over 104 is an emergency.
+    note: 99 °F (37.2 °C) and 104 °F (40 °C) are the two lines vets treat as emergencies, in both directions.
   - kind: steps
     kicker: While it lasts
     title: Four things to do
@@ -57,7 +61,7 @@ carousel:
       - "Time it | Note the clock and film twenty seconds on your phone."
       - "Clear the space | Move furniture and other pets, keep your hands away from the mouth."
       - "Cool or warm | Overheated: cool water on the paws. Cold: blanket, warm room."
-      - "Call | Over five minutes, or a second seizure, means the emergency clinic."
+      - "Call | Five minutes, or a second seizure, and it is the emergency clinic."
     alt: Four steps while a dog is shaking: time it and film it, clear the space, cool or warm the dog, and call the vet if it lasts over five minutes.
     note: Do not restrain a seizing dog, and never put a hand or a spoon in its mouth.
   - kind: list
@@ -71,14 +75,12 @@ carousel:
       - Nausea, and the lip-licking that comes with it
       - Low blood sugar - toy breeds, puppies, insulin
       - A seizure - a different event, not a shiver
-      - Poison - chocolate, xylitol, bait, mouldy food
-      - Brain and hormone disease - shaker syndrome, Addison's, eclampsia
-    aside_label: Cats
-    aside: A cat that shakes is a vet visit, not a wait. Pyrethrin flea products, which dogs usually tolerate, are a common and serious cause in cats.
+      - Poison - chocolate, xylitol, bait, moldy food
+      - Brain and hormone disease - shaker syndrome, Addison’s, eclampsia
     alt: Nine causes of shaking - cold, fear, excitement, pain, nausea, low blood sugar, seizures, poisons and brain or hormone disease - plus a note about cats and flea products.
-    note: The list is in the order a household usually meets them, not in order of danger.
+    note: The list is in the order a household usually meets them, not in order of danger. Cats are a separate answer: pyrethrin flea products, which dogs usually tolerate, are a common and serious cause of shaking in cats.
 tldr:
-  - Most shaking is cold, fear, excitement or pain, and it stops when the cause stops. A dog that is aware, warms up under a blanket and settles within ten minutes is usually in that group.
+  - Most shaking is cold, fear, excitement or pain, and it stops when the cause does. A dog that is aware, warms up under a blanket and settles within ten minutes is usually in that group.
   - The shaking that matters comes with something else: a change in awareness, a hard or swollen belly, pale gums, collapse, a toxin, or a body temperature under 99 °F (37.2 °C) or over 104 °F (40 °C). Any of those is a vet visit today, not a wait-and-see.
   - A seizure lasting more than five minutes, seizures that cluster without full recovery, or more than two in 24 hours are emergencies. Time it, film it, keep your hands out of the mouth, and drive.
 sources:
@@ -94,16 +96,16 @@ sources:
 
 A dog that is shaking looks, at two in the morning, like a dog in trouble. That is the problem: the same visible event covers a wet terrier on a cold kitchen floor, a dog who has just heard a car door it associates with being left alone, and a dog in the first minute of a seizure. The difference is not in how hard the dog is trembling. It is in four things you can check in about a minute, with the lights on and the phone in your other hand.
 
-This guide is the sorting those four checks do. Nine causes, in the order a household usually meets them, the two or three that cannot wait, and the numbers - temperature, minutes, ounces of chocolate - that decide which group a dog is in.
+This guide does that sorting: nine causes in the order a household usually meets them, the two or three that cannot wait, and the numbers - temperature, minutes, ounces of chocolate - that decide which group a dog is in.
 
 ## The sixty-second check
 
-Do these in this order. They are chosen because each one moves the answer a lot, and because none of them needs equipment you do not already have.
+Do these in this order. Each one shifts the answer a long way, and none of them needs equipment you do not already have.
 
 1. **Is the dog aware of you?** Say its name, offer a hand near (not in) its face. A dog that looks at you, tracks you, and seems embarrassed is conscious. A dog that is unresponsive, paddling, or staring through you is not having a shiver.
-2. **What are the gums doing?** Lift the lip. Pink and wet is normal. Pale, white, grey or muddy is not, and neither is a gum that stays pale after you press it for a second.
+2. **What are the gums doing?** Lift the lip. Pink and wet is normal. Pale, white, gray or muddy is not, and neither are gums that stay pale after you press them for a second.
 3. **Is the belly hard or swollen?** Run a flat hand along the ribs and down. A tight, drum-like belly with retching that brings nothing up is a different emergency from shaking, and it is one of the few where the drive matters more than the phone call.
-4. **Is there a trigger, and does it pass?** Cold floor, bath, thunder, stranger, the vet's car park. Warm the dog or remove the trigger and give it ten minutes. Shaking that fades as the dog warms or as the visitor leaves is doing exactly what shaking is for.
+4. **Is there a trigger, and does it pass?** Cold floor, bath, thunder, stranger, the vet's parking lot. Warm the dog or remove the trigger and give it ten minutes. Shaking that fades as the dog warms or as the visitor leaves is doing exactly what shaking is for.
 
 If the dog is aware, pink, soft-bellied and settling, the rest of this is mostly about understanding which of the ordinary causes you are looking at. If any of the four went the wrong way, skip to "The ones that cannot wait" - the phone call and the drive are the treatment.
 
@@ -113,7 +115,7 @@ If the dog is aware, pink, soft-bellied and settling, the rest of this is mostly
 
 The words are used interchangeably in most households, and veterinarians do not use them interchangeably at all. The distinction matters because the response differs.
 
-**A shiver** is the body making heat. It is normal, it is under the dog's control to the extent that a dog can choose to move somewhere warmer, and it stops when the dog warms up. It is usually whole-body, fine, and fast, and the dog is entirely itself.
+**A shiver** is the body making heat. It is normal, the dog can end it by moving somewhere warmer, and it stops when the dog warms up. It is usually whole-body, fine, and fast, and the dog is entirely itself.
 
 **A tremor** is an involuntary, rhythmic movement produced by the nervous system rather than by the cold. The dog is still conscious and usually still responsive - this is the key difference from a seizure - but the movement does not stop when the dog warms up, and it may be constant for hours. Tremors are what toxins, low calcium, low blood sugar, and a group of brain conditions produce.
 
@@ -121,7 +123,7 @@ The words are used interchangeably in most households, and veterinarians do not 
 
 That post-seizure period has a name, the postictal phase, and it is the most reliable thing an owner can report. If your dog was "not right" for ten minutes afterwards, describe that to the vet even if you did not see the event.
 
-::: photo | assets/src/shake-ear.jpg | A scruffy brown dog tilts its head with one ear lifted, looking up, against a cream plaster wall. | A head tilt and an ear held oddly is a clue pointing at the ear itself, or at the balance system behind it, rather than at the cold. | Illustration: PawCare Guide
+::: photo | assets/src/shake-ear.jpg | A scruffy brown dog tilts its head with one ear lifted, looking up, against a cream plaster wall. | A head tilt and an ear held oddly are clues pointing at the ear itself, or at the balance system behind it, rather than at the cold. | Illustration: PawCare Guide
 
 ## The nine causes, in the order you will meet them
 
@@ -131,7 +133,7 @@ That post-seizure period has a name, the postictal phase, and it is the most rel
 
 Shivering is muscle work that produces heat, and a dog will do it on a 40 °F (4 °C) morning as readily as a person will. Some dogs reach that point much sooner than others: small dogs have more surface area per pound of body, thin dogs have less insulation, short-coated breeds have almost none, and old dogs are worse at holding a core temperature.
 
-The mistake is the assumption that shivering is a reliable sign of how cold a dog is. It is not, in one direction that matters: Schwarzman Animal Medical Center notes that it is **uncommon for a dog with hypothermia to shiver**. Shivering is the early, working stage. A dog whose core temperature has actually dropped may stop shivering, go quiet and become dull - which looks like improvement and is not.
+The mistake is to treat shivering as a gauge of how cold a dog is. It fails in the direction that matters: Schwarzman Animal Medical Center notes that it is **uncommon for a dog with hypothermia to shiver**. Shivering is the early, working stage. A dog whose core temperature has actually dropped may stop shivering, go quiet and become dull - which looks like improvement and is not.
 
 So: warm the dog, and watch what happens. A cold dog under a blanket in a warm room stops within about ten minutes and gets on with its evening. A dog that stays cold, or gets sleepier, needs a temperature taken and probably a vet.
 
@@ -139,7 +141,7 @@ So: warm the dog, and watch what happens. A cold dog under a blanket in a warm r
 
 ### 2. Fear and anxiety
 
-This is the most common cause in a house, and the easiest to recognise once you know the trigger. Thunder, fireworks, strangers, a carrier, the vet's waiting room, a new baby, another dog in the street. Fear releases adrenaline, adrenaline readies the body to run or fight, and the shaking is the overflow.
+This is the most common cause in a house, and the easiest to recognize once you know the trigger. Thunder, fireworks, strangers, a carrier, the vet's waiting room, a new baby, another dog in the street. Fear releases adrenaline, adrenaline readies the body to run or fight, and the shaking is the overflow.
 
 Fear-based shaking has a signature: it starts with the trigger and fades when the trigger does, it comes with other body language - ears back, tail tucked, lip-licking, yawning, avoiding - and the dog is completely aware throughout.
 
@@ -147,15 +149,15 @@ What helps is boring and effective: a safe, enclosed space the dog chooses; a bl
 
 ### 3. Excitement, and the shake-off
 
-Two harmless versions people forget to count. A dog that trembles at the sight of a lead, a ball, or the person who takes it for a run is excited, and excitement looks like a mild shiver. The other is the **shake-off**: the whole-body wiggle a dog does after a bath, after a fright, or after a tense encounter. Behaviourists read it as a reset, and it is over in two seconds.
+Two harmless versions people forget to count. A dog that trembles at the sight of a leash, a ball, or the person who takes it for a run is excited, and excitement looks like a mild shiver. The other is the **shake-off**: the whole-body wiggle a dog does after a bath, after a fright, or after a tense encounter. Behaviorists read it as a reset, and it is over in two seconds.
 
 Both need nothing from you. They are worth naming because they are the two causes most likely to be mistaken for something serious by an owner who has just read a list of nine.
 
 ### 4. Pain
 
-Pain produces trembling that is easy to miss because dogs do not complain in ways we recognise. The tremor can be whole-body or only in the painful part, and it is often worst when the dog is asked to move in a particular way.
+Pain produces trembling that is easy to miss because dogs do not complain in ways we recognize. The tremor can be whole-body or only in the painful part, and it is often worst when the dog is asked to move in a particular way.
 
-The back and neck are the usual suspects: a dog with a disc problem may stand with a hunched back, hold the head low, tremble when rising, and refuse stairs. Abdominal pain shows as a tucked-up belly and a reluctance to be touched there. Dental pain shows as dribbling, a dropped food bowl, and a dog that chews on one side. Ear pain comes with a head tilt and a dog that shakes its head rather than its body.
+The back and neck are the usual suspects: a dog with a disc problem may stand with a hunched back, hold the head low, tremble when rising, and refuse stairs. Abdominal pain shows as a tucked-up belly and a reluctance to be touched there. Dental pain shows as drooling, a dropped food bowl, and a dog that chews on one side. Ear pain comes with a head tilt and a dog that shakes its head rather than its body.
 
 If touching a specific place makes the shaking worse, that is the information. A pain tremor does not go away with a blanket, and it does not deserve a wait-and-see.
 
@@ -165,17 +167,17 @@ Nausea in dogs looks like lip-licking, swallowing, drooling, grass-eating and a 
 
 ### 6. Low blood sugar
 
-Hypoglycaemia is the classic cause in toy breeds and puppies, and it is a genuine emergency in a small dog. The brain runs on glucose and is the first organ to complain: trembling, wobbliness, confusion, then seizures and coma.
+Hypoglycemia is the classic cause in toy breeds and puppies, and it is a genuine emergency in a small dog. The brain runs on glucose and is the first organ to complain: trembling, wobbliness, confusion, then seizures and coma.
 
 The dogs at risk are the ones with small livers and small reserves - Chihuahuas, Yorkies, Pomeranians, puppies under about four months - and dogs on insulin for diabetes, where the dose, the meal and the exercise have to line up. Skipping a meal, vomiting a meal back up, or a sudden run of exercise can tip a small dog over.
 
-If you suspect it, the standard first-aid move is a small amount of something sweet on the gums - honey, golden syrup, or a glucose gel if you have it - and a call to the vet. Do not pour liquid into the mouth of a dog that is not swallowing.
+If you suspect it, the standard first-aid move is a small amount of something sweet on the gums - honey, corn syrup, or a glucose gel if you have it - and a call to the vet. Do not pour liquid into the mouth of a dog that is not swallowing.
 
 ### 7. Seizures
 
-A seizure is the diagnosis people fear, and it is less common than the other eight. The most frequent cause in dogs is idiopathic epilepsy - epilepsy with no identifiable structural cause - which is usually managed with anticonvulsant medication and, for most dogs, managed well.
+A seizure is the diagnosis people fear, and it is less common than the other eight. The most frequent cause in dogs is idiopathic epilepsy - epilepsy with no identifiable structural cause - which is usually treated with anticonvulsant medication and is well controlled in most dogs.
 
-The practical rules are the ones worth memorising:
+The practical rules are the ones worth memorizing:
 
 - **Time it.** Most seizures last under two minutes and stop on their own.
 - **Five minutes** is the line. A seizure still going at five minutes needs medical intervention to stop it.
@@ -196,19 +198,19 @@ Toxins cause tremors and seizures in a way that is disproportionately frightenin
 | Xylitol | Sugar-free gum, some nut butters, some baked goods, mouthwash | Drops blood sugar within an hour, then liver damage |
 | Pyrethrins and pyrethroids | Flea and tick spot-ons, shampoos, household sprays | Tremors, drooling, seizures; cats are far more sensitive than dogs |
 | Metaldehyde | Slug and snail bait, especially in wet seasons | Tremors and seizures within hours |
-| Tremorgenic moulds | Compost, mouldy food, mouldy nuts, bins | Fine tremors that can last for days |
-| Marijuana | Edibles, discarded joints, brownies | Tremors, wobbliness, dribbling, incontinent |
+| Tremorgenic molds | Compost, moldy food, moldy nuts, trash | Fine tremors that can last for days |
+| Marijuana | Edibles, discarded joints, brownies | Tremors, wobbliness, drooling, incontinence |
 | Nicotine | Vapes, patches, cigarette butts | Tremors, vomiting, racing heart |
 
-Two of these deserve a sentence more. **Xylitol** is the one with the fastest clock: a dog can drop into hypoglycaemia within 30 to 60 minutes of eating gum, and the treatment is veterinary, not a biscuit. **Pyrethroid flea products** are the reason you never put a dog spot-on on a cat: VCA notes that cats cannot metabolise pyrethroids efficiently, and that the most common exposure is an owner applying a dog product to a cat, or a cat grooming a recently treated dog.
+Two of them deserve more than a line. **Xylitol** is the one with the fastest clock: a dog can drop into hypoglycemia within 30 to 60 minutes of eating gum, and the treatment is veterinary, not a biscuit. **Pyrethroid flea products** are the reason you never put a dog spot-on on a cat: VCA notes that cats cannot metabolize pyrethroids efficiently, and that the most common exposure is an owner applying a dog product to a cat, or a cat grooming a recently treated dog.
 
 The number worth keeping is **(888) 426-4435**, the ASPCA Animal Poison Control Center, which takes owner calls with a consultation fee. For a dog that is already tremoring or seizing, skip the phone and drive.
 
-::: photo | assets/src/shake-poison.jpg | A broken dark chocolate bar in foil, a blister pack of pale gum, and a green garden bait box arranged on grey linen. | Three of the household tremors, side by side: chocolate, xylitol gum and slug bait. None of them looks like poison in a kitchen. | Illustration: PawCare Guide
+::: photo | assets/src/shake-poison.jpg | A broken dark chocolate bar in foil, a blister pack of pale gum, and a green garden bait box arranged on gray linen. | Three of the household tremors, side by side: chocolate, xylitol gum and slug bait. None of them looks like poison in a kitchen. | Illustration: PawCare Guide
 
 ### 9. Brain and hormone conditions
 
-The last group is the one a vet finds rather than an owner, and it is worth knowing so you recognise the words when they come up.
+The last group is the one a vet finds rather than an owner, and it is worth knowing so you recognize the words when they come up.
 
 **Shaker syndrome** - more properly corticosteroid-responsive tremor syndrome - causes whole-body tremors in young adult dogs, most often small breeds and often those with white coats. The dog is aware, the tremors are worse with excitement, and the condition usually responds to a course of corticosteroids.
 
@@ -220,14 +222,14 @@ The last group is the one a vet finds rather than an owner, and it is worth know
 
 ## The ones that cannot wait
 
-This is the table worth photographing. It is deliberately short: things that are emergencies regardless of how the dog looks otherwise.
+This is the table worth photographing. It is deliberately short, and it lists only the things that are emergencies regardless of how the dog looks otherwise.
 
 | What you see | What it might be | What to do |
 | --- | --- | --- |
 | Unresponsive, unaware, paddling, eyes fixed | A seizure in progress, or after one | Time it; if over five minutes, emergency clinic |
-| Pale, white or grey gums, collapse, weak pulse | Shock, internal bleeding, collapse | Emergency clinic now |
+| Pale, white or gray gums, collapse, weak pulse | Shock, internal bleeding, collapse | Emergency clinic now |
 | Hard, drum-like belly with unproductive retching | Bloat (GDV), a surgical emergency | Emergency clinic now; do not wait for a callback |
-| Ate chocolate, xylitol, bait, mouldy food or medicine | Poisoning | Poison control and the vet; do not wait for signs |
+| Ate chocolate, xylitol, bait, moldy food or medicine | Poisoning | Poison control and the vet; do not wait for signs |
 | Shaking with a body temperature under 99 °F (37.2 °C) | Hypothermia | Warm and call; if it does not rise, emergency clinic |
 | Shaking with a temperature over 104 °F (40 °C) | Heat stroke or fever | Cool with water on the paws, ventilate, emergency clinic |
 | A nursing mother, shaking, within three weeks of whelping | Eclampsia | Emergency clinic now |
@@ -243,7 +245,7 @@ This is the table worth photographing. It is deliberately short: things that are
 4. **Warm or cool, depending on the direction.** Cold and shivering: blanket, warm room, body warmth, no direct heat. Hot and panting: cool water on the paws and belly, air moving, small sips of water if the dog is swallowing.
 5. **Call when the clock says so.** Five minutes of a seizure, a second seizure before the dog is back to itself, a dog that cannot stand afterwards, or any of the table above. Say the words "seizure, five minutes" on the phone; it changes how the practice triages you.
 
-::: figure | shake-temp | The number that settles it | A dog's body temperature, from too cold to an emergency, in Fahrenheit with Celsius alongside. | 100.0–102.5 °F (37.7–39.2 °C) is the range VCA gives for a normal dog; VCA treats readings below 99 °F (37.2 °C) or above 104 °F (40 °C) as emergencies. A thermometer is the one piece of equipment this guide assumes you can buy.
+::: figure | shake-temp | The number that settles it | A dog's body temperature, from too cold to an emergency, in Fahrenheit with Celsius alongside. | VCA gives 100.0–102.5 °F (37.7–39.2 °C) as a normal dog temperature and treats readings below 99 °F (37.2 °C) or above 104 °F (40 °C) as emergencies, so a reading in the high 90s is worth taking twice. A thermometer is the one piece of equipment this guide assumes you can buy.
 
 ## What to bring to the vet
 
@@ -252,21 +254,21 @@ A vet asked "why is my dog shaking" is solving a puzzle with a moving target. Th
 - **The video**, from before and during if you have it.
 - **A timeline**: when it started, how long each episode lasted, how many in the last 24 hours, what changed before the first one.
 - **The temperature**, if you took it, and what kind of thermometer.
-- **Everything the dog could have eaten**: medicines, gum, chocolate, bins, compost, bait, plants. Bring the packaging. The dose is on it.
+- **Everything the dog could have eaten**: medicines, gum, chocolate, trash, compost, bait, plants. Bring the packaging. The dose is on it.
 - **The medication list**, including flea and tick products, recent vaccines, and anything new in the last month.
 - **A urine sample** if you can catch one, especially if the dog has been drinking or urinating more than usual.
 
 ## What helps at home, and what does not
 
-**Helps:** warmth, quiet, a light blanket over a crate, a familiar smell, a dog that is allowed to lean on you without being restrained. For a dog with a known seizure disorder, a written log of episodes and the medication schedule is the single most useful thing an owner can add.
+**Helps:** warmth, quiet, a light blanket over a crate, a familiar smell, a dog that is allowed to lean on you without being restrained. For a dog with a known seizure disorder, the single most useful thing an owner can add is a written log of episodes and doses.
 
-**Does not help:** ice packs on a shaking dog that is cold, hot water bottles against bare skin, forcing water into the mouth, "checking" the throat with a finger, or a dose of human medicine. Ibuprofen and paracetamol are not safe for dogs at household doses, and a trembling dog is exactly the wrong patient for a guess.
+**Does not help:** ice packs on a shaking dog that is cold, hot water bottles against bare skin, forcing water into the mouth, "checking" the throat with a finger, or a dose of human medicine. Ibuprofen and acetaminophen are not safe for dogs at household doses, and a trembling dog is exactly the wrong patient for a guess.
 
 ## Frequently asked questions
 
 ### Why is my dog shaking all of a sudden?
 
-The commonest sudden causes are cold, fear and excitement, in that order of likelihood for a dog that was fine an hour ago. A sudden start with no trigger, or shaking that comes with a change in awareness, a painful belly, pale gums or vomiting, moves it out of that group and into a vet visit.
+The most common sudden causes are cold, fear and excitement, in that order of likelihood for a dog that was fine an hour ago. A sudden start with no trigger, or shaking that comes with a change in awareness, a painful belly, pale gums or vomiting, moves it out of that group and into a vet visit.
 
 ### Should I worry if my dog is shaking but acting normal?
 
