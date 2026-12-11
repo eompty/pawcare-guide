@@ -25,6 +25,7 @@ away from the words on the page:
         right:
           - Seeds - a cyanide compound
       - kind: bars       # one bar per row: "label | value | sub-line"
+      - kind: scale      # a banded axis: zones on a from/to scale, one line each
       - kind: steps      # "Title | one-line detail"
       - kind: list       # bullets, plus an optional aside_label / aside block
 
@@ -63,7 +64,15 @@ MUTED = (114, 105, 91)
 LINE = (224, 213, 194)
 CREAM = (247, 243, 236)
 
-KINDS = ("hook", "split", "bars", "steps", "list")
+KINDS = ("hook", "split", "bars", "scale", "steps", "list")
+
+# the four tones a `scale` band can take, from quiet to the one that means drive now
+TONES = {
+    "cold": (188, 198, 187),
+    "ok": PINE,
+    "warn": (196, 122, 84),
+    "alarm": CLAY,
+}
 
 _FONTS: dict[tuple[str, int], ImageFont.FreeTypeFont] = {}
 
@@ -334,6 +343,104 @@ def slide_bars(img, draw, data: dict, page: str, footer: str) -> None:
         note_block(draw, NOTE_Y, data["note"], font(SANS, 23))
 
 
+def slide_scale(img, draw, data: dict, page: str, footer: str) -> None:
+    """A banded scale - the thermometer card - with a named zone for the reader to
+
+    find, and a line of advice under each band. Zones are read from a flat list, one
+    string each, in the same `a | b | c` shape as `rows` and `steps`:
+
+        "96-99 | Cold | cold | Under 99 °F (37.2 °C) | Hypothermia. Warm and call."
+
+    The bands share one axis (`min` and `max`), so the card cannot drift out of step
+    with the numbers in the guide, and Celsius is derived from Fahrenheit here rather
+    than typed a second time.
+    """
+    frame(draw, page, footer)
+    top = heading(draw, CONTENT_TOP, data, 58, 44) + 34
+    bottom = NOTE_Y - 26
+
+    zones = []
+    for raw in data.get("zones", []):
+        cells = [cell.strip() for cell in clean(raw).split("|")]
+        bounds = re.findall(r"\d+(?:\.\d+)?", cells[0]) if cells else []
+        if len(bounds) < 2:
+            continue
+        zones.append(
+            {
+                "from": float(bounds[0]),
+                "to": float(bounds[1]),
+                "label": cells[1] if len(cells) > 1 else "",
+                "tone": (cells[2] if len(cells) > 2 else "ok").lower(),
+                "range": cells[3] if len(cells) > 3 else "",
+                "text": cells[4] if len(cells) > 4 else "",
+            }
+        )
+    if not zones:
+        return
+
+    lo = float(data.get("min", zones[0]["from"]))
+    hi = float(data.get("max", zones[-1]["to"]))
+    span = max(hi - lo, 0.001)
+    track_w = W - PAD * 2
+    track_h = 84
+
+    if data.get("axis_label"):
+        tracked(draw, (PAD, top), data["axis_label"].upper(), font(SANS_MED, 18), MUTED, 2.2)
+        top += 40
+    track_y = top
+
+    def x_at(value: float) -> float:
+        return track_w * (value - lo) / span
+
+    layer = Image.new("RGB", (track_w, track_h), PAPER)
+    layer_draw = ImageDraw.Draw(layer)
+    for zone in zones:
+        layer_draw.rectangle(
+            [round(x_at(zone["from"])), 0, round(x_at(zone["to"])), track_h],
+            fill=TONES.get(zone["tone"], PINE),
+        )
+    mask = Image.new("L", (track_w, track_h), 0)
+    ImageDraw.Draw(mask).rounded_rectangle([0, 0, track_w - 1, track_h - 1], radius=8, fill=255)
+    img.paste(layer, (PAD, track_y), mask)
+
+    for zone in zones:
+        color = CREAM if zone["tone"] in ("ok", "alarm") else INK_2
+        band = x_at(zone["to"]) - x_at(zone["from"])
+        size = 22
+        while size > 14 and draw.textlength(zone["label"], font=font(SANS_MED, size)) > band - 20:
+            size -= 1
+        draw.text(
+            (PAD + x_at(zone["from"]) + band / 2, track_y + track_h / 2),
+            zone["label"], font=font(SANS_MED, size), fill=color, anchor="mm",
+        )
+
+    for value in sorted({zone["from"] for zone in zones} | {hi}):
+        x = PAD + x_at(value)
+        draw.line([(x, track_y + track_h + 4), (x, track_y + track_h + 12)], fill=MUTED, width=2)
+        anchor = "la" if value == lo else ("ra" if value == hi else "ma")
+        draw.text((x, track_y + track_h + 16), "%g" % value, font=font(SANS_MED, 22),
+                  fill=INK, anchor=anchor)
+        draw.text((x, track_y + track_h + 44), "%.1f" % ((value - 32) * 5 / 9),
+                  font=font(SANS, 17), fill=MUTED, anchor=anchor)
+
+    legend_top = track_y + track_h + 92
+    range_fnt = font(SANS_MED, 25)
+    text_fnt = font(SANS, 22)
+    widths = track_w - 30
+    heights = [para_height(draw, zone["text"], text_fnt, widths, 29) for zone in zones]
+    total = sum(36 + height for height in heights)
+    gap = max(14, min(44, (bottom - legend_top - total) / max(1, len(zones) - 1)))
+    y = legend_top + max(0, min(18, (bottom - legend_top - total - gap * (len(zones) - 1)) / 2))
+    for zone, height in zip(zones, heights):
+        draw.rectangle([PAD, y + 8, PAD + 14, y + 22], fill=TONES.get(zone["tone"], PINE))
+        draw.text((PAD + 28, y), zone["range"], font=range_fnt, fill=INK)
+        paragraph(draw, (PAD + 28, y + 34), zone["text"], text_fnt, INK_2, widths, 29)
+        y += 36 + height + gap
+
+    if data.get("note"):
+        note_block(draw, NOTE_Y, data["note"], font(SANS, 23))
+
+
 def slide_steps(img, draw, data: dict, page: str, footer: str) -> None:
     """Numbered steps, spread down the card."""
     frame(draw, page, footer)
@@ -377,17 +484,28 @@ def slide_list(img, draw, data: dict, page: str, footer: str) -> None:
     box_top = box_bottom - box_h
 
     items = data.get("items", [])
-    item_fnt = font(SANS, 27)
     widths = W - PAD * 2 - 44
-    heights = [para_height(draw, item, item_fnt, widths, 36) for item in items]
     limit = (box_top - 34) if data.get("aside") else (note_y - 34)
+
+    # a long list has to give way somewhere, so it gives way in type size rather than
+    # running on under the aside box: the largest size that still clears the box wins
+    bottom_limit = (box_top - 8) if data.get("aside") else (note_y - 8)
+    gap_min, leading = 23, 36
+    item_fnt = font(SANS, 27)
+    heights = [para_height(draw, item, item_fnt, widths, leading) for item in items]
+    for size, lead in ((25, 33), (23, 31), (21, 28), (19, 26)):
+        if sum(heights) + gap_min * (len(items) - 1) <= bottom_limit - top:
+            break
+        item_fnt, leading = font(SANS, size), lead
+        heights = [para_height(draw, item, item_fnt, widths, leading) for item in items]
+
     gap = 24
     if len(items) > 1:
         gap = max(24, min(70, (limit - top - sum(heights)) / (len(items) - 1)))
     y = top
     for item, h in zip(items, heights):
         draw.rectangle([PAD, y + 14, PAD + 24, y + 18], fill=CLAY)
-        paragraph(draw, (PAD + 44, y - 2), item, item_fnt, INK_2, widths, 36)
+        paragraph(draw, (PAD + 44, y - 2), item, item_fnt, INK_2, widths, leading)
         y += h + gap
 
     if data.get("aside"):
@@ -406,6 +524,7 @@ RENDERERS = {
     "hook": slide_hook,
     "split": slide_split,
     "bars": slide_bars,
+    "scale": slide_scale,
     "steps": slide_steps,
     "list": slide_list,
 }
