@@ -1389,8 +1389,8 @@ tbody td:first-child { font-weight: 500; color: var(--ink); }
    so on a phone the Fahrenheit and its Celsius are stacked instead of set side by
    side: that keeps 102.5 and 104 apart and the 106 tick inside the card. */
 @media (max-width: 620px) {
-  .thresh.temp .thresh-zone { font-size: .5rem; letter-spacing: .04em; }
-  .thresh.temp .thresh-zone span { padding: 0 .2rem; }
+  .thresh.temp .thresh-zone { font-size: .48rem; letter-spacing: .02em; }
+  .thresh.temp .thresh-zone span { padding: 0 .12rem; }
   .thresh.temp .thresh-ticks { height: 2.2rem; font-size: .62rem; }
   .thresh.temp .thresh-ticks span { flex-direction: column; align-items: center; gap: 0; }
   .thresh.temp .thresh-ticks span:first-child { align-items: flex-start; }
