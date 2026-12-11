@@ -175,6 +175,8 @@ That last row is the one owners miss. The half-life of theobromine in dogs is ab
 
 The severe end is cardiovascular and neurological: premature ventricular contractions, hyperthermia, cyanosis, coma, and death from arrhythmia or respiratory failure. Hypokalemia can appear late and makes the heart worse. The fat load adds pancreatitis in dogs that were already at risk of it.
 
+Tremors are not proof of chocolate, either. Shaking has a long list of causes, from pain and cold to a seizure disorder, and if there is no wrapper in the story, [why a dog shakes](why-is-my-dog-shaking.html) is the better place to start.
+
 ::: figure | choc-timeline | Seventy-two hours, not six | When signs begin, when they peak, and how long the dose keeps working after the wrapper is gone. | Onset from Merck (6–12 hours) and Cornell (2–12 hours); the 12–72 hour tail follows from the 17.5-hour half-life of theobromine in dogs. VPIS case data found roughly half of reported chocolate ingestions never developed signs.
 
 ::: photo | assets/src/choc-vet.jpg | A veterinarian in navy scrubs listens to a brown dog's chest with a stethoscope in a bright clinic room, the dog standing calmly on a stainless table. | A heart rate and a rhythm strip are the two cheapest ways to tell whether a dog that looks fine is actually fine. | Illustration: PawCare Guide
