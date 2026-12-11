@@ -10,6 +10,7 @@ last-reviewed dates. Content is educational, not a diagnosis.
 
 ## Guides
 - [My Dog Ate Chocolate: How Much Is Toxic? A Chart by Weight](https://eomblog.com/posts/my-dog-ate-chocolate-how-much-is-toxic.html): The dose that matters is methylxanthines per kilogram: 20 mg/kg brings the first signs, 60 mg/kg seizures. Charts by body weight and by product.
+- [Why Is My Dog Shaking? Nine Causes, and the Ones That Are Emergencies](https://eomblog.com/posts/why-is-my-dog-shaking.html): A cold floor or a seizure looks the same from across the room. Nine causes, the sixty-second check, and the signs that mean the emergency clinic today.
 - [How Much Water Should a Dog Drink? A Daily Chart by Body Weight](https://eomblog.com/posts/how-much-water-should-a-dog-drink.html): Most healthy dogs need 40–60 mL of water per kilogram a day, or 0.6–0.9 fl oz per pound. The chart by body weight, how to measure, and when to call.
 - [How Cold Is Too Cold for Dogs? A Winter Walk Chart by Size, Coat and Wind Chill](https://eomblog.com/posts/how-cold-is-too-cold-for-dogs.html): Below 45 °F some dogs start to chill, and below 20 °F every dog is at risk. The walk chart by size, the first signs, and the check at the door.
 - [Can Dogs Eat Apples? How Much Is Safe, and What to Avoid](https://eomblog.com/posts/can-dogs-eat-apples-safely.html): Yes, plain apple wedges are safe for most dogs. Core it, lose the seeds, and keep apple inside the 10% treat budget: the weight-by-weight math.
@@ -22,6 +23,7 @@ last-reviewed dates. Content is educational, not a diagnosis.
 - Raw Markdown of any guide: swap the post path for `/markdown/<slug>.md`, linked from each page as `rel="alternate" type="text/markdown"`.
 ## Topics
 - Emergency & Safety: My Dog Ate Chocolate: How Much Is Toxic? A Chart by Weight
+- Health: Why Is My Dog Shaking? Nine Causes, and the Ones That Are Emergencies
 - Everyday Care: How Much Water Should a Dog Drink? A Daily Chart by Body Weight
 - Safety: How Cold Is Too Cold for Dogs? A Winter Walk Chart by Size, Coat and Wind Chill
 - Nutrition: Can Dogs Eat Apples? How Much Is Safe, and What to Avoid
