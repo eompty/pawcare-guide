@@ -1397,3 +1397,20 @@ tbody td:first-child { font-weight: 500; color: var(--ink); }
   .thresh.temp .thresh-ticks span:last-child { transform: translateX(-100%); align-items: flex-end; }
   .thresh.temp .thresh-ticks em { font-size: .56rem; }
 }
+
+/* --- figure: cost bars (the money guide) -------------------------------- */
+
+.costbars { display: grid; gap: .1rem; }
+.costbar {
+  display: grid; grid-template-columns: 1fr auto; gap: .15rem .8rem;
+  padding: .75rem 0; border-bottom: 1px solid var(--line-soft); align-items: baseline;
+}
+.costbar:last-child { border-bottom: 0; }
+.costbar-label { margin: 0; font-size: .9rem; font-weight: 600; color: var(--ink); line-height: 1.35; }
+.costbar-value {
+  margin: 0; font-family: var(--serif); font-size: 1.02rem; font-weight: 600;
+  color: var(--clay); font-variant-numeric: tabular-nums; text-align: right; white-space: nowrap;
+}
+.costbar-track { grid-column: 1 / -1; height: .4rem; border-radius: 999px; background: var(--line-soft); overflow: hidden; margin: .2rem 0 0; }
+.costbar-track span { display: block; height: 100%; border-radius: 999px; background: var(--brand); }
+.costbar-note { grid-column: 1 / -1; margin: .3rem 0 0; font-size: .78rem; line-height: 1.45; color: var(--ink-2); }
