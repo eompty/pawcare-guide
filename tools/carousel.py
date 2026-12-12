@@ -331,7 +331,15 @@ def slide_bars(img, draw, data: dict, page: str, footer: str) -> None:
         sub = row[2] if len(row) > 2 else ""
         draw.text((PAD, y + 20), label, font=font(SANS_MED, 28), fill=INK)
         count = bar_value(value)
-        shown = ("%s %s" % (value, unit)).strip() if unit else "%s wedges" % count
+        if unit is not None:
+            shown = ("%s %s" % (value, unit)).strip()
+        elif data.get("count_label"):
+            # a card can name its own unit instead of inheriting the apple guide's wedges:
+            # `count_label: grape` reads "1 grape" and "3 grapes" down the same card
+            word = data["count_label"]
+            shown = "%s %s" % (value, word if count == 1 else word + "s")
+        else:
+            shown = "%s wedges" % count
         draw.rounded_rectangle([bar_x, y + 24, bar_x + bar_w, y + 58], radius=6, fill=PINE_SOFT)
         filled = max(20, round(bar_w * count / peak)) if peak else 0
         draw.rounded_rectangle([bar_x, y + 24, bar_x + filled, y + 58], radius=6, fill=PINE)
