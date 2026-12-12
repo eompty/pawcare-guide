@@ -9,6 +9,7 @@ ASPCA, WSAVA, USDA FoodData Central) and carries published and
 last-reviewed dates. Content is educational, not a diagnosis.
 
 ## Guides
+- [Cat Not Eating? How Long Is Too Long, and What to Do Tonight](https://eomblog.com/posts/cat-not-eating.html): A cat that stops eating is on a clock: 24 hours for an adult, 12 for a kitten, and faster for a fat cat. The rule, the causes, and what to try before the vet.
 - [Why Is My Dog Shaking? Nine Causes, and the Ones That Are Emergencies](https://eomblog.com/posts/why-is-my-dog-shaking.html): A cold floor or a seizure looks the same from across the room. Nine causes, the sixty-second check, and the signs that mean the emergency clinic today.
 - [How Much Water Should a Dog Drink? A Daily Chart by Body Weight](https://eomblog.com/posts/how-much-water-should-a-dog-drink.html): Most healthy dogs need 40–60 mL of water per kilogram a day, or 0.6–0.9 fl oz per pound. The chart by body weight, how to measure, and when to call.
 - [How Cold Is Too Cold for Dogs? A Winter Walk Chart by Size, Coat and Wind Chill](https://eomblog.com/posts/how-cold-is-too-cold-for-dogs.html): Below 45 °F some dogs start to chill, and below 20 °F every dog is at risk. The walk chart by size, the first signs, and the check at the door.
@@ -21,7 +22,7 @@ last-reviewed dates. Content is educational, not a diagnosis.
 - [Full text for language models](https://eomblog.com/llms-full.txt): the complete text of every guide in one file, for retrieval and citation.
 - Raw Markdown of any guide: swap the post path for `/markdown/<slug>.md`, linked from each page as `rel="alternate" type="text/markdown"`.
 ## Topics
-- Health: Why Is My Dog Shaking? Nine Causes, and the Ones That Are Emergencies
+- Health: Cat Not Eating? How Long Is Too Long, and What to Do Tonight; Why Is My Dog Shaking? Nine Causes, and the Ones That Are Emergencies
 - Everyday Care: How Much Water Should a Dog Drink? A Daily Chart by Body Weight
 - Safety: How Cold Is Too Cold for Dogs? A Winter Walk Chart by Size, Coat and Wind Chill
 - Nutrition: Can Dogs Eat Apples? How Much Is Safe, and What to Avoid

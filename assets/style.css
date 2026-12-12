@@ -1397,3 +1397,8 @@ tbody td:first-child { font-weight: 500; color: var(--ink); }
   .thresh.temp .thresh-ticks span:last-child { transform: translateX(-100%); align-items: flex-end; }
   .thresh.temp .thresh-ticks em { font-size: .56rem; }
 }
+
+/* --- figure: cat appetite cards ----------------------------------------- */
+
+.cat-bar span { background: var(--gold); }
+.cat-bar span::after { background: var(--clay); }
