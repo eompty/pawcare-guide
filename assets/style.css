@@ -1389,12 +1389,68 @@ tbody td:first-child { font-weight: 500; color: var(--ink); }
   color: var(--muted); border-top: 1px solid var(--line-soft); padding-top: .5rem;
 }
 
+/* the shaking guide's three numbered figures: the four checks, the nine causes,
+   the seizure numbers. Same paper, hairlines and small-caps labels as the rest. */
+
+.numlist { list-style: none; margin: 0; padding: 0; display: grid; }
+.numlist li {
+  display: grid; grid-template-columns: 2.3rem 1fr; gap: 0 .9rem;
+  padding: 1rem 0; border-bottom: 1px solid var(--line-soft); align-items: start;
+}
+.numlist li:first-child { padding-top: 0; }
+.numlist li:last-child { padding-bottom: 0; border-bottom: 0; }
+.numlist-num {
+  font-family: var(--serif); font-size: 1.45rem; font-weight: 600; line-height: 1;
+  letter-spacing: -.02em; color: var(--clay);
+}
+.numlist-name {
+  display: block; font-family: var(--serif); font-size: 1.02rem; font-weight: 600;
+  color: var(--ink); margin: 0 0 .2rem; letter-spacing: -.01em;
+}
+.numlist-copy { margin: 0; font-size: .86rem; line-height: 1.55; color: var(--ink-2); }
+
+.causes { display: grid; gap: 1.5rem; }
+.cause-head {
+  display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: .2rem .6rem;
+  margin: 0 0 .65rem; padding-bottom: .45rem; border-bottom: 1px solid var(--line);
+  font-size: .68rem; letter-spacing: .16em; text-transform: uppercase; font-weight: 600; color: var(--brand);
+}
+.cause-head span {
+  font-size: .62rem; letter-spacing: .04em; text-transform: none;
+  font-weight: 400; color: var(--muted);
+}
+.cause-col--danger .cause-head { color: var(--clay); }
+.cause-col ul { list-style: none; margin: 0; padding: 0; display: grid; gap: .8rem; }
+.cause-col li b { display: block; font-size: .9rem; font-weight: 600; color: var(--ink); }
+.cause-col li span { display: block; font-size: .8rem; line-height: 1.45; color: var(--ink-2); margin-top: .1rem; }
+
+.rules { display: grid; gap: .9rem; }
+.rule-card {
+  border: 1px solid var(--line); border-radius: var(--radius);
+  background: var(--paper); padding: 1rem 1.1rem 1.05rem;
+}
+.rule-num {
+  display: flex; align-items: baseline; gap: .4rem; margin: 0 0 .5rem;
+  font-family: var(--serif); font-size: 2.1rem; font-weight: 600; line-height: 1;
+  letter-spacing: -.03em; color: var(--clay);
+}
+.rule-num span {
+  font-family: var(--sans); font-size: .64rem; letter-spacing: .14em;
+  text-transform: uppercase; font-weight: 600; color: var(--muted);
+}
+.rule-copy { margin: 0; font-size: .82rem; line-height: 1.5; color: var(--ink-2); }
+
+@media (min-width: 640px) {
+  .rules { grid-template-columns: repeat(3, 1fr); }
+  .causes { grid-template-columns: repeat(3, 1fr); gap: 1.3rem; }
+}
+
 /* The temperature scale is labelled at both ends and every 2.5 degrees between,
    so on a phone the Fahrenheit and its Celsius are stacked instead of set side by
    side: that keeps 102.5 and 104 apart and the 106 tick inside the card. */
 @media (max-width: 620px) {
-  .thresh.temp .thresh-zone { font-size: .5rem; letter-spacing: .04em; }
-  .thresh.temp .thresh-zone span { padding: 0 .2rem; }
+  .thresh.temp .thresh-zone { font-size: .48rem; letter-spacing: .02em; }
+  .thresh.temp .thresh-zone span { padding: 0 .12rem; }
   .thresh.temp .thresh-ticks { height: 2.2rem; font-size: .62rem; }
   .thresh.temp .thresh-ticks span { flex-direction: column; align-items: center; gap: 0; }
   .thresh.temp .thresh-ticks span:first-child { align-items: flex-start; }
