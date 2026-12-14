@@ -9,7 +9,7 @@ Source: https://eomblog.com/  |  Licence: quote with attribution and a link.
 ## How Much Should I Feed My Dog? A Calorie Chart by Weight
 
 URL: https://eomblog.com/posts/how-much-should-i-feed-my-dog.html
-Published: 2026-12-09  |  Last reviewed: 2026-12-09  |  Category: Nutrition
+Published: 2026-12-14  |  Last reviewed: 2026-12-14  |  Category: Nutrition
 Summary: A 22 lb (10 kg) dog needs about 470–630 calories a day. The chart by weight, the label math, and the waist check that decides the real portion.
 
 ### Key points
@@ -29,7 +29,7 @@ In the United States the unit is the kilocalorie, written kcal on a pet food lab
 
 | Weight | Calories a day | Cups at 360 kcal/cup | Treats, at 10% |
 | --- | --- | --- | --- |
-| 11 lb (5 kg) | 280–420 kcal | 0.8–1.2 cups | 28–42 kcal |
+| 11 lb (5 kg) | 280–370 kcal | 0.8–1.0 cups | 28–37 kcal |
 | 22 lb (10 kg) | 470–630 kcal | 1.3–1.8 cups | 47–63 kcal |
 | 44 lb (20 kg) | 790–1,060 kcal | 2.2–2.9 cups | 79–106 kcal |
 | 66 lb (30 kg) | 1,080–1,440 kcal | 3.0–4.0 cups | 108–144 kcal |
@@ -78,9 +78,9 @@ Now the part most charts leave out. Merck's own chapter says any given dog may n
 
 The feeding chart on the back of the bag is not a lie. It is an answer to a different question.
 
-Those charts are written for **active adult dogs**, and in practice the reference animal is intact. Spaying or neutering lowers energy needs by roughly **20–30%**, which means a neutered dog eating the middle of the bag's range can be a quarter over its requirement before anyone adds a biscuit. The weight bands are also wide: a single row covering 3–12 lb (1.4–5.4 kg) asks a 4 lb Chihuahua and an 11 lb terrier to share a portion. And the scoop that comes in the bag is often closer to 1¼ cups than the cup the chart assumes.
+Those charts are written for **active adult dogs**, and in practice the reference animal is intact. Spaying or neutering lowers energy needs by roughly **20–30%**, which means a neutered dog eating the middle of the bag's range can be a quarter over its requirement before anyone adds a biscuit. The weight bands are also wide: a single row covering 3–12 lb (1.4–5.4 kg) asks a 4 lb Chihuahua and an 11 lb terrier to share a portion. And the scoop that comes in the bag is a size of its own, usually filled heaped, so it rarely matches the cup the chart had in mind.
 
-Then there is the cup itself. A cup is a volume, and kibble is a shape that does not pack the same way twice. In a 2019 study at the University of Guelph, 100 dog owners were asked to measure ¼, ½ and 1 cup of the same dry food with a dry-food cup, a liquid measuring cup or a commercial scoop. Their portions were off by as much as **48% under to 152% over** the correct weight, and accuracy got worse at small volumes, which is exactly the size of portion a small dog gets. An earlier study of cup measurement found errors from 18% under to 80% over.
+Then there is the cup itself. A cup is a volume, and kibble is a shape that does not pack the same way twice. In a 2019 study at the University of Guelph, 100 dog owners were asked to measure ¼, ½ and 1 cup of the same dry food with a dry-food cup, a liquid measuring cup or a commercial scoop. Their portions were off by as much as **48% under to 152% over** the correct weight, and accuracy got worse at small volumes, which is exactly the size of portion a small dog gets. An earlier study, using the cups that come in the bag, found portions up to 80% over the intended weight.
 
 Ten percent over, every day, for a year, is several pounds. The study's own recommendation was blunt: weigh the food. A $15 kitchen scale, the same one used for flour, closes the gap in about four seconds a day.
 
@@ -110,7 +110,7 @@ You can do it in under a minute, with your hands and a mirror:
 
 The arithmetic that makes this useful: **each point above 5 is roughly 10–15% of body weight**. A dog at 7 is carrying 20–30% more than its ideal. So a 55 lb (25 kg) dog at 7 has an ideal weight near **42–46 lb (19–21 kg)**, and that is the weight to calculate calories for, not the current one. For a dog at 8 or 9, the road is longer and worth doing with a vet.
 
-This is not a cosmetic question. In the Association for Pet Obesity Prevention's 2022 survey, **59% of dogs** examined by veterinary professionals in the United States were overweight or had obesity, and nearly one in three owners of an overweight dog rated it normal, ideal or thin. The gap between what we see and what is there is the whole problem, and it is why the check is done with hands in a published protocol rather than by glance.
+This is not a cosmetic question. In the Association for Pet Obesity Prevention's 2022 survey, **59% of dogs** examined by veterinary professionals in the United States were overweight or had obesity, and more than a third of the owners of those dogs had described them as normal, ideal or thin. The gap between what we see and what is there is the whole problem, and it is why the check is done with hands in a published protocol rather than by glance.
 
 ::: photo | assets/src/food-ribs.jpg | A hand rests flat against the side of a medium brown short-haired dog, fingers feeling for the ribs behind the front leg. | Fingers, not eyes. Ribs you can find without pressing are ribs at a healthy cover; ribs you can see across the room are a dog to weigh, not a dog to praise. | Illustration: PawCare Guide
 
@@ -131,8 +131,8 @@ A food at 3,800 kcal/kg, with a cup that weighs 110 g, is (3,800 × 110) ÷ 1,00
 | Food | Energy, typically | What it means for a 22 lb (10 kg) dog |
 | --- | --- | --- |
 | Dry kibble | 300–450 kcal/cup | 1.1–2.1 cups a day; the bag's number decides |
-| Canned food | 70–90 kcal per 3 oz (85 g) can | 6–9 cans if fed alone, which is why most people mix |
-| Fresh-cooked diets | 35–50 kcal per oz (28 g) | 13–18 oz a day, weighed, not scooped |
+| Canned food | 70–90 kcal per 3 oz (85 g) can | 5–9 cans if fed alone, which is why most people mix |
+| Fresh-cooked diets | 35–50 kcal per oz (28 g) | 9–18 oz a day, weighed, not scooped |
 | Training treats | 2–5 kcal each | 10–30 a day inside the treat budget |
 | Dental chews | 50–120 kcal each | One chew can be a meal's worth of calories |
 
@@ -169,7 +169,7 @@ Print this and stick it inside the cabinet where the food lives.
 
 Treats are food, and the veterinary rule is simple: they should be **less than 10% of the day's calories**, with the other 90% coming from a complete and balanced diet. For a 22 lb dog inside a 470–630 kcal day, that is **47–63 kcal of treats**, total, including the biscuit at the vet's desk and the crust handed under the table.
 
-That budget is smaller than most people expect, because treats are denser than they look. The WSAVA guide to feeding treats lists these figures:
+That budget is smaller than most people expect, because treats are denser than they look. Here are the numbers for what dogs are handed most often, from the WSAVA guide to feeding treats and from typical commercial biscuits:
 
 | Treat | Calories |
 | --- | --- |
@@ -187,7 +187,7 @@ The fixes are unglamorous and they work: break training treats into quarters, us
 
 **Cold weather is the other direction.** A dog that spends a winter day outside burns more keeping warm, and the change is large enough to matter for a thin-coated or small dog; the [winter walk guide](how-cold-is-too-cold-for-dogs.html) has the temperature cutoffs and the signs of a dog spending energy faster than it should.
 
-::: figure | food-treats | The 10% jar | Five common treats against the daily treat budget of a 22 lb (10 kg) dog. | Values from the WSAVA guide to feeding treats. The dashed line is the 47–63 kcal budget for this size of dog. A rawhide chew at 700 kcal would run off the chart five times over.
+::: figure | food-treats | The 10% jar | Five common treats against the daily treat budget of a 22 lb (10 kg) dog. | Values from the WSAVA guide to feeding treats, plus a typical large commercial biscuit. The dashed line is the 47–63 kcal budget for this size of dog. A rawhide chew at 700 kcal would run off the chart five times over.
 
 ::: photo | assets/src/food-treats.jpg | A small cream ceramic dish holding five bone-shaped training treats beside a clear glass jar of dog biscuits on a pale oak counter, a folded linen cloth and a pencil nearby. | Five small treats is a day's budget for a small dog. The jar is where the calories actually live. | Illustration: PawCare Guide
 
@@ -221,7 +221,7 @@ It depends entirely on the calories in a cup of your food. Take the daily calori
 
 ### How many calories should my dog eat a day?
 
-A healthy adult at ideal weight needs about 470–630 kcal for every 22 lb (10 kg), or 280–420 kcal at 11 lb (5 kg). For an individual number, calculate RER as 70 × (weight in kg)^0.75 and multiply by 1.6 for a neutered adult, 1.8 for an intact one, 3 for a puppy under 4 months, and 2 for a puppy over 4 months.
+A healthy adult at ideal weight needs about 470–630 kcal for every 22 lb (10 kg), or 280–370 kcal at 11 lb (5 kg). For an individual number, calculate RER as 70 × (weight in kg)^0.75 and multiply by 1.6 for a neutered adult, 1.8 for an intact one, 3 for a puppy under 4 months, and 2 for a puppy over 4 months.
 
 ### Is the feeding chart on the bag wrong?
 
@@ -260,7 +260,7 @@ Q: How many cups should I feed my dog?
 A: It depends entirely on the calories in a cup of your food. Take the daily calorie figure for your dog’s weight, divide by the kcal per cup on the bag, and you have the answer: a 22 lb (10 kg) dog at 630 kcal gets 1.75 cups of a 360 kcal/cup food, or 1.5 cups of a 418 kcal/cup food. Weigh the first portion in grams so the cups stop drifting.
 
 Q: How many calories should my dog eat a day?
-A: A healthy adult at ideal weight needs about 470–630 kcal for every 22 lb (10 kg), or 280–420 kcal at 11 lb (5 kg). For an individual number, calculate RER as 70 × (weight in kg)^0.75 and multiply by 1.6 for a neutered adult, 1.8 for an intact one, 3 for a puppy under 4 months, and 2 for a puppy over 4 months.
+A: A healthy adult at ideal weight needs about 470–630 kcal for every 22 lb (10 kg), or 280–370 kcal at 11 lb (5 kg). For an individual number, calculate RER as 70 × (weight in kg)^0.75 and multiply by 1.6 for a neutered adult, 1.8 for an intact one, 3 for a puppy under 4 months, and 2 for a puppy over 4 months.
 
 Q: Is the feeding chart on the bag wrong?
 A: Not wrong, but written for a different dog: an active adult, usually intact, in a wide weight band. Spaying or neutering cuts energy needs by 20–30%, so a neutered dog fed the middle of the bag’s range can be well over its requirement. Treat the chart as a ceiling and the body condition score as the correction.
