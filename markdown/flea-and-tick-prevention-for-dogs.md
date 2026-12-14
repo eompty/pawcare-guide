@@ -72,8 +72,8 @@ carousel:
       - A fogger with pets and people in the room, or a shampoo on its own
       - Skipping winter, because a heated house is the flea's best habitat
     aside_label: The one to remember
-    aside: One large-dog permethrin tube holds about 1,100 mg. The dose that has put a 10 lb cat into seizures is around 450 mg.
-    alt: Five money-wasting mistakes - dog products on cats, bathing after a spot-on, treating only one pet, fogging with pets inside, and skipping winter - plus a note that a large-dog permethrin tube holds more than twice the dose that harms a cat.
+    aside: One large-dog permethrin tube holds about 1,100 mg. The dermal dose that has caused life-threatening signs in a 10 lb cat is around 450 mg.
+    alt: Five money-wasting mistakes - dog products on cats, bathing after a spot-on, treating only one pet, fogging with pets inside, and skipping winter - plus a note that a large-dog permethrin tube holds more than twice the dose that has caused life-threatening signs in a cat.
     note: Everything on this card is expanded below, with the label numbers and the sources.
 tldr:
   - A monthly flea and tick product protects the dog for **30 days, not a calendar month**. Twelve doses cover 360 days of a 365-day year, and a dose given on the 1st of each month leaves gaps of 31 days seven times a year. Count days from the last dose, not dates on a calendar.
