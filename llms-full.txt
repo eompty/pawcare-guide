@@ -9,7 +9,7 @@ Source: https://eomblog.com/  |  Licence: quote with attribution and a link.
 ## Flea and Tick Prevention for Dogs: A 12-Month Dosing Chart
 
 URL: https://eomblog.com/posts/flea-and-tick-prevention-for-dogs.html
-Published: 2026-12-14  |  Last reviewed: 2026-12-14  |  Category: Parasites
+Published: 2026-12-16  |  Last reviewed: 2026-12-16  |  Category: Parasites
 Summary: A monthly dose covers 30 days, not a month, so 12 doses leave five days open. The gap math, the weight bands, and the tick steps that beat Lyme.
 
 ### Key points
@@ -19,23 +19,23 @@ Summary: A monthly dose covers 30 days, not a month, so 12 doses leave five days
 
 A flea on a dog is not a flea problem. It is a census problem, and the census is mostly hidden.
 
-The adult you find with a comb is about a sixteenth of an inch (1.5 mm) long, copper-colored, and fast. It lives on the dog, feeds on the dog, mates on the dog, and starts laying eggs within a day or two of arrival. Those eggs do not stay. They fall off wherever the dog rests, and a single female can lay **about 40 a day, up to 2,000 in a lifetime**. The carpet under the sofa, the cushion on the chair the dog is not allowed on, the gap along the baseboard, the bedding that goes through the wash twice a month: all of it becomes an incubator, and none of it shows up on a comb.
+The adult you find with a comb is about a sixteenth of an inch (1.5 mm) long, copper-colored and fast. It lives on the dog, feeds on the dog, mates on the dog, and starts laying eggs within a day or two of arrival. Those eggs do not stay. They fall off wherever the dog rests, and a single female can lay **about 40 a day, up to 2,000 in a lifetime**. The carpet under the sofa, the cushion on the chair the dog is not allowed on, the gap along the baseboard, the bedding that goes through the wash twice a month: all of it becomes an incubator, and none of it shows up on a comb.
 
-Which means the product you buy is only half of the plan. The other half is arithmetic: how many days one dose actually protects, whether those days cover the year, and what happens in the five days a year that they do not. Most articles about flea and tick prevention skip that part, sell you a brand, and stop. This one does the calendar first, because the calendar is where the money goes.
+All of which means the product you buy is only half of the plan. The other half is arithmetic: how many days one dose actually protects, whether those days cover the year, and what happens in the five days a year that they do not. Most articles about flea and tick prevention skip that part, sell you a brand, and stop. This one does the calendar first, because the calendar is where the money goes.
 
 ### What one flea turns into
 
 The cat flea, *Ctenocephalides felis*, is the most common flea on dogs and cats in the United States, and its life cycle is a machine with four settings. Only one of them is on your dog.
 
-::: figure | flea-lifecycle | Where the flea actually lives | How the four stages divide up a typical cycle, and how long each one takes. | Durations from Merck's chapter on fleas and from the Silverman/Rust temperature study; egg and adult lifespans from the Capstar label and Cornell's flea page. Bar widths are proportional to the typical middles of each range.
+::: figure | flea-lifecycle | Where the flea actually lives | How the four stages divide up a typical cycle, and how long each one takes. | Durations from Merck's chapter on fleas and from the Silverman/Rust temperature study; egg and adult lifespans from the Capstar label and Cornell's flea page. Bar widths are proportional to the midpoint of each range.
 
 The numbers are worth reading twice, because they explain why a product has to be continuous rather than occasional.
 
-**The egg** hatches in one to six days, faster when the room is warm: at 80 to 90 °F (27 to 32 °C) most eggs hatch within one to three days, and at 55 °F (13 °C) hatching can take up to six. **The larva** is a legless maggot that avoids light and burrows into carpet fibers, feeding on dried blood in adult flea droppings; it takes 8 to 34 days. **The pupa** spins a silk cocoon and becomes the hardest thing in this article to kill: it survives insecticides, desiccation and cold, and waits. Merck records pre-emerged adults sitting in cocoons for up to 30 weeks, and up to six to eight months in unfinished basements and crawl spaces. An adult emerges when it feels vibration, warmth, or the carbon dioxide of something breathing.
+**The egg** hatches in one to six days, faster when the room is warm: at 80 to 90 °F (27 to 32 °C) most eggs hatch within one to three days, and at 55 °F (13 °C) hatching can take up to six. **The larva** is a legless maggot that avoids light and burrows into carpet fibers, feeding on dried blood in adult flea droppings; it takes 8 to 34 days. **The pupa** spins a silk cocoon and becomes the hardest thing in this article to kill: it survives insecticides, desiccation and cold, and waits. Merck records pre-emerged adults sitting in cocoons for up to 30 weeks, and up to six to eight months in unfinished basements and crawl spaces. An adult emerges when it feels vibration, warmth or the carbon dioxide of something breathing.
 
 Then the adult jumps, and the machine starts again on the dog.
 
-Two environmental numbers set the season. Flea development runs between roughly **55 and 89 °F (13 and 32 °C)**, at 50 to 92% relative humidity; outside that window it stalls, and five days below 30 °F (-1 °C) kills every stage. That is why fleas are not a summer problem in most of the country so much as a **house** problem: a heated home in January sits at 65 to 75 °F (18 to 24 °C), right in the middle of the window. VCA puts it plainly - homes with carpets and central heating provide ideal conditions for year-round flea growth. Ticks are the same story from the other direction: most species are active any time the temperature is above about **40 °F (4.4 °C)**, which in Seattle, where this guide is written, includes most weeks of the year. The [winter walk guide](how-cold-is-too-cold-for-dogs.html) covers what that means for the dog outdoors; this one covers what it means for the things riding on the dog.
+Two environmental numbers set the season. Flea development runs between roughly **55 and 89 °F (13 and 32 °C)**, at 50 to 92% relative humidity; outside that window it stalls, and five days below 30 °F (-1 °C) kills every stage. That is why, in most of the country, fleas are less a summer problem than a **house** problem: a heated home in January sits at 65 to 75 °F (18 to 24 °C), right in the middle of the window. VCA puts it plainly - homes with carpets and central heating provide ideal conditions for year-round flea growth. Ticks are the same story from the other direction: most species are active any time the temperature is above about **40 °F (4.4 °C)**, which in Seattle, where this guide is written, includes most weeks of the year. The [winter walk guide](how-cold-is-too-cold-for-dogs.html) covers what that means for the dog outdoors; this one covers what it means for the things riding on the dog.
 
 ::: photo | assets/src/flea-comb.jpg | A fine-toothed steel flea comb beside a folded white paper towel speckled with dark reddish-brown flecks | Comb the dog over a damp paper towel. Flea dirt is dried blood, so the specks bleed red into the paper - which is the difference between a dirty dog and an infested one. | Illustration: PawCare Guide
 
@@ -45,16 +45,16 @@ Two environmental numbers set the season. Flea development runs between roughly 
 
 Here is the sentence that costs people money: **a monthly product protects for 30 days, and a month is not 30 days.**
 
-Twelve doses of a 30-day product is **360 days**. A year is **365**. Five days a year go uncovered if you dose exactly 30 days apart from January to December, and the gap is unevenly distributed. Give the dose on the 1st of each month, the tidy habit most people fall into, and the interval is 31 days in January, March, May, July, August, October and December - seven doses that expire a day before the next one is due.
+Twelve doses of a 30-day product cover **360 days**. A year is **365**. Five days a year go uncovered if you dose exactly 30 days apart from January to December, and the gap is unevenly distributed. Give the dose on the 1st of each month, the tidy habit most people fall into, and the interval is 31 days in January, March, May, July, August, October and December - seven doses that expire a day before the next one is due.
 
-::: figure | flea-calendar | The calendar, counted in days | What twelve monthly doses cover, and what four doses of a 12-week product leave behind. | Intervals are the actual lengths of the months between the 1st and the 1st. The 12-week figure uses the labeled 84-day interval; the 29th day of the fourth month is the arithmetic remainder of 365 - 336.
+::: figure | flea-calendar | The calendar, counted in days | What twelve monthly doses cover, and what four doses of a 12-week product leave behind. | Intervals are the actual lengths of the months between the 1st and the 1st. The 12-week figure uses the labeled 84-day interval; the 29 days left at the end of the fourth dose are the remainder of 365 - 336.
 
 None of this is a scandal. A one-day gap does not undo a month of protection, and no label promises otherwise. But the arithmetic does two useful things. It tells you that **"the same date every month" is the wrong system** - dose on a 30-day cycle, not a calendar cycle, and let the date drift by a day or two each month. And it explains why dogs on monthly products still pick up fleas in November: somewhere in the year, a dose ran late by a week, and a week is long enough for a flea to lay 280 eggs.
 
 | How the label puts it | Days one dose covers | Doses to cover 365 days | What the pack you buy usually gives you |
 | --- | --- | --- | --- |
 | Monthly chew or spot-on | 30 | 12.2 | A 6-pack is 180 days, not quite half a year |
-| Bravecto chew or topical | 84 (12 weeks) | 4.35 | 4 doses is 336 days, 29 short |
+| Bravecto chew or topical | 84 (12 weeks) | 4.35 | 4 doses cover 336 days, 29 short |
 | Seresto collar | About 243 (8 months) | 1.5 | One collar a year leaves four months open |
 | Capstar tablet | 1 (24 hours) | 365 | Not a preventive; a rescue |
 | Frontline Plus, fleas | Up to 90 | 4.1 for fleas | Ticks are a separate 30-day claim |
@@ -62,7 +62,7 @@ None of this is a scandal. A one-day gap does not undo a month of protection, an
 
 That last row is the detail almost nobody mentions: **the same product can have different durations for fleas and for ticks.** Frontline Plus kills adult fleas, eggs and larvae for up to three months when used monthly, but its tick claim is "at least one month," and the label recommends monthly application where tick control is needed. Read the tick line, not the headline on the box.
 
-### The two numbers a year needs
+### Two numbers that cover the whole year
 
 Two formulas cover the whole purchase, and neither needs a calculator app.
 
@@ -91,7 +91,7 @@ Simparica Trio makes the pattern visible: six bands, each starting at about 1.1 
 
 The practical consequences are worth spelling out.
 
-**Weigh the dog, don't estimate it.** A dog that is "about 45 lb" and actually 47 lb is in a different band from a dog that is 44 lb on the same product - and at that boundary the chew more than doubles in strength. Bands are drawn so that a dog just under the line is not underdosed, but the estimate is still a guess, and the scale at the vet's office is free.
+**Weigh the dog, don't estimate it.** A dog you call "about 45 lb" that actually weighs 47 lb can land in a different band from a 44 lb dog on the same product - and across that line the chew is twice as strong. Bands are drawn so that a dog just under the line is not underdosed, but a guess is still a guess, and the scale at the vet's office is free.
 
 **Do not split a chew to fit.** Some chews are scored and some are not, and a half-chew is not half a dose in any reliable way. If the dog is between sizes, buy the size that matches its weight, not the one you have.
 
@@ -114,7 +114,7 @@ There is no single best flea and tick product, and any article that names one is
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | NexGard | Beef chew | Afoxolaner | Yes, kills before egg-laying | Yes - four species, including black-legged | - | Monthly | 8 weeks, 4 lb |
 | NexGard Plus | Beef chew | Afoxolaner, moxidectin, pyrantel | Yes | Yes - six species | Heartworm, roundworm, hookworm | Monthly | 8 weeks, 4 lb |
-| Bravecto | Chew or topical | Fluralaner | Yes | Yes, 12 weeks; lone star for 8 | - | Every 12 weeks | 6 months, 4.4 lb |
+| Bravecto | Chew or topical | Fluralaner | Yes | Yes, 12 weeks; lone star 8 weeks | - | Every 12 weeks | 6 months, 4.4 lb |
 | Simparica Trio | Chew | Sarolaner, moxidectin, pyrantel | Yes | Yes - six species | Heartworm, roundworm, hookworm, tapeworm prevention | Monthly | 8 weeks, 2.8 lb |
 | Credelio | Chew | Lotilaner | Yes | Yes | - | Monthly | 8 weeks, 4.4 lb |
 | Frontline Plus | Spot-on | Fipronil, (S)-methoprene | Yes, plus eggs and larvae | Yes - four species | Lice | Monthly | 8 weeks, 5 lb |
@@ -124,15 +124,15 @@ There is no single best flea and tick product, and any article that names one is
 
 Two things in that table do most of the work.
 
-**Oral versus topical is a lifestyle question.** A chew kills fleas only after they bite, which sounds worse than contact kill until you remember that a flea on a treated dog dies within hours, before it lays. What a chew buys you is indifference to water: no bath rule, no swimming rule, no greasy patch on the bedding. What a spot-on or collar buys you is contact kill and, for the flumethrin collar, actual repellency - the tick does not have to bite to die, which is one reason collar users sometimes find ticks walking on the dog rather than attached.
+**Oral versus topical is a lifestyle question.** A chew kills fleas only after they bite, which sounds worse than contact kill until you remember that a flea on a treated dog dies within hours, before it lays eggs. What a chew buys you is indifference to water: no bath rule, no swimming rule, no greasy patch on the bedding. What a spot-on or collar buys you is contact kill and, for the flumethrin collar, actual repellency - the tick does not have to bite to die, which is one reason collar users sometimes find ticks walking on the dog rather than attached.
 
 **The "also covers" column is where the money hides.** NexGard, Bravecto, Credelio, Frontline Plus and Seresto cover fleas and ticks - and lice, in two cases - and nothing else. NexGard Plus and Simparica Trio are complete enough to replace a separate heartworm preventive, and Simparica Trio adds tapeworm prevention by killing the fleas that carry it. If your dog is already on a heartworm preventive, stacking a combination product on top of it repeats a heartworm drug for no benefit - which is a conversation for your vet, not a reason to skip the flea product.
 
 ::: photo | assets/src/flea-spoton.jpg | A person parts the fur between a dog's shoulder blades and presses a small clear applicator against the skin | The spot-on goes on skin, not on fur: part the coat until you can see it, and place the tip there. A tube squeezed onto the top of the coat protects the coat. | Illustration: PawCare Guide
 
-**The collar footnote.** Seresto's eight months assumes the dog is bathed no more than once a month. The label is specific about what happens otherwise: for dogs that swim once a month or more, flea control falls to **5 months** and tick control to **7**. A water-loving Labrador with a collar has a shorter collar than the box says.
+**The collar footnote.** Seresto's eight months assumes the dog is bathed no more than once a month. The label is specific about what happens otherwise: for dogs that swim once a month or more, flea control falls to **5 months** and tick control to **7**. A water-loving Labrador with a collar has a shorter window than the box says.
 
-**What "starts working" means, by form.** Capstar kills adult fleas within 30 minutes and reaches over 90% in about four hours, then stops after 24 hours - it is a rescue, not a plan. Bravecto starts killing fleas within two hours of the chew and holds at least 93% against black-legged, American dog and brown dog ticks at 48 hours for the full 12 weeks. Fipronil spot-ons like Frontline Plus kill fleas within a day and ticks within about two, once the product has spread through the coat's oils. The pattern across the whole market: orals act fastest, topicals and collars take longer to reach full strength but add repellency, and no oral product kills a flea that has not bitten yet.
+**What "starts working" means, by form.** Capstar kills adult fleas within 30 minutes and reaches over 90% in about four hours, then stops after 24 hours - it is a rescue, not a plan. Bravecto starts killing fleas within two hours of the chew and holds at least 93% against black-legged, American dog and brown dog ticks at 48 hours for the full 12 weeks. Fipronil spot-ons like Frontline Plus kill fleas within a day and ticks within about two days, once the product has spread through the coat's oils. The pattern across the whole market: orals act fastest, topicals and collars take longer to reach full strength but add repellency, and no oral product kills a flea that has not bitten yet.
 
 ### The cat in the house
 
@@ -155,13 +155,13 @@ What to do instead, if there is a cat:
 
 Flea prevention is a numbers game. Tick prevention is a clock.
 
-Ticks transmit disease after a meal that takes hours, and the timing is the whole argument for a daily check. The CDC's current guidance is that in most cases a tick must be attached for **more than 24 hours** before Lyme bacteria can be transmitted; the FDA puts the usual figure at **36 to 48 hours** and notes that removing a tick within 24 hours greatly reduces the risk. Anaplasma moves faster - the AKC's chief veterinary officer cites about 12 hours. A tick that has been on the dog since yesterday morning is a different problem from one that arrived an hour ago.
+Ticks pass on disease slowly, over a meal that lasts for hours, and that delay is the whole argument for a daily check. The CDC's current guidance is that in most cases a tick must be attached for **more than 24 hours** before Lyme bacteria can be transmitted; the FDA puts the usual figure at **36 to 48 hours** and notes that removing a tick within 24 hours greatly reduces the risk. Anaplasma moves faster - the AKC's chief veterinary officer cites about 12 hours. A tick that has been on the dog since yesterday morning is a different problem from one that arrived an hour ago.
 
 ::: photo | assets/src/flea-tick.jpg | A single unfed brown tick beside fine-tipped steel tweezers on a white saucer, with the edge of a metal ruler at the left | Size is the point of the ruler: an unfed adult is a sesame seed, a nymph is a poppy seed, and the small ones are the ones people miss. | Illustration: PawCare Guide
 
 **Where to look, in order.** Between the toes and on the pads, under the front legs and in the armpits, along the lips and around the eyes, inside and behind the ears, under the collar, near the anus and under the tail. Part the fur with your fingers and feel for a bump; a tick feels like a small scab that was not there yesterday.
 
-**How to remove it.** Fine-tipped tweezers, as close to the skin as you can get, straight up with steady pressure. No twisting, no jerking, no nail polish, no petroleum jelly, no lit match - the CDC names all three of the last as things that do not work. Clean the bite and your hands with rubbing alcohol or soap and water. Keep the tick in a sealed bag or a jar of alcohol if you want it identified later; otherwise flush it. If the mouthparts stay in the skin, leave them alone - they work their way out in a few days, and digging for them does more damage than the fragment.
+**How to remove it.** Fine-tipped tweezers, as close to the skin as you can get, straight up with steady pressure. No twisting, no jerking, no nail polish, no petroleum jelly, no lit match - the CDC names the last three as things that do not work. Clean the bite and your hands with rubbing alcohol or soap and water. Keep the tick in a sealed bag or a jar of alcohol if you want it identified later; otherwise flush it. If the mouthparts stay in the skin, leave them alone - they work their way out in a few days, and digging for them does more damage than the fragment.
 
 **Then watch for 30 days.** Fever, lethargy, shifting lameness, swollen joints, bruising or nosebleeds, or just a dog that is not itself, one to three weeks after a bite: that is a vet visit and a tick-panel blood test, not a wait-and-see. Tick-borne disease in dogs is treatable and much easier early.
 
@@ -181,7 +181,7 @@ An adult flea on the dog means eggs in the house, and the eggs are the part that
 
 **Months 1 to 6.** Keep every pet on prevention for **three to six months after the last flea is seen**, which is how long the remaining life stages can take to work through. Treat the yard only where it makes sense - shaded, damp spots, under decks, the dog's favorite digging corner - and discourage the raccoons and opossums that seed it.
 
-**What not to do.** Do not split a dog's dose between dogs, do not use a dog product on the cat, do not rely on a flea shampoo (it kills what is on the dog for a few hours and nothing else), and do not stop everything once the itching stops.
+**What not to do.** Do not split one dog's dose between two dogs, do not use a dog product on the cat, do not rely on a flea shampoo (it kills what is on the dog for a few hours and nothing else), and do not stop everything once the itching stops.
 
 ### When the product is not the problem
 
@@ -191,7 +191,7 @@ Three things account for most "the medicine stopped working" stories, and none o
 
 **An untreated animal.** One cat, one visiting dog, one foster kitten: fleas complete their cycle on the untreated pet and return to the treated one. Every animal in the house, same day.
 
-**A bath, a swim, or a counterfeit.** Some spot-ons lose strength with frequent bathing; check the label's water rule before the lake weekend. And VCA warns about counterfeit or improperly imported products that do not meet U.S. standards - the box that arrived from an unfamiliar seller at half price is a real risk category, not a bargain.
+**A bath, a swim, or a counterfeit.** Some spot-ons lose strength with frequent bathing; check the label's water rule before a lake weekend. And VCA warns about counterfeit or improperly imported products that do not meet U.S. standards - the box that arrived from an unfamiliar seller at half price is a real risk category, not a bargain.
 
 Genuine resistance is the story people expect and the one the evidence supports least. VCA's current position is that fleas developed resistance to older organophosphates, pyrethroids and carbamates, but that there is no evidence of resistance to modern products, particularly the monthly ones that pair an adulticide with an insect growth regulator. If a modern product is failing in your house, look at the schedule and the other pets before the parasite.
 
@@ -203,7 +203,7 @@ Genuine resistance is the story people expect and the one the evidence supports 
 
 **Flea allergy is a medical condition, not an infestation.** A dog that chews its lower back raw and loses hair above the tail can be reacting to a single flea bite. That dog needs strict, uninterrupted prevention plus a vet's plan for the skin - no amount of extra shampoo substitutes.
 
-### Puppies, small pets, and the rest of the house
+### Puppies, small pets and the rest of the house
 
 Minimum ages and weights are on the labels for a reason, and they differ by product: 7 weeks for a collar and for K9 Advantix II, 8 weeks for most chews, 6 months for Bravecto. A puppy under the minimum is not a smaller dose; it is a different decision, made with a vet.
 
