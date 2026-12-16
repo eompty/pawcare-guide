@@ -195,6 +195,7 @@ def strip_tags(fragment: str) -> str:
 # posts/<slug>.html.
 _PREFIX = ""
 _FIG_COUNT = 0
+_PHOTO_COUNT = 0
 DEFAULT_SOURCE_NOTE = (
     "Figures are rounded for readability; check the linked source for the full data."
 )
@@ -207,14 +208,29 @@ PHOTO_WIDTHS = (480, 960, 1600)
 
 
 def reset_figures() -> None:
-    global _FIG_COUNT
+    """Start a guide's counters at 1, whatever order the posts load in."""
+    global _FIG_COUNT, _PHOTO_COUNT
     _FIG_COUNT = 0
+    _PHOTO_COUNT = 0
 
 
 def next_figure() -> int:
+    """The next infographic number.
+
+    Only the figures that print a number call this, so a photo between two
+    infographics never leaves a gap in the sequence (Figure 1, 2, 3, 4 - not
+    1, 3, 5).
+    """
     global _FIG_COUNT
     _FIG_COUNT += 1
     return _FIG_COUNT
+
+
+def next_photo() -> int:
+    """The next photo anchor id, kept apart from the figure numbers."""
+    global _PHOTO_COUNT
+    _PHOTO_COUNT += 1
+    return _PHOTO_COUNT
 
 
 def photo_variants(rel: str) -> dict:
@@ -325,17 +341,18 @@ def figure_block(name: str, title: str, deck: str, caption: str) -> str:
 
 
 def photo_block(rel: str, alt: str, caption: str, credit: str = "") -> str:
+    """A photograph: a caption and a credit, never a figure number."""
     if not (ROOT / rel).exists():
         return '<p class="empty-note">Missing photo: %s</p>' % esc(rel)
-    num = next_figure()
+    num = next_photo()
     sizes = "(min-width: 1040px) 640px, (min-width: 720px) 62vw, 100vw"
     cap_bits = []
     if caption:
-        cap_bits.append('<span><strong class="fig-label">Figure %d</strong> %s</span>' % (num, inline(caption)))
+        cap_bits.append('<span class="fig-caption">%s</span>' % inline(caption))
     if credit:
-        cap_bits.append('<span>%s</span>' % inline(credit))
+        cap_bits.append('<span class="fig-credit">%s</span>' % inline(credit))
     return (
-        '<figure class="figure figure--photo" id="figure-%d">'
+        '<figure class="figure figure--photo" id="photo-%d">'
         '<div class="plate-frame">%s</div>%s</figure>'
         % (
             num,
