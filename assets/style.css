@@ -1634,3 +1634,88 @@ tbody td:first-child { font-weight: 500; color: var(--ink); }
   .catdose-row { grid-template-columns: 13rem 1fr 5rem; }
   .catdose-track { grid-column: auto; }
 }
+
+/* --- figure: the 48-hour plaque clock ---------------------------------- */
+
+.dclock { display: grid; gap: .9rem; }
+.dclock-cap { font-size: .84rem; color: var(--muted); margin: 0; }
+.dclock-track { list-style: none; margin: 0; padding: 0; display: grid; gap: .55rem; }
+.dclock-step {
+  display: grid; grid-template-columns: 3.1rem 1fr; gap: .15rem .7rem;
+  padding: .55rem .7rem; border-left: 3px solid var(--line);
+  background: var(--paper-2); border-radius: 2px;
+}
+.dclock-h {
+  font-family: var(--serif); font-size: .95rem; font-weight: 600; color: var(--ink);
+  font-variant-numeric: tabular-nums;
+}
+.dclock-name { font-size: .84rem; font-weight: 600; color: var(--ink); }
+.dclock-note { grid-column: 2; font-size: .78rem; color: var(--ink-2); line-height: 1.5; }
+.dclock-step--soft { border-left-color: var(--brand); }
+.dclock-step--watch { border-left-color: var(--gold); }
+.dclock-step--late { border-left-color: var(--clay); }
+.dclock-facts { list-style: none; margin: 0; padding: 0; display: grid; gap: .5rem; }
+.dclock-facts li { display: grid; gap: .1rem; padding-bottom: .45rem; border-bottom: 1px solid var(--line-soft); }
+.dclock-facts li:last-child { border-bottom: 0; padding-bottom: 0; }
+.dclock-facts span { font-size: .74rem; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); }
+.dclock-facts strong { font-family: var(--serif); font-size: 1.02rem; color: var(--ink); font-weight: 600; }
+.dclock-facts em { font-style: normal; font-size: .78rem; color: var(--ink-2); }
+.dclock-legend { display: flex; flex-wrap: wrap; gap: .3rem .9rem; font-size: .74rem; color: var(--muted); margin: 0; align-items: center; }
+.dclock-swatch { width: .7rem; height: .7rem; border-radius: 2px; display: inline-block; margin-right: .3rem; }
+.dclock-swatch--soft { background: var(--brand); }
+.dclock-swatch--watch { background: var(--gold); }
+.dclock-swatch--late { background: var(--clay); }
+
+@media (min-width: 700px) {
+  .dclock-track { grid-template-columns: repeat(5, 1fr); gap: .5rem; }
+  .dclock-step { grid-template-columns: 1fr; }
+  .dclock-note { grid-column: 1; }
+  .dclock-facts { grid-template-columns: 1fr 1fr; gap: 1.4rem; }
+}
+
+/* --- figures: bars with a reference line ------------------------------- */
+
+.budget-fill--weak { background: color-mix(in srgb, var(--brand) 42%, var(--surface)); }
+.budget-fill--ref { background: var(--clay); }
+.budget-row--ref .budget-label { color: var(--clay-ink); }
+.dcal-line {
+  position: absolute; top: -.28rem; bottom: -.28rem; left: 66.7%;
+  width: 2px; background: var(--clay); z-index: 2;
+}
+.budget--kcal .budget-track { overflow: visible; }
+.budget--kcal .budget-fill { inset: 0 auto 0 0; }
+
+/* --- figure: periodontal stages ---------------------------------------- */
+
+.stages { display: grid; gap: .85rem; }
+.stages-track { list-style: none; margin: 0; padding: 0; display: grid; gap: .5rem; }
+.stages-cell {
+  display: grid; gap: .12rem; padding: .7rem .8rem; border-radius: 2px;
+  border-left: 3px solid var(--line); background: var(--paper-2);
+}
+.stages-num { font-size: .7rem; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); }
+.stages-name { font-family: var(--serif); font-size: 1.02rem; font-weight: 600; color: var(--ink); }
+.stages-loss { font-size: .78rem; font-weight: 600; color: var(--clay-ink); font-variant-numeric: tabular-nums; }
+.stages-detail { font-size: .78rem; line-height: 1.45; color: var(--ink-2); }
+.stages-cell--1 { border-left-color: var(--brand); }
+.stages-cell--1 .stages-loss { color: var(--brand-ink); }
+.stages-cell--2 { border-left-color: var(--gold); }
+.stages-cell--2 .stages-loss { color: var(--gold); }
+.stages-cell--3 { border-left-color: var(--clay); }
+.stages-cell--4 { border-left-color: var(--clay-ink); background: var(--clay-soft); }
+.stages-scale { display: grid; gap: .3rem; }
+.stages-scale-label { font-size: .72rem; text-transform: uppercase; letter-spacing: .07em; color: var(--muted); }
+.stages-scale-bar {
+  display: block; height: .5rem; border-radius: 999px;
+  background: linear-gradient(90deg, var(--brand), var(--gold) 45%, var(--clay) 75%, var(--clay-ink));
+}
+.stages-note { font-size: .82rem; line-height: 1.55; color: var(--muted); margin: 0; max-width: 48ch; }
+
+@media (min-width: 700px) {
+  .stages-track { grid-template-columns: repeat(4, 1fr); gap: .4rem; align-items: stretch; }
+  .stages-cell { border-left: 0; border-top: 3px solid var(--line); }
+  .stages-cell--1 { border-top-color: var(--brand); }
+  .stages-cell--2 { border-top-color: var(--gold); }
+  .stages-cell--3 { border-top-color: var(--clay); }
+  .stages-cell--4 { border-top-color: var(--clay-ink); }
+}

@@ -9,6 +9,7 @@ ASPCA, WSAVA, USDA FoodData Central) and carries published and
 last-reviewed dates. Content is educational, not a diagnosis.
 
 ## Guides
+- [Dog Dental Care: How Often to Brush, and What Chews Cost](https://eomblog.com/posts/dog-dental-care-brushing-and-chew-cost.html): Plaque hardens within 24 hours, so every other day is the brushing floor. The chew, water-additive and cleaning math, priced by body weight.
 - [Flea and Tick Prevention for Dogs: A 12-Month Dosing Chart](https://eomblog.com/posts/flea-and-tick-prevention-for-dogs.html): A monthly dose covers 30 days, not a month, so 12 doses leave five days open. The gap math, the weight bands, and the tick steps that beat Lyme.
 - [How Much Should I Feed My Dog? A Calorie Chart by Weight](https://eomblog.com/posts/how-much-should-i-feed-my-dog.html): A 22 lb (10 kg) dog needs about 470–630 calories a day. The chart by weight, the label math, and the waist check that decides the real portion.
 - [Why Is My Dog Shaking? Nine Causes, and the Ones That Are Emergencies](https://eomblog.com/posts/why-is-my-dog-shaking.html): A cold floor or a seizure looks the same from across the room. Nine causes, the sixty-second check, and the signs that mean the emergency clinic today.
@@ -23,9 +24,9 @@ last-reviewed dates. Content is educational, not a diagnosis.
 - [Full text for language models](https://eomblog.com/llms-full.txt): the complete text of every guide in one file, for retrieval and citation.
 - Raw Markdown of any guide: swap the post path for `/markdown/<slug>.md`, linked from each page as `rel="alternate" type="text/markdown"`.
 ## Topics
+- Health: Dog Dental Care: How Often to Brush, and What Chews Cost; Why Is My Dog Shaking? Nine Causes, and the Ones That Are Emergencies
 - Parasites: Flea and Tick Prevention for Dogs: A 12-Month Dosing Chart
 - Nutrition: How Much Should I Feed My Dog? A Calorie Chart by Weight; Can Dogs Eat Apples? How Much Is Safe, and What to Avoid
-- Health: Why Is My Dog Shaking? Nine Causes, and the Ones That Are Emergencies
 - Everyday Care: How Much Water Should a Dog Drink? A Daily Chart by Body Weight
 - Safety: How Cold Is Too Cold for Dogs? A Winter Walk Chart by Size, Coat and Wind Chill
 
