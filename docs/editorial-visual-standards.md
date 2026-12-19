@@ -76,6 +76,12 @@ Figures are HTML partials in `assets/figures/<name>.html`, pulled into a guide w
 
 - The partial holds markup only — the figure number, kicker, title, deck and caption come from
   the directive, so numbering stays automatic and in document order.
+- **Only infographics are numbered.** The numbers run `Figure 1, 2, 3, 4` over the `::: figure`
+  blocks alone, in document order; a photo between two of them does not take a number and does
+  not leave a gap. A photo carries its caption and its credit (`Figure N` never appears on one),
+  and its anchor id is `photo-N`, not `figure-N`.
+- When the body text refers to a figure by number, it is a reason to check the number after any
+  reordering — the build numbers by position, not by name.
 - Draw diagrams as inline SVG with the `.apple-art` palette classes, or as HTML with the site's
   CSS variables, so light and dark mode both work and the text stays selectable.
 - Charts must show real values from the guide, with the unit on the axis or the label. A bar

@@ -6,14 +6,22 @@
     <atom:link href="https://eomblog.com/rss.xml" rel="self" type="application/rss+xml"/>
     <description>Short, source-cited guides to dog and cat nutrition, behavior and preventive health, with the numbers and the veterinary source behind every answer.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 12 Dec 2026 11:26:46 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 19:34:29 +0000</lastBuildDate>
     <item>
-      <title>My Dog Ate Chocolate: How Much Is Toxic? A Chart by Weight</title>
-      <link>https://eomblog.com/posts/my-dog-ate-chocolate-how-much-is-toxic.html</link>
-      <guid isPermaLink="true">https://eomblog.com/posts/my-dog-ate-chocolate-how-much-is-toxic.html</guid>
-      <pubDate>Fri, 11 Dec 2026 09:00:00 -0800</pubDate>
-      <category>Emergency &amp; Safety</category>
-      <description>The dose that matters is methylxanthines per kilogram: 20 mg/kg brings the first signs, 60 mg/kg seizures. Charts by body weight and by product.</description>
+      <title>Flea and Tick Prevention for Dogs: A 12-Month Dosing Chart</title>
+      <link>https://eomblog.com/posts/flea-and-tick-prevention-for-dogs.html</link>
+      <guid isPermaLink="true">https://eomblog.com/posts/flea-and-tick-prevention-for-dogs.html</guid>
+      <pubDate>Wed, 16 Dec 2026 09:00:00 -0800</pubDate>
+      <category>Parasites</category>
+      <description>A monthly dose covers 30 days, not a month, so 12 doses leave five days open. The gap math, the weight bands, and the tick steps that beat Lyme.</description>
+    </item>
+    <item>
+      <title>How Much Should I Feed My Dog? A Calorie Chart by Weight</title>
+      <link>https://eomblog.com/posts/how-much-should-i-feed-my-dog.html</link>
+      <guid isPermaLink="true">https://eomblog.com/posts/how-much-should-i-feed-my-dog.html</guid>
+      <pubDate>Mon, 14 Dec 2026 09:00:00 -0800</pubDate>
+      <category>Nutrition</category>
+      <description>A 22 lb (10 kg) dog needs about 470–630 calories a day. The chart by weight, the label math, and the waist check that decides the real portion.</description>
     </item>
     <item>
       <title>Why Is My Dog Shaking? Nine Causes, and the Ones That Are Emergencies</title>

@@ -181,6 +181,15 @@ def main() -> int:
             figures = re.findall(r'<figure class="figure[^"]*" id="(figure-\d+)"', text)
             check(len(figures) >= 2, f"{page}: at least 2 figures", str(figures))
             check(len(figures) == len(set(figures)), f"{page}: figure ids unique", str(figures))
+            # a photo is a caption and a credit, not a numbered figure: the numbers run
+            # 1, 2, 3, 4 over the infographics alone, in document order
+            fig_nums = [int(f.rsplit("-", 1)[1]) for f in figures]
+            check(fig_nums == list(range(1, len(fig_nums) + 1)),
+                  f"{page}: figures numbered 1..N in order", str(fig_nums))
+            photo_ids = re.findall(r'<figure class="figure figure--photo" id="(photo-\d+)"', text)
+            check(len(photo_ids) == len(set(photo_ids)), f"{page}: photo ids unique",
+                  str(photo_ids))
+            check('fig-label' not in text, f"{page}: no figure label on a photo")
             # the visual floor: three photographs (hero included) and two infographics
             photo_figs = len(re.findall(r'<figure class="figure figure--photo"', text))
             info_figs = len(re.findall(r'<figure class="figure" id="figure-\d+"', text))

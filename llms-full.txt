@@ -6,361 +6,603 @@ Source: https://eomblog.com/  |  Licence: quote with attribution and a link.
 
 ---
 
-## My Dog Ate Chocolate: How Much Is Toxic? A Chart by Weight
+## Flea and Tick Prevention for Dogs: A 12-Month Dosing Chart
 
-URL: https://eomblog.com/posts/my-dog-ate-chocolate-how-much-is-toxic.html
-Published: 2026-12-11  |  Last reviewed: 2026-12-11  |  Category: Emergency & Safety
-Summary: The dose that matters is methylxanthines per kilogram: 20 mg/kg brings the first signs, 60 mg/kg seizures. Charts by body weight and by product.
+URL: https://eomblog.com/posts/flea-and-tick-prevention-for-dogs.html
+Published: 2026-12-16  |  Last reviewed: 2026-12-16  |  Category: Parasites
+Summary: A monthly dose covers 30 days, not a month, so 12 doses leave five days open. The gap math, the weight bands, and the tick steps that beat Lyme.
 
 ### Key points
-- Chocolate toxicity is a dose, not an ingredient. Methylxanthines (theobromine plus caffeine) start causing vomiting and restlessness around 20 mg/kg of body weight, upset the heart at 40–50 mg/kg, and cause seizures at 60 mg/kg and above.
-- For a 25 lb (11.3 kg) dog, that 20 mg/kg line sits at about 3.5 oz (99 g) of milk chocolate, 1.5 oz (42 g) of semisweet or dark chocolate, 0.5 oz (15 g) of unsweetened baking chocolate, or 0.3 oz (8 g) of cocoa powder. Halve those amounts for a 12 lb dog and double them for a 50 lb dog.
-- Weigh the dog, read the wrapper for type and cacao percentage, multiply grams eaten by the milligrams per gram, and divide by the dog’s weight in kilograms. Then call the ASPCA Animal Poison Control Center at (888) 426-4435 ($95) or Pet Poison Helpline at (855) 764-7661 ($99). Do not induce vomiting unless a veterinarian tells you to.
+- A monthly flea and tick product protects the dog for 30 days, not a calendar month . Twelve doses cover 360 days of a 365-day year, and a dose given on the 1st of each month leaves gaps of 31 days seven times a year. Count days from the last dose, not dates on a calendar.
+- Match the product to the dog, then match the dog to the label. Most chews start at 8 weeks and 4 lb; Simparica Trio starts at 2.8 lb, Bravecto waits until 6 months, and a collar starts at 7 weeks. Inside a weight band the dose per pound can halve, so a dog at the top of its band is running on the minimum effective dose.
+- The cat in the house decides the product. Permethrin spot-ons labeled for dogs can be fatal to cats: in one series of 286 feline exposures, 96.9% developed signs, 43.7% had convulsions, and 10.5% died. If a cat shares the house, either use a product labeled for cats, or use a dog product with no permethrin and keep the cat off the wet spot.
 
-It is rarely a dramatic theft. Chocolate arrives in a house the way small objects do: a square left on the coffee table beside a mug, a foil wrapper in the pocket of the coat by the door, a dark bar pushed to the back of the second shelf after a recipe used four squares. What follows is a dog standing in the middle of the kitchen with an expression that is either guilt or satisfaction, and a wrapper on the floor with the corner torn off.
+A flea on a dog is not a flea problem. It is a census problem, and the census is mostly hidden.
 
-The vet's first three questions are always the same, and they are not about symptoms. How much does the dog weigh. What kind of chocolate was it. How much is missing. The answers turn a panicked evening into arithmetic, and the arithmetic is genuinely useful: it tells you whether you are watching a dog at home or driving to an emergency clinic at 11 p.m. on a Sunday, and it is the difference between a $95 phone call and a $2,000 hospital stay.
+The adult you find with a comb is about a sixteenth of an inch (1.5 mm) long, copper-colored and fast. It lives on the dog, feeds on the dog, mates on the dog, and starts laying eggs within a day or two of arrival. Those eggs do not stay. They fall off wherever the dog rests, and a single female can lay **about 40 a day, up to 2,000 in a lifetime**. The carpet under the sofa, the cushion on the chair the dog is not allowed on, the gap along the baseboard, the bedding that goes through the wash twice a month: all of it becomes an incubator, and none of it shows up on a comb.
 
-Most guides stop at "it depends on the type, the amount and the size of the dog," which is true and useless when you are the one holding the wrapper. This one gives you the numbers: what is in each kind of chocolate, how much of it a dog of your dog's weight can eat before the first signs, what the products actually on your shelf work out to, the order in which things go wrong, and the first ten minutes to spend if the answer is bad. If you are reading this with a dog in front of you, skip to the heading called *The first ten minutes*.
+All of which means the product you buy is only half of the plan. The other half is arithmetic: how many days one dose actually protects, whether those days cover the year, and what happens in the five days a year that they do not. Most articles about flea and tick prevention skip that part, sell you a brand, and stop. This one does the calendar first, because the calendar is where the money goes.
 
-### The dose, and why the type matters more than the amount
+### What one flea turns into
 
-Chocolate comes from the roasted seeds of *Theobroma cacao*, and the two compounds that matter are methylxanthines: **theobromine** and **caffeine**. Dogs clear them far more slowly than people do, and theobromine is present in three to ten times the concentration of caffeine, which is why theobromine gets the blame. Both count toward the dose. The clinical thresholds published by the ASPCA Animal Poison Control Center and repeated in the Merck Veterinary Manual are written for the sum of the two.
+The cat flea, *Ctenocephalides felis*, is the most common flea on dogs and cats in the United States, and its life cycle is a machine with four settings. Only one of them is on your dog.
 
-That gives one formula, and everything else in this guide is that formula with numbers filled in:
+::: figure | flea-lifecycle | Where the flea actually lives | How the four stages divide up a typical cycle, and how long each one takes. | Durations from Merck's chapter on fleas and from the Silverman/Rust temperature study; egg and adult lifespans from the Capstar label and Cornell's flea page. Bar widths are proportional to the midpoint of each range.
 
-**Dose in mg/kg = grams of chocolate eaten × milligrams of methylxanthine per gram ÷ the dog's body weight in kilograms.**
+The numbers are worth reading twice, because they explain why a product has to be continuous rather than occasional.
 
-The thresholds, in the same units:
+**The egg** hatches in one to six days, faster when the room is warm: at 80 to 90 °F (27 to 32 °C) most eggs hatch within one to three days, and at 55 °F (13 °C) hatching can take up to six. **The larva** is a legless maggot that avoids light and burrows into carpet fibers, feeding on dried blood in adult flea droppings; it takes 8 to 34 days. **The pupa** spins a silk cocoon and becomes the hardest thing in this article to kill: it survives insecticides, desiccation and cold, and waits. Merck records pre-emerged adults sitting in cocoons for up to 30 weeks, and up to six to eight months in unfinished basements and crawl spaces. An adult emerges when it feels vibration, warmth or the carbon dioxide of something breathing.
 
-| Dose (mg/kg) | What it usually means | What to do |
-| --- | --- | --- |
-| Under 20 | No methylxanthine signs expected. Vomiting and diarrhea are still possible from fat and sugar | Call, then watch at home if the dog is normal |
-| 20–40 | Vomiting, diarrhea, thirst, restlessness, panting, a fast heart rate | Call now; a clinic visit is likely |
-| 40–50 | Heart rhythm disturbance, high blood pressure, hyperactivity, tremors | Emergency clinic, now |
-| 60 and above | Seizures, irregular heartbeat, hyperthermia, collapse | Emergency clinic, now, and say the number on the phone |
-| 100–200 | The published oral LD50 for theobromine and caffeine in dogs | Life-threatening; treat as critical |
+Then the adult jumps, and the machine starts again on the dog.
 
-Two things trip people up here. The first is the unit: the dose only means anything divided by weight, and a "small amount" for a Labrador is not a small amount for a Yorkie. The second is that these thresholds are estimates with a wide margin. Some dogs show signs below 20 mg/kg and some sail through 40. The published bands are where signs **usually** begin, not a guarantee of safety below the line.
+Two environmental numbers set the season. Flea development runs between roughly **55 and 89 °F (13 and 32 °C)**, at 50 to 92% relative humidity; outside that window it stalls, and five days below 30 °F (-1 °C) kills every stage. That is why, in most of the country, fleas are less a summer problem than a **house** problem: a heated home in January sits at 65 to 75 °F (18 to 24 °C), right in the middle of the window. VCA puts it plainly - homes with carpets and central heating provide ideal conditions for year-round flea growth. Ticks are the same story from the other direction: most species are active any time the temperature is above about **40 °F (4.4 °C)**, which in Seattle, where this guide is written, includes most weeks of the year. The [winter walk guide](how-cold-is-too-cold-for-dogs.html) covers what that means for the dog outdoors; this one covers what it means for the things riding on the dog.
 
-::: figure | choc-dose-ladder | The ladder, in mg per kilogram | Where vomiting starts, where the heart reacts, and where seizures begin, on one scale. | Thresholds are the ASPCA APCC figures as published in the Merck Veterinary Manual: mild signs at 20 mg/kg, cardiotoxic effects at 40–50 mg/kg, seizures at 60 mg/kg and above, oral LD50 at 100–200 mg/kg. Individual dogs vary in both directions.
+::: photo | assets/src/flea-comb.jpg | A fine-toothed steel flea comb beside a folded white paper towel speckled with dark reddish-brown flecks | Comb the dog over a damp paper towel. Flea dirt is dried blood, so the specks bleed red into the paper - which is the difference between a dirty dog and an infested one. | Illustration: PawCare Guide
 
-### A worked example, with a wrapper and a scale
+**The comb test, if you are not sure.** Run a fine-toothed flea comb along the lower back, just above the tail, and flick what comes off onto a damp white paper towel. Black specks that smear red are flea droppings. Live fleas, small and fast, are obvious. If you find only one flea on a dog that scratches, the dog is likely flea-allergic rather than badly infested - and one flea is enough to trigger that.
 
-A 38 lb (17.2 kg) beagle has eaten most of a 2.6 oz (74 g) bar of 60% dark chocolate. The type and the percentage are on the wrapper, so the content can be estimated from the table below: 15.5 mg per gram of unsweetened chocolate times 0.60 gives 9.3 mg per gram. Then:
+### The dosing calendar, done properly
 
-- 74 g × 9.3 mg per gram = **688 mg** of methylxanthines
-- 688 mg ÷ 17.2 kg = **40 mg/kg**
+Here is the sentence that costs people money: **a monthly product protects for 30 days, and a month is not 30 days.**
 
-That lands at the bottom of the cardiotoxic band. The dog may still look perfectly fine, because signs usually take six to twelve hours to appear, but a 40 mg/kg dose is a dog that needs to be seen, not monitored from the sofa. A call to poison control with those three numbers, 38 lb, 60% dark, 2.6 oz, gets exactly this answer from a veterinary toxicologist in about four minutes.
+Twelve doses of a 30-day product cover **360 days**. A year is **365**. Five days a year go uncovered if you dose exactly 30 days apart from January to December, and the gap is unevenly distributed. Give the dose on the 1st of each month, the tidy habit most people fall into, and the interval is 31 days in January, March, May, July, August, October and December - seven doses that expire a day before the next one is due.
 
-Now the same arithmetic with a different wrapper. A 65 lb (29.5 kg) Labrador has eaten one 1.55 oz (43 g) Hershey's milk chocolate bar: 73 mg of methylxanthines, divided by 29.5 kg, is **2.5 mg/kg**. That is well under the 20 mg/kg line, so theobromine is not the problem. The fat and sugar still can be, in a dog with a sensitive gut or a history of pancreatitis, and a dog that has never eaten chocolate before may bring it all back up on the rug. This is a watch-at-home case after a phone call, not an emergency — provided the bar really was the only one.
+::: figure | flea-calendar | The calendar, counted in days | What twelve monthly doses cover, and what four doses of a 12-week product leave behind. | Intervals are the actual lengths of the months between the 1st and the 1st. The 12-week figure uses the labeled 84-day interval; the 29 days left at the end of the fourth dose are the remainder of 365 - 336.
 
-| | 38 lb (17.2 kg) beagle, 60% dark | 65 lb (29.5 kg) Labrador, milk chocolate |
-| --- | --- | --- |
-| Amount eaten | 2.6 oz (74 g) | 1.55 oz (43 g) |
-| Content, per gram | 9.3 mg | 1.7 mg |
-| Total methylxanthines | 688 mg | 73 mg |
-| Dose | 40 mg/kg | 2.5 mg/kg |
-| Band | Cardiotoxic | Below the first-sign line |
+None of this is a scandal. A one-day gap does not undo a month of protection, and no label promises otherwise. But the arithmetic does two useful things. It tells you that **"the same date every month" is the wrong system** - dose on a 30-day cycle, not a calendar cycle, and let the date drift by a day or two each month. And it explains why dogs on monthly products still pick up fleas in November: somewhere in the year, a dose ran late by a week, and a week is long enough for a flea to lay 280 eggs.
 
-When the chocolate is an assortment, a homemade brownie or an unknown bakery item, estimate upward rather than downward. The ASPCA advice is to calculate the whole amount as if it were the most concentrated chocolate in the box. An overestimate costs a phone call. An underestimate costs hours.
-
-### What is actually in the bar
-
-The concentration is set by how much cocoa solids the product contains, and the range across a supermarket is enormous — more than seven hundredfold between white chocolate and cocoa powder.
-
-| Chocolate type | Methylxanthines per gram | Per ounce | One ounce (28 g) in a 25 lb (11.3 kg) dog |
+| How the label puts it | Days one dose covers | Doses to cover 365 days | What the pack you buy usually gives you |
 | --- | --- | --- | --- |
-| Cocoa powder | 28.5 mg | 807 mg | 71 mg/kg |
-| Unsweetened (baker's) chocolate | 15.5 mg | 440 mg | 39 mg/kg |
-| Semisweet and sweet dark chocolate | 5.3–5.6 mg | 150–160 mg | 13–14 mg/kg |
-| Milk chocolate | 2.3 mg | 64 mg | 5.7 mg/kg |
-| Cocoa bean hulls (mulch) | 9 mg | 255 mg | 23 mg/kg |
-| White chocolate | 0.04 mg | 1.1 mg | 0.1 mg/kg |
+| Monthly chew or spot-on | 30 | 12.2 | A 6-pack is 180 days, not quite half a year |
+| Bravecto chew or topical | 84 (12 weeks) | 4.35 | 4 doses cover 336 days, 29 short |
+| Seresto collar | About 243 (8 months) | 1.5 | One collar a year leaves four months open |
+| Capstar tablet | 1 (24 hours) | 365 | Not a preventive; a rescue |
+| Frontline Plus, fleas | Up to 90 | 4.1 for fleas | Ticks are a separate 30-day claim |
+| Frontline Plus, ticks | 30 | 12.2 | One label, two durations |
 
-Those are the Merck figures, and they are the reference most veterinary calculators are built on. USDA lab values run lower than the type table for most products: Hershey's Kisses measure 1.7 mg per gram rather than the 2.3 mg the milk chocolate row implies, and a 70–85% cacao bar measures 8.8 mg per gram rather than the 10 to 13 mg a percentage calculation suggests. Brand, bean origin and cocoa butter content all move the number. That is why the estimate should be conservative.
+That last row is the detail almost nobody mentions: **the same product can have different durations for fleas and for ticks.** Frontline Plus kills adult fleas, eggs and larvae for up to three months when used monthly, but its tick claim is "at least one month," and the label recommends monthly application where tick control is needed. Read the tick line, not the headline on the box.
 
-**The cacao percentage is the single most useful thing on a modern wrapper.** It tells you how much unsweetened chocolate is in the bar, and unsweetened chocolate carries 15.5 mg per gram. Multiply the two:
+### Two numbers that cover the whole year
 
-| Label | Estimated methylxanthines | In a 3.5 oz (100 g) bar |
-| --- | --- | --- |
-| 40% cacao | 6.2 mg/g | 620 mg |
-| 60% cacao | 9.3 mg/g | 930 mg |
-| 72% cacao | 11.2 mg/g | 1,120 mg |
-| 85% cacao | 13.2 mg/g | 1,320 mg |
+Two formulas cover the whole purchase, and neither needs a calculator app.
 
-A "healthy" 85% bar is therefore roughly six to eight times the concentration of the milk chocolate bar beside it at the checkout. The darker and more bitter the chocolate, the smaller the amount that matters — and the more likely a one-square habit turns into a real dose.
+> Doses per year = 365 ÷ days of protection per dose
 
-Three exceptions are worth knowing.
+> Cost per protected month = (price per dose × doses per year) ÷ 12
 
-**White chocolate** contains essentially no methylxanthines: 0.04 mg per gram, which is below the level worth calculating. A 10 lb (4.5 kg) dog would have to eat about 5 lb (2.3 kg) of it to reach the 20 mg/kg line, which is not a realistic ingestion. The fat and sugar still matter — a large amount causes vomiting, diarrhea and, in a predisposed dog, pancreatitis — and sugar-free white chocolate may be sweetened with xylitol, which is a far more dangerous substance than the chocolate ever was.
+A $22 monthly chew needs 12.2 doses, so it costs about **$22.40 a protected month**. A $60 chew that lasts 84 days needs 4.35 a year, which is **$21.75 a month** - the same money, four trips to the cabinet instead of twelve. A $70 collar that lasts 243 days needs 1.5 a year, or **$8.75 a month**, with the catch that its duration falls when the dog swims.
 
-**Cocoa powder** is the most concentrated form in a kitchen and the easiest to underestimate, because a tablespoon is not a serving of chocolate in anyone's mind. One level tablespoon is about 0.18 oz (5 g) and carries roughly 140 mg of methylxanthines. In a 10 lb dog that is 31 mg/kg, past the first-sign line, from a spoon that tipped over beside the baking tin.
-
-**Cocoa bean hull mulch**, sold as garden mulch, carries about 9 mg per gram, less than baking chocolate but in a form a dog will root through for hours. Some brands have had the methylxanthines removed in processing, and there is no way to tell from the bag. Treat a dog that has been eating mulch the way you would treat a dog that has been eating dark chocolate, and tell the clinic what the bag says.
-
-### How much your dog can eat, by weight
-
-This is the table to screenshot. It gives the amount of each type of chocolate that brings a dog to the 20 mg/kg line, where the first signs usually begin. The seizure threshold is three times these amounts, at 60 mg/kg; the potentially lethal range for milk chocolate, about 1 oz per lb of body weight, is roughly seven times them.
-
-| Body weight | Milk chocolate | Semisweet / dark | Baking chocolate | Cocoa powder |
+| Product | Price per dose (fill in) | Days per dose | Doses a year | Cost per protected month |
 | --- | --- | --- | --- | --- |
-| 6 lb (2.7 kg) | 0.8 oz (24 g) | 0.4 oz (10 g) | 0.1 oz (3.5 g) | 0.07 oz (2 g) |
-| 10 lb (4.5 kg) | 1.4 oz (39 g) | 0.6 oz (17 g) | 0.2 oz (6 g) | 0.1 oz (3 g) |
-| 25 lb (11.3 kg) | 3.5 oz (99 g) | 1.5 oz (42 g) | 0.5 oz (15 g) | 0.3 oz (8 g) |
-| 50 lb (22.7 kg) | 7.0 oz (197 g) | 2.9 oz (83 g) | 1.0 oz (29 g) | 0.6 oz (16 g) |
-| 75 lb (34 kg) | 10.4 oz (296 g) | 4.4 oz (125 g) | 1.6 oz (44 g) | 0.8 oz (24 g) |
-| 100 lb (45.4 kg) | 13.9 oz (394 g) | 5.9 oz (166 g) | 2.1 oz (59 g) | 1.1 oz (32 g) |
+| Monthly chew | $ | 30 | 12.2 | $ |
+| 12-week chew | $ | 84 | 4.35 | $ |
+| 8-month collar | $ | 243 | 1.5 | $ |
+| Spot-on, monthly | $ | 30 | 12.2 | $ |
 
-Read the first column and the small dog at the top of it. A 6 lb (2.7 kg) Yorkshire terrier reaches the first-sign line at 0.8 oz (24 g) of milk chocolate — a little over half of a standard 1.55 oz bar — and at 0.4 oz (10 g) of dark, which is one square. This is the reason small-dog chocolate calls are so common and so often serious: the dog does not have to eat much, and the owner does not have to be careless.
+Copy that table into a note, put your pharmacy's price in the second column, and the comparison stops being an argument about brands. Prescription products usually cost more than over-the-counter ones - PetMD says so directly - and the column shows whether the gap is a few dollars a month or several times that.
 
-Read the bottom row and the large dog. A 100 lb (45.4 kg) dog needs 13.9 oz (394 g) of milk chocolate to reach 20 mg/kg, which is nine bars, and would need 2.1 oz (59 g) of baking chocolate, which is two squares. The same 2.1 oz (59 g) is 161 mg/kg in a 12 lb dog, nearly three times the seizure threshold. Nothing about the chocolate changed; only the denominator did.
+### The weight band decides the dose
 
-::: figure | choc-threshold | The first-sign line, by weight | How much chocolate of each type it takes to reach 20 mg/kg, in ounces, for four dog sizes. | Calculated from the Merck methylxanthine content: milk chocolate 2.3 mg/g, semisweet and dark 5.45 mg/g (midpoint of 5.3–5.6), unsweetened 15.5 mg/g. Seizures begin at about three times these amounts.
+Every product in this article is sold in weight bands, and the bands matter more than the marketing suggests. Inside one band, the amount of drug is fixed while the dog's weight is not, so the dose per pound runs from generous at the bottom to exactly the label minimum at the top.
 
-### What the numbers do not cover
+Simparica Trio makes the pattern visible: six bands, each starting at about 1.1 mg of sarolaner per lb and ending at the 0.54 mg/lb minimum.
 
-The table stops at methylxanthines, and real ingestions bring more than that. A large amount of any chocolate can cause vomiting, diarrhea and pancreatitis from fat and sugar, at doses well under the toxic line. Wrappers, foil, sticks and box corners cause obstructions, which is a surgical problem with no dose at all. And chocolate is rarely alone in the box: the same gift assortment may contain xylitol-sweetened pieces, chocolate-covered raisins, chocolate-covered espresso beans and macadamias, each with its own threshold and its own treatment.
+::: figure | flea-bands | The same pill, half the dose | Sarolaner per pound of dog at the lightest and heaviest ends of each weight band. | Values calculated from the label's dosing table (3, 6, 12, 24, 48 and 72 mg tablets across bands from 2.8 to 132 lb) and its stated minimum of 0.54 mg/lb.
 
-### The shelf, item by item
+The practical consequences are worth spelling out.
 
-The abstraction becomes useful when it is a product with a net weight on the front. These figures are USDA FoodData Central values for named products and typical servings, as compiled by PetMD, converted here into the dose for three dog sizes. Treat the last three columns as the number to quote on the phone.
+**Weigh the dog, don't estimate it.** A dog you call "about 45 lb" that actually weighs 47 lb can land in a different band from a 44 lb dog on the same product - and across that line the chew is twice as strong. Bands are drawn so that a dog just under the line is not underdosed, but a guess is still a guess, and the scale at the vet's office is free.
 
-| Product, as sold | Methylxanthines | 10 lb (4.5 kg) | 25 lb (11.3 kg) | 50 lb (22.7 kg) |
-| --- | --- | --- | --- | --- |
-| Hershey's milk chocolate bar, 1.55 oz (43 g) | 73 mg | 16 mg/kg | 6.4 mg/kg | 3.2 mg/kg |
-| Hershey's Kisses, 9 pieces (41 g) | 70 mg | 15 mg/kg | 6.2 mg/kg | 3.1 mg/kg |
-| Kit Kat wafer bar, 1 bar (42 g) | 55 mg | 12 mg/kg | 4.8 mg/kg | 2.4 mg/kg |
-| Reese's Peanut Butter Cups, 2 cups (45 g) | 36 mg | 7.9 mg/kg | 3.1 mg/kg | 1.6 mg/kg |
-| Milky Way bar, 1 bar (58 g) | 41 mg | 9.0 mg/kg | 3.6 mg/kg | 1.8 mg/kg |
-| Reese's Pieces, 1 package (46 g) | 0 mg | 0 | 0 | 0 |
-| Hershey's semisweet baking bar, 1 Tbsp (15 g) | 62 mg | 14 mg/kg | 5.5 mg/kg | 2.7 mg/kg |
-| Dark chocolate, 70–85% cacao, 1 bar (101 g) | 891 mg | 196 mg/kg | 79 mg/kg | 39 mg/kg |
-| Hershey's chocolate syrup, 2 Tbsp (39 g) | 69 mg | 15 mg/kg | 6.1 mg/kg | 3.0 mg/kg |
-| Instant chocolate pudding mix, 1 box (40 g) | 195 mg | 43 mg/kg | 17 mg/kg | 8.6 mg/kg |
-| Chocolate chip cookie, 1 medium (16 g) | 23 mg | 5.0 mg/kg | 2.0 mg/kg | 1.0 mg/kg |
-| Brownie, 1 square (56 g) | 45 mg | 9.9 mg/kg | 4.0 mg/kg | 2.0 mg/kg |
-| Hot cocoa mix, 1 envelope (28 g) | 95 mg | 21 mg/kg | 8.4 mg/kg | 4.2 mg/kg |
+**Do not split a chew to fit.** Some chews are scored and some are not, and a half-chew is not half a dose in any reliable way. If the dog is between sizes, buy the size that matches its weight, not the one you have.
 
-The rows tell a story the type tables hide.
+**Weigh again after a diet.** A dog that loses 8 lb may drop a whole band, and continuing the old chew means paying for drug the dog no longer needs - roughly double the label dose, which is safe by design but wasteful. If you are not sure what the dog should weigh in the first place, the ribs-and-waist check in the [feeding guide](how-much-should-i-feed-my-dog.html) settles it in under a minute.
 
-**A small dog is about one milk bar from the line.** A 10 lb dog reaches it at roughly one 1.55 oz bar — 39 to 51 g depending on the brand and how much cocoa butter is in it. That is why the classic Halloween call — a terrier, one fun-size bar, an empty bowl — usually ends with a phone call and a quiet night rather than a hospital.
-
-**One dark bar is a different animal.** A single 3.5 oz (101 g) bar of 70–85% chocolate carries 891 mg. In a 10 lb dog that is 196 mg/kg, more than three times the seizure threshold, from one bar that fits in a coat pocket. A 25 lb dog gets 79 mg/kg from the same bar — still well into the seizure band. If there is one row worth remembering, it is that one.
-
-**A quarter of the bar is enough.** For the 25 lb dog, a quarter of that dark bar reaches 20 mg/kg. This is why "he only ate a couple of squares" is not the reassuring sentence it sounds like when the squares came off an 85% bar.
-
-**The baking drawer is more dangerous than the candy bowl.** One tablespoon of semisweet baking bar is 62 mg, and the box of instant pudding mix shaken out on the floor is 195 mg. The pudding mix is dry powder whose label reads like dessert and whose dose lands a 10 lb dog at 43 mg/kg, in the cardiac band.
-
-**The cookie is not the problem, the dozen is.** One medium chocolate chip cookie is 23 mg, which is 2 mg/kg in a 25 lb dog. Ten cookies is 20 mg/kg plus a fat load, and ten cookies is a plausible thing for a dog to do to a cooling rack.
-
-**Reese's Pieces contains no chocolate**, which is why it reads zero, and illustrates the rule: read the ingredient list, not the color of the package. The candy still delivers sugar and fat, and peanut butter candy is not a safe food for a dog in quantity, but the methylxanthine arithmetic is zero.
-
-::: photo | assets/src/choc-counter.jpg | A kitchen counter at night with a plain foil wrapper torn open beside a small kitchen scale and a cream notebook, a brown paw at the edge of the frame. | The wrapper is evidence: type, cacao percentage, net weight and the time are the four facts a toxicologist will ask for first. Keep it, even the torn corner. | Illustration: PawCare Guide
-
-### What it looks like, in order
-
-The first signs are gastrointestinal and vague, which is why they get dismissed. Merck puts the usual onset at six to twelve hours after ingestion; Cornell gives two to twelve. In practice the timeline runs roughly like this:
-
-| When | What you may see | What it means |
+| Product | Bands and chew strengths | Minimum weight |
 | --- | --- | --- |
-| 0–2 hours | Nothing at all | The dog is not out of the woods; absorption is still happening |
-| 2–6 hours | Vomiting, diarrhea, a bloated belly, unusual thirst, restlessness | The first-sign band, usually 20 mg/kg and up |
-| 6–12 hours | Pacing, panting, hyperactivity, a racing or irregular heartbeat, tremors | 40 mg/kg and up; a clinic visit is already due |
-| 12–24 hours | Rigidity, incoordination, seizures, high body temperature | 60 mg/kg and up; this is the emergency |
-| 24–72 hours | Signs that persist or recur, dehydration, heart rhythm problems | Theobromine's half-life in dogs is 17.5 hours, so the dose keeps working for days |
+| NexGard | 4–10 lb → 11.3 mg · 10.1–24 → 28.3 · 24.1–60 → 68 · 60.1–121 → 136 | 4 lb (1.8 kg) |
+| NexGard Plus | 4–8 lb → 9.375 mg · 8.1–17 → 18.75 · 17.1–33 → 37.5 · 33.1–66 → 75 · 66.1–132 → 150 | 4 lb (1.8 kg) |
+| Bravecto | 4.4–9.9 lb → 112.5 mg · 9.9–22 → 250 · 22–44 → 500 · 44–88 → 1,000 · 88–123 → 1,400 | 4.4 lb (2 kg) |
+| Simparica Trio | 2.8–5.5 lb → 3 mg · 5.6–11 → 6 · 11.1–22 → 12 · 22.1–44 → 24 · 44.1–88 → 48 · 88.1–132 → 72 | 2.8 lb (1.3 kg) |
 
-That last row is the one owners miss. The half-life of theobromine in dogs is about 17.5 hours, against 4.5 hours for caffeine, which is why a dog can be fine at midnight, sick at six in the morning, and still shaky two days later. A dog that has vomited once and settled down has not necessarily finished with the dose.
+Above the top band, all four labels say the same thing: give the appropriate combination of chews. A 140 lb (64 kg) dog gets two, not one large one.
 
-The severe end is cardiovascular and neurological: premature ventricular contractions, hyperthermia, cyanosis, coma, and death from arrhythmia or respiratory failure. Hypokalemia can appear late and makes the heart worse. The fat load adds pancreatitis in dogs that were already at risk of it.
+### Which product, for which dog
 
-Tremors are not proof of chocolate, either. Shaking has a long list of causes, from pain and cold to a seizure disorder, and if there is no wrapper in the story, [why a dog shakes](why-is-my-dog-shaking.html) is the better place to start.
+There is no single best flea and tick product, and any article that names one is selling something. What there is, is a best fit for a particular dog in a particular house. The table below is built from the approved labels, not from marketing pages, and every row is a product currently sold in the United States.
 
-::: figure | choc-timeline | Seventy-two hours, not six | When signs begin, when they peak, and how long the dose keeps working after the wrapper is gone. | Onset from Merck (6–12 hours) and Cornell (2–12 hours); the 12–72 hour tail follows from the 17.5-hour half-life of theobromine in dogs. VPIS case data found roughly half of reported chocolate ingestions never developed signs.
+| Product | Form | Active ingredients | Fleas | Ticks | Also covers | How often | Minimum age and weight |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| NexGard | Beef chew | Afoxolaner | Yes, kills before egg-laying | Yes - four species, including black-legged | - | Monthly | 8 weeks, 4 lb |
+| NexGard Plus | Beef chew | Afoxolaner, moxidectin, pyrantel | Yes | Yes - six species | Heartworm, roundworm, hookworm | Monthly | 8 weeks, 4 lb |
+| Bravecto | Chew or topical | Fluralaner | Yes | Yes, 12 weeks; lone star 8 weeks | - | Every 12 weeks | 6 months, 4.4 lb |
+| Simparica Trio | Chew | Sarolaner, moxidectin, pyrantel | Yes | Yes - six species | Heartworm, roundworm, hookworm, tapeworm prevention | Monthly | 8 weeks, 2.8 lb |
+| Credelio | Chew | Lotilaner | Yes | Yes | - | Monthly | 8 weeks, 4.4 lb |
+| Frontline Plus | Spot-on | Fipronil, (S)-methoprene | Yes, plus eggs and larvae | Yes - four species | Lice | Monthly | 8 weeks, 5 lb |
+| Seresto | Collar | Imidacloprid, flumethrin | Yes, repels and kills | Yes - repels and kills | Lice | 8 months | 7 weeks, no minimum weight |
+| K9 Advantix II | Spot-on | Imidacloprid, permethrin, pyriproxyfen | Yes | Yes | Mosquitoes, flies, lice | Monthly | 7 weeks, 4 lb - **never on cats** |
+| Capstar | Tablet | Nitenpyram | Adults only, in 30 minutes | No | - | As needed, up to daily | 4 weeks, 2 lb |
 
-::: photo | assets/src/choc-vet.jpg | A veterinarian in navy scrubs listens to a brown dog's chest with a stethoscope in a bright clinic room, the dog standing calmly on a stainless table. | A heart rate and a rhythm strip are the two cheapest ways to tell whether a dog that looks fine is actually fine. | Illustration: PawCare Guide
+Two things in that table do most of the work.
 
-### The first ten minutes
+**Oral versus topical is a lifestyle question.** A chew kills fleas only after they bite, which sounds worse than contact kill until you remember that a flea on a treated dog dies within hours, before it lays eggs. What a chew buys you is indifference to water: no bath rule, no swimming rule, no greasy patch on the bedding. What a spot-on or collar buys you is contact kill and, for the flumethrin collar, actual repellency - the tick does not have to bite to die, which is one reason collar users sometimes find ticks walking on the dog rather than attached.
 
-If the wrapper is on the floor and the dog is in front of you, work in this order. It takes ten minutes and it changes what the next twelve hours look like.
+**The "also covers" column is where the money hides.** NexGard, Bravecto, Credelio, Frontline Plus and Seresto cover fleas and ticks - and lice, in two cases - and nothing else. NexGard Plus and Simparica Trio are complete enough to replace a separate heartworm preventive, and Simparica Trio adds tapeworm prevention by killing the fleas that carry it. If your dog is already on a heartworm preventive, stacking a combination product on top of it repeats a heartworm drug for no benefit - which is a conversation for your vet, not a reason to skip the flea product.
 
-1. **Keep every piece of evidence.** The wrapper, the box, the foil, the recipe if it was a brownie, and the time you think it happened. The cacao percentage, net weight and product name are what make the arithmetic possible. Photograph the wrapper with your phone before you throw anything away.
-2. **Weigh the dog.** A bathroom scale works: weigh yourself, then yourself holding the dog, and subtract. Guessing a dog's weight is the most common error in the whole calculation, and it goes both ways — a "small" Labrador is often 80 lb (36 kg).
-3. **Do the division before you call.** Grams eaten × milligrams per gram ÷ weight in kilograms. If you are not sure how much was eaten, assume the worst: the whole bar, the most concentrated piece in the box.
-4. **Call one of the two poison services, or your vet.** ASPCA Animal Poison Control Center, (888) 426-4435, 24 hours a day, consultation fee $95. Pet Poison Helpline, (855) 764-7661, 24 hours a day, incident fee $99. Both are staffed by veterinary toxicologists, and both will give you a risk assessment and a plan rather than a phone tree. In Georgia, a 2025 state law has limited both services' ability to advise owners directly, as of late 2025; your veterinarian can call them on your behalf.
-5. **Decide on transport with the number in hand.** Under 20 mg/kg with a normal dog, the usual plan is a call, water down, and hourly checks — and a bowl whose normal level you actually know is more useful than a guess, which is the method in [how much water a dog should drink](how-much-water-should-a-dog-drink.html). At 40 mg/kg or above, or any tremor, pacing or vomiting, go. If the dog is a puppy, elderly, or has a heart or liver condition, go earlier than the number suggests.
+::: photo | assets/src/flea-spoton.jpg | A person parts the fur between a dog's shoulder blades and presses a small clear applicator against the skin | The spot-on goes on skin, not on fur: part the coat until you can see it, and place the tip there. A tube squeezed onto the top of the coat protects the coat. | Illustration: PawCare Guide
 
-### What the toxicologist will ask
+**The collar footnote.** Seresto's eight months assumes the dog is bathed no more than once a month. The label is specific about what happens otherwise: for dogs that swim once a month or more, flea control falls to **5 months** and tick control to **7**. A water-loving Labrador with a collar has a shorter window than the box says.
 
-Have these ready, because the call is faster and the advice sharper when you do:
+**What "starts working" means, by form.** Capstar kills adult fleas within 30 minutes and reaches over 90% in about four hours, then stops after 24 hours - it is a rescue, not a plan. Bravecto starts killing fleas within two hours of the chew and holds at least 93% against black-legged, American dog and brown dog ticks at 48 hours for the full 12 weeks. Fipronil spot-ons like Frontline Plus kill fleas within a day and ticks within about two days, once the product has spread through the coat's oils. The pattern across the whole market: orals act fastest, topicals and collars take longer to reach full strength but add repellency, and no oral product kills a flea that has not bitten yet.
 
-- The dog's weight and age, and any medication or chronic condition
-- Product name, type (milk, semisweet, dark, baking, cocoa), cacao percentage if printed, net weight
-- How much is missing, in ounces or grams, and when it was eaten
-- Whether anything else was in the box: xylitol, raisins, macadamias, espresso beans, alcohol, wrappers
-- What the dog is doing right now: gums, breathing, heart rate if you can feel it, vomiting, pacing
+### The cat in the house
 
-Bring the wrapper to the clinic. It is worth more than a description, and it lets the veterinarian recalculate rather than trust a number given over the phone by someone in a hurry.
+If a cat shares your home, this section matters more than any other one here.
 
-::: photo | assets/src/choc-scale.jpg | A kitchen scale with a chocolate bar and its torn wrapper on the platform, a hand resting on the counter beside it, soft daylight from a window. | Three numbers decide the evening: the weight of the dog, the weight of the chocolate that is missing, and the concentration on the wrapper. The scale answers two of them. | Illustration: PawCare Guide
+Permethrin is a pyrethroid insecticide, and it is the active ingredient in the concentrated dog spot-ons sold in grocery stores under a dozen brand names. In dogs it has a wide margin of safety. In cats it does not: cats metabolize pyrethroids slowly, and a dose that is routine on a 45 lb dog is a neurological emergency on a 10 lb cat.
 
-### What not to do
+::: figure | flea-cat-dose | The arithmetic of a mistaken tube | Milligrams of permethrin, on one scale: the dose that has caused life-threatening signs in a cat, and the contents of one large-dog tube. | The 450 mg figure is 100 mg/kg - the dermal dose reported to cause life-threatening effects - applied to a 4.5 kg cat, as summarized in Sutton et al. The tube figure is 2.5 mL of a 44% solution, the strength on the K9 Advantix II large-dog label.
 
-**Do not make the dog vomit at home unless a veterinarian or a toxicologist tells you to.** It is the single most common home mistake. Induced vomiting sends stomach contents into the lungs in a dog that is arousable and uncoordinated, and aspiration pneumonia is a second, longer emergency than the chocolate. Hydrogen peroxide, the usual home method, also causes stomach and esophageal injury at the doses people use, and it is easy to get the dose wrong in a small dog. Cornell notes that vomiting can still be induced in the clinic several hours after ingestion, because chocolate absorbs slowly — the window is wider than the internet suggests, and it belongs to the vet.
+The clinical picture is not subtle. In a series of 286 cats exposed to permethrin spot-ons, **96.9% developed signs**, 43.7% had convulsions, 35.3% twitched, 33.6% had tremors, and **10.5% died**. Convulsions lasted about 39 hours on average; full recovery took two to three days when it came. The ASPCA's poison center calls permethrin the most common toxic cause of tremors in cats, and notes the second route of exposure: a cat that grooms a just-treated dog, or sleeps in the same spot, can be poisoned without anyone squeezing a tube onto it. The K9 Advantix II label says it in capitals - **do not use on cats, may be fatal** - and tells owners to keep cats away from treated dogs for **24 hours**.
 
-**Do not wait for symptoms when the math says 40 mg/kg or more.** Signs take six to twelve hours to appear, and the treatment that works best — decontamination — is most effective before they do. Waiting for the dog to look sick is waiting until the easiest intervention has passed.
+What to do instead, if there is a cat:
 
-**Do not try to dilute it with milk, oil or bread.** None of that binds methylxanthines or speeds them out. Milk adds fat and calories to a stomach that may already be irritated, and oil adds a pancreatitis risk on top of the chocolate's own fat.
+- **Use a product labeled for cats on the cat.** The same active ingredients that are safe for a cat - fipronil, imidacloprid, selamectin, fluralaner in cat formulations - exist as cat products. A dog product is not a cat product at a smaller volume.
+- **Choose a dog product with no permethrin.** None of the isoxazoline chews in the table above contain it, and neither does Frontline Plus. Check the active ingredients panel, not the front of the box.
+- **Keep the cat off the wet spot for a day.** If a permethrin product has to be used on a dog in a cat household, the label's 24-hour separation is a minimum, not a suggestion.
+- **If a cat is exposed, treat it as an emergency.** Bathe it in mild dish soap if you can do so safely - the product is on the coat - and call a vet or a poison line immediately. Do not wait for signs, which can take anywhere from hours to three days to appear.
 
-**Do not assume white chocolate is the same risk, or that it is no risk.** It carries almost no methylxanthines and it is not a chocolate toxicity case. It is still a fat load, and a sugar-free version may carry xylitol, which is a hypoglycemia and liver emergency at 0.1 g/kg and 0.5 g/kg respectively.
+### The tick that is already on the dog
 
-**Do not forget what was beside it.** Chocolate gift boxes, trail mix, holiday tins and protein bars routinely contain raisins, macadamias, espresso beans and xylitol. "It was only a little chocolate" is not a complete inventory of what the dog ate.
+Flea prevention is a numbers game. Tick prevention is a clock.
 
-**Do not punish the dog.** It changes nothing medically, it makes the dog hide the next wrapper, and it costs you the evidence you need. Put the chocolate higher and move on.
+Ticks pass on disease slowly, over a meal that lasts for hours, and that delay is the whole argument for a daily check. The CDC's current guidance is that in most cases a tick must be attached for **more than 24 hours** before Lyme bacteria can be transmitted; the FDA puts the usual figure at **36 to 48 hours** and notes that removing a tick within 24 hours greatly reduces the risk. Anaplasma moves faster - the AKC's chief veterinary officer cites about 12 hours. A tick that has been on the dog since yesterday morning is a different problem from one that arrived an hour ago.
 
-### At the clinic
+::: photo | assets/src/flea-tick.jpg | A single unfed brown tick beside fine-tipped steel tweezers on a white saucer, with the edge of a metal ruler at the left | Size is the point of the ruler: an unfed adult is a sesame seed, a nymph is a poppy seed, and the small ones are the ones people miss. | Illustration: PawCare Guide
 
-What happens in the first hour depends on the dose and the clock. A dog that is seen within two to four hours and has no signs is usually a decontamination case: emesis induced under supervision, then a single low dose of activated charcoal if it is appropriate. Merck sounds a caution on charcoal here, because chocolate's sugar load and the methylxanthines' diuretic effect leave many of these dogs dehydrated, and charcoal has been associated with hypernatremia in exactly this scenario. It is a considered decision, not a routine one.
+**Where to look, in order.** Between the toes and on the pads, under the front legs and in the armpits, along the lips and around the eyes, inside and behind the ears, under the collar, near the anus and under the tail. Part the fur with your fingers and feel for a bump; a tick feels like a small scab that was not there yesterday.
 
-A dog with signs, or a dose above 40 mg/kg, gets more:
+**How to remove it.** Fine-tipped tweezers, as close to the skin as you can get, straight up with steady pressure. No twisting, no jerking, no nail polish, no petroleum jelly, no lit match - the CDC names the last three as things that do not work. Clean the bite and your hands with rubbing alcohol or soap and water. Keep the tick in a sealed bag or a jar of alcohol if you want it identified later; otherwise flush it. If the mouthparts stay in the skin, leave them alone - they work their way out in a few days, and digging for them does more damage than the fragment.
 
-- Intravenous fluids for the diuresis and the dehydration
-- Medications to control tremors and seizures, usually benzodiazepines
-- Antiarrhythmics such as lidocaine or a beta-blocker if the rhythm is unstable, with a rhythm strip to guide them
-- Active cooling if body temperature climbs
-- Frequent urination support, because the methylxanthines are diuretics and the drug is cleared in the urine
-- Blood work for potassium, glucose and kidney values, repeated
+**Then watch for 30 days.** Fever, lethargy, shifting lameness, swollen joints, bruising or nosebleeds, or just a dog that is not itself, one to three weeks after a bite: that is a vet visit and a tick-panel blood test, not a wait-and-see. Tick-borne disease in dogs is treatable and much easier early.
 
-Most dogs with a moderate dose are monitored for 12 to 24 hours and go home when the heart rate and rhythm are stable and they are keeping water down. A dog that seized or had an arrhythmia stays longer, sometimes two or three days, because the half-life keeps the dose in play. The cost drivers are the overnight monitoring, the fluids and the repeat blood work, not the antidote — there is no antidote.
+**What a tick product actually promises.** Not that no tick will ever attach. The labels measure the percentage of ticks killed at 48 hours after infestation - 93% and up for Bravecto against the three main species - and collars add repellency that kills or turns ticks away within about six hours once the collar is fully active. Finding a tick attached and alive on a treated dog is not proof of failure; finding several, repeatedly, on a dog that is dosed on schedule is worth a conversation with the vet about the product and the local tick pressure.
 
-The prognosis is good when the dog is seen early. Chocolate ingestion is one of the most common toxicology calls in veterinary practice and one of the least fatal: in a Veterinary Poisons Information Service review of about 1,000 canine cases with follow-up, five were fatal. Half the reported cases never developed signs at all. What separates the good outcomes from the bad ones is not luck, it is the delay between the wrapper and the phone call.
+### The week you find fleas
 
-### The same box, a different poison
+An adult flea on the dog means eggs in the house, and the eggs are the part that keeps the problem going. This is the sequence that clears it, in the order that matters.
 
-Chocolate is rarely the only hazard in the tin, and two of its neighbors are more dangerous per gram.
+::: photo | assets/src/flea-laundry.jpg | Hands loading a folded cream cotton dog bed cover into a front-loading washing machine, with white towels stacked on a pale oak counter | Bedding on the hottest cycle the fabric will take, then a hot dryer. Larvae and pupae do not survive above 95 °F (35 °C), so heat is doing the work, not the detergent. | Illustration: PawCare Guide
 
-| Also in the box | The number that matters | Why it is worse than the chocolate |
-| --- | --- | --- |
-| Xylitol (sugar-free chocolate, gum, mints) | Over 0.1 g/kg (45 mg/lb) for low blood sugar; over 0.5 g/kg (227 mg/lb) for liver failure | Hypoglycemia can begin in 30 minutes; there is no methylxanthine dose to compare it to |
-| Raisins and grapes (chocolate-covered raisins, trail mix) | No established safe dose; a handful has caused kidney failure in a small dog | Kidney injury that shows up days later, and no treatment that reverses it |
-| Macadamia nuts (white chocolate macadamia cookies) | Small amounts cause weakness, tremors and hind-limb paralysis | Signs within 12 hours, usually recover in 48, but miserable and alarming |
-| Chocolate-covered espresso beans | Caffeine, not just theobromine, at a high dose per bean | Caffeine's half-life is shorter but its stimulant effect is sharper |
-| Wrappers, foil, sticks, box corners | No dose; it is a mechanical problem | Obstruction or perforation, which is surgery |
-| Alcohol-filled truffles, rum balls | Ethanol | A second toxin with its own dose, and a small dog can be drunk on one or two |
-| Cocoa bean hull mulch | 9 mg/g, unless de-theobrominated in processing | Outdoors, all day, in quantity |
+**Day 0.** Treat **every** dog and cat in the house on the same day, each with a product labeled for its species. Comb the infested dog over a paper towel and note roughly what comes off. Strip the bedding and wash it hot. Vacuum the whole house - carpets, sofa seams, under the furniture, along baseboards - and empty the canister into a bag that goes straight into an outdoor bin.
 
-The xylitol row deserves its own paragraph, because it is the one that gets missed. Dogs are the only domestic species in which xylitol toxicosis is reported, and the mechanism is a rapid insulin release. A dog that eats xylitol-sweetened chocolate can be hypoglycemic before any chocolate sign appears, and the treatment is dextrose, not decontamination alone. If the package says sugar-free, read the ingredients for xylitol, birch sugar or "sugar alcohol" and say so on the phone. Cats are not at risk from xylitol, which is one of the few places where the cat is the easier patient. And if the real question is the everyday one — what a dog can share from a plate, and how much of it — [the apples guide](can-dogs-eat-apples-safely.html) sets out the 10% treat budget that keeps a square of chocolate a treat rather than a habit.
+**Days 1 to 7.** Vacuum daily. The vibration pulls pre-emerged adults out of their cocoons, which is exactly what you want while the dog is protected: every flea that hatches and jumps onto a treated dog dies within hours, usually before it lays. Keep counting with the comb; the numbers should fall, then bump again.
 
-### Cats, and the rest of the house
+**Weeks 2 to 6.** Expect a second wave. VCA is explicit that seeing fleas after treatment does not mean the product failed - fleas continue to emerge for weeks to months, and the fix is continuity rather than a new product. This is also the window when people give up and buy a fogger. A fogger has its place in a heavy infestation, but the room has to be empty of pets and people for 12 to 24 hours, and it does nothing about the cocoons that will open next month.
 
-There are no published methylxanthine thresholds for cats, because the cases are rare and the data is thin. The same arithmetic is still the best available approximation, and it lands harder: a 10 lb (4.5 kg) cat is the same denominator as a 10 lb dog, and cats do not taste sweetness but will still eat butter, cream and chocolate mousse. The fat is often the bigger problem in a cat, and pancreatitis in cats is quiet and serious.
+**Months 1 to 6.** Keep every pet on prevention for **three to six months after the last flea is seen**, which is how long the remaining life stages can take to work through. Treat the yard only where it makes sense - shaded, damp spots, under decks, the dog's favorite digging corner - and discourage the raccoons and opossums that seed it.
 
-The practical difference is not the dose, it is the accessibility. Cats do not counter-surf for chocolate, they walk on the counter and knock it down, and a cat that has licked a bowl of chocolate ganache has taken in far less than a dog would. Call if a cat has eaten a visible amount of dark or baking chocolate; watch a cat that licked a spoon.
+**What not to do.** Do not split one dog's dose between two dogs, do not use a dog product on the cat, do not rely on a flea shampoo (it kills what is on the dog for a few hours and nothing else), and do not stop everything once the itching stops.
 
-### So it happens once
+### When the product is not the problem
 
-December is the busiest month for this, and not because the chocolate changes: the same weeks that bring [cold-weather walks](how-cold-is-too-cold-for-dogs.html) bring tins, gift boxes and visitors who put a bag down by the door. The prevention that works is boring and specific. Chocolate goes in a closed container on a shelf above the dog's jump height — not the coffee table, not the bedside, not the low pantry shelf where the baking supplies live. Gift bags and boxes are unpacked onto a counter or a table, never the floor. Advent calendars come down from the mantel at night, because the foil doors are the perfect size for a dog to investigate. Halloween buckets live on a high shelf, not in a child's room. Handbags, backpacks and coat pockets are hung up, since a wrapped chocolate in a coat pocket is the most common single-ingestion story in the emergency room.
+Three things account for most "the medicine stopped working" stories, and none of them is resistance.
 
-Two habits do most of the work. The first is that the dog is taught "leave it" and "drop it" with something better on offer, so the wrapper can be traded rather than chased. The second is that the house has one chocolate shelf, and everyone in the house knows where it is. A dog cannot eat what is behind a closed door.
+**A missed or late dose.** A week late is a week of eggs. The calendar section exists for this reason.
 
-If it does happen again, the sequence is the same as it was tonight: wrapper, weight, division, call. The number is what makes it manageable. Everything else — the guilt, the mess, the ruined evening — is noise around four lines of arithmetic.
+**An untreated animal.** One cat, one visiting dog, one foster kitten: fleas complete their cycle on the untreated pet and return to the treated one. Every animal in the house, same day.
 
-::: photo | assets/src/choc-shelf.jpg | A tall cream kitchen cupboard with a brass latch, the door open on a sealed glass jar and foil-wrapped packets on the top shelf, warm afternoon light across the wood. | Height and a latch do more than any amount of training. The shelf is the intervention; the training is the backup. | Illustration: PawCare Guide
+**A bath, a swim, or a counterfeit.** Some spot-ons lose strength with frequent bathing; check the label's water rule before a lake weekend. And VCA warns about counterfeit or improperly imported products that do not meet U.S. standards - the box that arrived from an unfamiliar seller at half price is a real risk category, not a bargain.
+
+Genuine resistance is the story people expect and the one the evidence supports least. VCA's current position is that fleas developed resistance to older organophosphates, pyrethroids and carbamates, but that there is no evidence of resistance to modern products, particularly the monthly ones that pair an adulticide with an insect growth regulator. If a modern product is failing in your house, look at the schedule and the other pets before the parasite.
+
+### When it is an emergency
+
+**After a product.** Drooling, vomiting, wobbliness, muscle tremors, a seizure, swelling or hair loss at the application site, or a dog that is suddenly dull: bathe off a topical with mild dish soap if the label allows it, and call your vet or a poison line. The ASPCA Animal Poison Control Center is at (888) 426-4435 and the Pet Poison Helpline at (855) 764-7661; both may charge a consultation fee. Bring the package.
+
+**The isoxazoline caution.** The chews in this article - afoxolaner, fluralaner, sarolaner, lotilaner - belong to one drug class, and the FDA has asked manufacturers to flag the potential for **muscle tremors, ataxia and seizures** on their labels since 2018. Most dogs never have a reaction, and the FDA still considers the class safe and effective; the specific caution is for dogs with a history of seizures or neurological disease, who should be started on one of these only with a vet's agreement. Trembling after a dose is the one symptom that should never be waited out - the [shaking guide](why-is-my-dog-shaking.html) separates the harmless reasons from the ones that need a clinic.
+
+**Flea allergy is a medical condition, not an infestation.** A dog that chews its lower back raw and loses hair above the tail can be reacting to a single flea bite. That dog needs strict, uninterrupted prevention plus a vet's plan for the skin - no amount of extra shampoo substitutes.
+
+### Puppies, small pets and the rest of the house
+
+Minimum ages and weights are on the labels for a reason, and they differ by product: 7 weeks for a collar and for K9 Advantix II, 8 weeks for most chews, 6 months for Bravecto. A puppy under the minimum is not a smaller dose; it is a different decision, made with a vet.
+
+At the other end, the isoxazoline chews have not been evaluated in breeding, pregnant or lactating dogs, and the same is true of several topicals. That is a conversation, not a prohibition.
+
+And a caution that gets missed: **"pet" is not one category.** Products labeled for dogs are not interchangeable with cats, and the same goes for rabbits, ferrets, guinea pigs and birds, who can be far more sensitive than either. Permethrin is the obvious example, but not the only one - imidacloprid and fipronil products carry species-specific labels too. Read the species line before the weight line.
+
+::: card | The cabinet card
+Print this and tape it inside the cabinet where the boxes live.
+
+- **Days, not dates**: dose every 30 days (or every 84 for a 12-week chew). A year needs 12.2 monthly doses, 4.35 quarterly ones, 1.5 collars.
+- **Weigh the dog** at every vet visit and buy the band that matches. Never split a chew.
+- **Every pet, same day**: dogs on dog products, cats on cat products, no exceptions and no sharing.
+- **No permethrin near a cat.** Check the active ingredients, not the front of the box.
+- **Tick check** after every walk in grass or woods: toes, ears, armpits, under the collar.
+- **A tick that was attached** means 30 days of watching for fever and lameness.
+- **An adverse reaction** is a phone call now, not tomorrow.
+:::
 
 ### Frequently asked questions
 
-### How much chocolate is lethal to a dog?
+### Do dogs really need flea and tick prevention in winter?
 
-The published oral LD50 for theobromine and caffeine in dogs is 100–200 mg/kg. For milk chocolate that works out at roughly 1 oz per lb of body weight, so a 25 lb dog would need about 25 oz (700 g), and for unsweetened baking chocolate about 0.1 oz per lb, or 2.5 oz (70 g) for the same dog. Deaths are uncommon below those doses, but severe signs and seizures begin far earlier, at 60 mg/kg, which is why the lethal figure is the wrong one to plan around.
+In most of the United States, yes - and indoors especially. Flea development needs 55 to 89 °F (13 to 32 °C) and 50 to 92% humidity, which describes a heated house in January better than it describes a lawn in July; VCA notes that carpets and central heating support year-round flea growth. Ticks are active above roughly 40 °F (4.4 °C), and a mild winter brings them out earlier. The exceptions are genuine: a dog in a cold, dry climate with no indoor flea history and no travel may reasonably run a shorter season, decided with a vet.
 
-### My dog ate one chocolate chip. Should I worry?
+### How often should I give flea and tick medicine?
 
-Almost certainly not. A single milk chocolate chip weighs about 0.5 g and carries roughly 1 mg of methylxanthines; in a 25 lb dog that is about 0.08 mg/kg, some 250 times below the first-sign line. A handful is still small. The cases that matter are dark chocolate, baking chocolate, cocoa powder, and any amount in a dog under 10 lb (4.5 kg), where the same handful divides by a much smaller number.
+Every 30 days for a monthly product, every 84 days for Bravecto, and every 8 months for a Seresto collar - counted from the last dose, not from a date on the calendar. Twelve monthly doses cover 360 days of a 365-day year, and dosing on the 1st of each month leaves seven intervals of 31 days. Set a repeating reminder for 30 days after the last dose and let the date drift.
 
-### How long after eating chocolate do symptoms appear?
+### Can I use dog flea medicine on my cat?
 
-Usually within six to twelve hours, and sometimes as early as two. That delay is why a dog that looks fine an hour later has not been cleared. Signs can persist for 24 to 72 hours because theobromine's half-life in dogs is about 17.5 hours.
+No. Permethrin spot-ons labeled for dogs can be fatal to cats: in a series of 286 exposures, 96.9% of cats developed signs, 43.7% had convulsions and 10.5% died. Cats also absorb it by grooming a treated dog or sharing its bed, which is why the labels tell you to keep cats away for 24 hours. Use a cat-labeled product on the cat.
 
-### Can I make my dog vomit at home?
+### My dog still has fleas after treatment. Is the product failing?
 
-Only if a veterinarian or a poison service tells you to. Inducing vomiting at home risks aspiration pneumonia, especially in a dog that is already agitated or uncoordinated, and hydrogen peroxide causes esophageal and stomach injury. Clinics can still induce vomiting several hours after ingestion because chocolate absorbs slowly, so the window is not as short as it feels.
+Usually not. Most products kill the flea after it bites, so a live flea on a treated dog can be hours from death, and newly emerged adults keep appearing from cocoons for weeks to months. Check three things first: was the last dose on time, is every other pet treated, and has the dog been bathed or swum since. If all three are fine and the numbers are not falling after six weeks, talk to your vet about the product and local resistance.
 
-### Is white chocolate safe for dogs?
+### Do flea pills or spot-ons work faster?
 
-It contains almost no methylxanthines — 0.04 mg per gram — so it is not a chocolate toxicity case in any realistic amount. It is still a large fat and sugar load that can cause vomiting, diarrhea or pancreatitis, and sugar-free white chocolate may contain xylitol, which is far more dangerous.
+Orals work faster. Capstar kills adult fleas within 30 minutes, and the isoxazoline chews start killing within a few hours of the dose. Topicals and collars take longer to reach full strength, and collars need about 48 hours before new ticks are repelled or killed, but they add contact kill and, for flumethrin, repellency. Fastest is not the same as best: a chew that kills in four hours still protects for a month.
 
-### Is dark chocolate worse than milk chocolate?
+### How long does a tick have to be attached to transmit Lyme disease?
 
-Yes, by roughly 2.5 to 6 times per gram, and more than that at high cacao percentages. Semisweet and dark chocolate carry 5.3–5.6 mg per gram against milk chocolate's 2.3 mg, and an 85% bar is higher still. A single 3.5 oz (101 g) bar of 70–85% chocolate is 891 mg — a seizure-band dose for a 25 lb dog.
+More than 24 hours in most cases, according to the CDC, with the FDA putting the usual window at 36 to 48 hours. Anaplasma can move in about 12 hours. That is the argument for a daily check and prompt removal rather than a wait for symptoms - and for keeping the tick, because identification helps if the dog gets sick.
 
-### My dog ate chocolate and seems fine. Can I wait?
+### Is a flea collar enough on its own?
 
-Do the arithmetic first. Under 20 mg/kg in a healthy adult dog with no signs, waiting and watching is reasonable after a phone call. At 40 mg/kg or more, or in a puppy, a senior, or a dog under 15 lb (7 kg) with dark chocolate, go now — the dog looks fine because signs have not started yet, not because the dose is small.
+It can be, for a dog that is bathed no more than once a month and lives in a house without a heavy flea history. The 8-month duration assumes that; the label drops flea control to 5 months and tick control to 7 for dogs that swim or are bathed more often. A collar is also the only common form that repels ticks rather than waiting for them to bite, which some owners value more than the price difference.
 
-### Does milk or water help?
+### What if my dog vomits right after the chew?
 
-Water is useful for a dog that is vomiting or dehydrated, and it is what the clinic will give intravenously in volume. Milk does not bind or neutralize anything and adds fat. There is no home food or drink that reduces the methylxanthine dose; only time and, in the clinic, decontamination and supportive care do that.
+It depends on the product and the timing. NexGard says to redose with another full chew if vomiting happens within two hours of the dose, and Credelio says the same for vomiting within the hour; Bravecto is given with food, and its label says nothing about redosing, so ask the vet rather than repeating it on a guess. For a dog that reliably spits out chews, a topical is not a defeat.
 
-### What if my dog ate brownies or chocolate chip cookies?
+### FAQ
+Q: Do dogs really need flea and tick prevention in winter?
+A: In most of the United States, yes – and indoors especially. Flea development needs 55 to 89 °F (13 to 32 °C) and 50 to 92% humidity, which describes a heated house in January better than it describes a lawn in July; VCA notes that carpets and central heating support year-round flea growth. Ticks are active above roughly 40 °F (4.4 °C), and a mild winter brings them out earlier. The exceptions are genuine: a dog in a cold, dry climate with no indoor flea history and no travel may reasonably run a shorter season, decided with a vet.
 
-Calculate from the chocolate in the recipe, not the weight of the baked good. A brownie square is about 45 mg and a chocolate chip cookie about 23 mg, so a 25 lb dog needs about five squares or ten cookies to reach 20 mg/kg — and by then the fat and sugar are a problem of their own. If the batch used baking chocolate or cocoa powder, it is a much higher dose than the same weight of chips suggests.
+Q: How often should I give flea and tick medicine?
+A: Every 30 days for a monthly product, every 84 days for Bravecto, and every 8 months for a Seresto collar – counted from the last dose, not from a date on the calendar. Twelve monthly doses cover 360 days of a 365-day year, and dosing on the 1st of each month leaves seven intervals of 31 days. Set a repeating reminder for 30 days after the last dose and let the date drift.
+
+Q: Can I use dog flea medicine on my cat?
+A: No. Permethrin spot-ons labeled for dogs can be fatal to cats: in a series of 286 exposures, 96.9% of cats developed signs, 43.7% had convulsions and 10.5% died. Cats also absorb it by grooming a treated dog or sharing its bed, which is why the labels tell you to keep cats away for 24 hours. Use a cat-labeled product on the cat.
+
+Q: My dog still has fleas after treatment. Is the product failing?
+A: Usually not. Most products kill the flea after it bites, so a live flea on a treated dog can be hours from death, and newly emerged adults keep appearing from cocoons for weeks to months. Check three things first: was the last dose on time, is every other pet treated, and has the dog been bathed or swum since. If all three are fine and the numbers are not falling after six weeks, talk to your vet about the product and local resistance.
+
+Q: Do flea pills or spot-ons work faster?
+A: Orals work faster. Capstar kills adult fleas within 30 minutes, and the isoxazoline chews start killing within a few hours of the dose. Topicals and collars take longer to reach full strength, and collars need about 48 hours before new ticks are repelled or killed, but they add contact kill and, for flumethrin, repellency. Fastest is not the same as best: a chew that kills in four hours still protects for a month.
+
+Q: How long does a tick have to be attached to transmit Lyme disease?
+A: More than 24 hours in most cases, according to the CDC, with the FDA putting the usual window at 36 to 48 hours. Anaplasma can move in about 12 hours. That is the argument for a daily check and prompt removal rather than a wait for symptoms – and for keeping the tick, because identification helps if the dog gets sick.
+
+Q: Is a flea collar enough on its own?
+A: It can be, for a dog that is bathed no more than once a month and lives in a house without a heavy flea history. The 8-month duration assumes that; the label drops flea control to 5 months and tick control to 7 for dogs that swim or are bathed more often. A collar is also the only common form that repels ticks rather than waiting for them to bite, which some owners value more than the price difference.
+
+Q: What if my dog vomits right after the chew?
+A: It depends on the product and the timing. NexGard says to redose with another full chew if vomiting happens within two hours of the dose, and Credelio says the same for vomiting within the hour; Bravecto is given with food, and its label says nothing about redosing, so ask the vet rather than repeating it on a guess. For a dog that reliably spits out chews, a topical is not a defeat.
+
+Sources:
+- Centers for Disease Control and Prevention, "How Lyme Disease Spreads", updated September 2024 - https://www.cdc.gov/lyme/causes/index.html
+- CDC, "Tick Bite: What to Do", November 2021 (PDF) - https://www.cdc.gov/ticks/pdfs/FS_TickBite-508.pdf
+- U.S. Food and Drug Administration, "Ticks and Lyme Disease: Symptoms, Treatment, and Prevention", July 2024 - https://www.fda.gov/consumers/consumer-updates/ticks-and-lyme-disease-symptoms-treatment-and-prevention
+- VCA Animal Hospitals, "Flea Control in Dogs" - https://vcahospitals.com/know-your-pet/flea-control-in-dogs
+- Cornell University College of Veterinary Medicine, "Fleas" - https://www.vet.cornell.edu/departments-centers-and-institutes/riney-canine-health-center/canine-health-topics/fleas
+- Merck Veterinary Manual, "Fleas in Dogs and Cats", reviewed April 2026 - https://www.merckvetmanual.com/integumentary-system/fleas-and-flea-allergy-dermatitis/fleas-in-dogs-and-cats
+- Silverman J, Rust MK, Reierson DA, "Influence of Temperature and Humidity on Survival and Development of the Cat Flea", Journal of Medical Entomology 18:78-83, 1981 - https://doi.org/10.1093/jmedent/18.1.78
+- Rust MK, "Feline Flea and Tick Control", technical monograph, Hartz (life-cycle and temperature-humidity figure) - http://www.hartz.com/wp-content/uploads/2017/04/Hartz_Feline_Monograph.pdf
+- DailyMed, "BRAVECTO (fluralaner) chewable tablet for dogs", label updated November 2026 - https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1fcbf232-cfd4-481e-ba9b-6251b7b468d7
+- DailyMed, "NexGard (afoxolaner) chewables" - https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a668d223-47a3-46b7-b642-f2de0dca6ab5
+- DailyMed, "NexGard Plus (afoxolaner, moxidectin, pyrantel) chewable tablets", updated April 2026 - https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1eb7bc46-cac9-47d2-bbdc-6801690dfbc4
+- DailyMed, "Simparica Trio (sarolaner, moxidectin, pyrantel) chewable tablets", updated May 2025 - https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0f83bcf4-7e89-479f-a980-4cb40456ee78
+- DailyMed, "Capstar (nitenpyram) tablets" - https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=76f4edc6-a841-4f93-abf1-db72251d1282&type=display
+- U.S. EPA, "Seresto Large Dog and Seresto Small Dog" label, EPA Reg. No. 11556-155, amended July 2023 (PDF) - https://www3.epa.gov/pesticides/chem_search/ppls/011556-00155-20230713.pdf
+- U.S. EPA, "Frontline Plus for Dogs" label, EPA Reg. No. 65331-5 - https://www3.epa.gov/pesticides/chem_search/ppls/065331-00005-20160511.pdf
+- U.S. EPA, "K9 Advantix II Large Dog" label, EPA Reg. No. 11556-143, February 2022 (PDF) - https://www3.epa.gov/pesticides/chem_search/ppls/011556-00143-20220214.pdf
+- FDA Center for Veterinary Medicine, "Fact Sheet for Pet Owners and Veterinarians about Potential Adverse Events Associated with Isoxazoline Flea and Tick Products" - https://www.fda.gov/animal-veterinary/animal-health-literacy/fact-sheet-pet-owners-and-veterinarians-about-potential-adverse-events-associated-isoxazoline-flea
+- Sutton NM, Bates N, Campbell A, "Clinical effects and outcome of feline permethrin spot-on poisonings reported to the Veterinary Poisons Information Service", Journal of Feline Medicine and Surgery 9:335-339, 2007 - https://pmc.ncbi.nlm.nih.gov/articles/PMC10822630/
+- ASPCA Animal Poison Control Center, "Permethrin spot-on toxicoses in cats", Veterinary Emergency and Critical Care 10:103-106, 2000 (PDF) - https://www.aspcapro.org/sites/default/files/d-veccs_april00_0.pdf
+- American Kennel Club, "Keep Your Dog Safe From Fleas and Ticks With 11 Prevention Tips" - https://www.akc.org/expert-advice/health/flea-and-tick-prevention-tips/
+- PetMD, "The Complete Guide to Flea and Tick Prevention and Treatment for Dogs", reviewed by Lauren Jones, VMD - https://www.petmd.com/dog/general-health/flea-and-tick-prevention-and-treatment-dogs
+- PetMD, "Credelio and Credelio Quattro for Dogs", reviewed by Molly Price, DVM - https://www.petmd.com/pet-medication/credelio-for-dogs
+
+---
+
+## How Much Should I Feed My Dog? A Calorie Chart by Weight
+
+URL: https://eomblog.com/posts/how-much-should-i-feed-my-dog.html
+Published: 2026-12-14  |  Last reviewed: 2026-12-14  |  Category: Nutrition
+Summary: A 22 lb (10 kg) dog needs about 470–630 calories a day. The chart by weight, the label math, and the waist check that decides the real portion.
+
+### Key points
+- A healthy adult dog in good body condition needs roughly 470–630 calories a day for every 22 lb (10 kg) of body weight. That is about 1.3–1.8 cups of a 360 kcal/cup kibble, split into two meals.
+- The feeding chart on the bag is a starting point written for active, intact dogs, and it is often 20–30% too generous for a spayed dog that sleeps on the couch. Weigh the food in grams instead of scooping it, and let the body condition score decide whether the amount is right.
+- Check three places every couple of weeks: the ribs under a thin layer of fat, the waist seen from above, and the belly tuck from the side. A score of 4 or 5 out of 9 is the goal; each point above 5 is roughly 10–15% of body weight.
+
+The scoop that comes with the bag is not a measuring device. It is a suggestion, and a generous one, sized around the kind of dog that competes in field trials rather than the one asleep on the sofa. That dog does not exist in most houses. What lives in most houses is a neutered adult who gets two walks and a nap, and who will eat whatever the scoop holds, every time, with an enthusiasm that makes the amount feel like care.
+
+So the weight arrives slowly. A dog does not gain four pounds in a week; it gains them across a winter of a little extra at each meal, and the collar gets let out a notch somewhere in February with no obvious cause. The reverse happens too, especially in puppies and older dogs, and it is easier to miss because a thin dog still runs.
+
+This is the part of feeding that is actually measurable. Below are the calorie numbers by body weight, the arithmetic for one particular dog, the reason the bag disagrees with both, and the one check at home that settles the argument. There is a card at the end to print and stick inside the cabinet where the food lives.
+
+### How many calories a dog needs
+
+In the United States the unit is the kilocalorie, written kcal on a pet food label and spoken as "calorie" by everyone who feeds a dog. A 22 lb (10 kg) dog at a healthy weight needs somewhere between **470 and 630 kcal a day**, depending on how it lives. That is the whole answer, and the rest of this section is why the range is that wide and which end your dog belongs on.
+
+| Weight | Calories a day | Cups at 360 kcal/cup | Treats, at 10% |
+| --- | --- | --- | --- |
+| 11 lb (5 kg) | 280–370 kcal | 0.8–1.0 cups | 28–37 kcal |
+| 22 lb (10 kg) | 470–630 kcal | 1.3–1.8 cups | 47–63 kcal |
+| 44 lb (20 kg) | 790–1,060 kcal | 2.2–2.9 cups | 79–106 kcal |
+| 66 lb (30 kg) | 1,080–1,440 kcal | 3.0–4.0 cups | 108–144 kcal |
+| 88 lb (40 kg) | 1,340–1,780 kcal | 3.7–4.9 cups | 134–178 kcal |
+
+Two published methods sit behind those columns, and it is worth knowing both because they explain why every chart online disagrees with every other one.
+
+The **low end** comes from the World Small Animal Veterinary Association's table of calorie ranges for an average healthy adult dog in ideal body condition: 470–590 kcal for a 10 kg dog, 790–993 for a 20 kg dog. Those numbers are calculated for a dog that is neither working nor sedentary, and they are the closest thing to a consensus starting point in veterinary practice.
+
+The **high end** comes from the resting energy requirement (RER) multiplied by 1.6, the factor Merck and the AAHA guidelines give for a neutered adult. The same 10 kg dog comes out at 630 kcal. For an intact adult the factor is 1.8, which lands at 709.
+
+Both are defensible. They can differ by about a third for the same dog, which is the honest size of the uncertainty in the question. Rather than pick a winner, treat the gap as the range you are working inside, and use the waist to decide where in it your dog sits. A dog that holds 4 or 5 out of 9 on the body condition scale at 500 kcal is a 500 kcal dog, whatever a table says.
+
+::: figure | food-weights | Four dogs, four daily ranges | The calories a day by body weight, in kilocalories, and in cups of a food with 360 kcal per cup. | Ranges combine the WSAVA table for an average healthy adult with the 1.6 × RER figure for a neutered adult. Cups assume 360 kcal per cup, a common density for adult chicken-and-rice kibble; check the bag, because 300 and 450 kcal per cup both exist.
+
+### The arithmetic, for one dog
+
+Charts are for reading; the formula is for your dog. It has two steps and needs a calculator once.
+
+**Step one, the resting energy requirement.** This is what the body burns doing nothing at all:
+
+> RER = 70 × (body weight in kg)^0.75
+
+For a 22 lb (10 kg) dog: 10^0.75 (ten raised to the three-quarter power) is 5.62, so 70 × 5.62 = **394 kcal a day**. There is a shortcut, 30 × kg + 70, which gives 370 for this dog; Merck limits it to dogs between 4.4 and 99 lb (2 and 45 kg) because it overestimates for very large dogs and underestimates for toy breeds.
+
+**Step two, the life-stage factor.** Multiply the RER by the number that describes the dog in front of you:
+
+| The dog | Multiply RER by | At 22 lb (10 kg) |
+| --- | --- | --- |
+| Puppy under 4 months | 3.0 | 1,180 kcal |
+| Puppy over 4 months | 2.0 | 790 kcal |
+| Intact adult | 1.8 | 710 kcal |
+| Neutered adult | 1.6 | 630 kcal |
+| Inactive, or prone to weight gain | 1.4 | 550 kcal |
+| Losing weight | 1.0, at the target weight | 360–390 kcal |
+| Working dog, light to moderate | 1.6–5.0 | 630–1,970 kcal |
+| Pregnant, final three weeks | 3.0 | 1,180 kcal |
+
+For the 22 lb neutered dog, 394 × 1.6 = **630 kcal a day**. Divide by the calories in a cup of its food and the portion falls out: at 360 kcal/cup that is 1.75 cups, or about 1¾ cups, in two bowls.
+
+Now the part most charts leave out. Merck's own chapter says any given dog may need as much as **30% more or less** than the calculation for its weight, and the Pet Nutrition Alliance puts individual variation at up to **50%**. Two Labradors of the same weight, fed the same food, can differ by a cup a day and both be right. The formula is a starting point with a decent aim; the dog is the experiment.
+
+::: photo | assets/src/food-scale.jpg | Two hands tip dry kibble from a stainless measuring cup onto a small digital kitchen scale on a pale oak counter, a linen notebook and pencil beside it. | A day's food weighed once, in grams, removes the largest error in home feeding before the dog ever reaches the bowl. | Illustration: PawCare Guide
+
+### Why the bag says more than your dog needs
+
+The feeding chart on the back of the bag is not a lie. It is an answer to a different question.
+
+Those charts are written for **active adult dogs**, and in practice the reference animal is intact. Spaying or neutering lowers energy needs by roughly **20–30%**, which means a neutered dog eating the middle of the bag's range can be a quarter over its requirement before anyone adds a biscuit. The weight bands are also wide: a single row covering 3–12 lb (1.4–5.4 kg) asks a 4 lb Chihuahua and an 11 lb terrier to share a portion. And the scoop that comes in the bag is a size of its own, usually filled heaped, so it rarely matches the cup the chart had in mind.
+
+Then there is the cup itself. A cup is a volume, and kibble is a shape that does not pack the same way twice. In a 2019 study at the University of Guelph, 100 dog owners were asked to measure ¼, ½ and 1 cup of the same dry food with a dry-food cup, a liquid measuring cup or a commercial scoop. Their portions were off by as much as **48% under to 152% over** the correct weight, and accuracy got worse at small volumes, which is exactly the size of portion a small dog gets. An earlier study, using the cups that come in the bag, found portions up to 80% over the intended weight.
+
+Ten percent over, every day, for a year, is several pounds. The study's own recommendation was blunt: weigh the food. A $15 kitchen scale, the same one used for flour, closes the gap in about four seconds a day.
+
+| How you measure | What it costs you |
+| --- | --- |
+| The scoop in the bag, heaped | Usually 10–30% over, and it varies by who fills it |
+| A dry-food measuring cup, leveled | Closer, still 5–15% off at small volumes |
+| Any cup, dipped from a bin | The widest spread of all, because the packing changes |
+| A kitchen scale, in grams | The weight on the label, to the gram |
+
+A cup of most adult kibble weighs **3.5 to 4.5 oz (100 to 130 g)**. Weigh one cup once, write the number on the lid, and from then on the daily portion is a gram figure that does not change with who is feeding the dog.
+
+::: figure | food-steps | Four steps, once | Read the label, weigh a day's food, split it into meals, recheck in two weeks. | The only step that needs to happen more than once is the last one. A dog's requirement drops with age and rises with cold weather and work, so the number that was right in spring can be 10% off by winter.
+
+### The check that outranks the calculator
+
+Body condition scoring is the veterinary answer to "what should this dog weigh", and it exists because weight alone does not say much. A tall 60 lb dog can be thin while a short, heavy-boned 60 lb dog is carrying extra weight. What the score measures is fat cover, by eye and by hand, on a nine-point scale where **4 and 5 are ideal** for dogs.
+
+You can do it in under a minute, with your hands and a mirror:
+
+1. **Run flat fingers along both sides of the chest.** You should find the ribs under a thin layer of fat, the way you find the bones on the back of your own hand. Not visible, not buried.
+2. **Look down at the dog from above,** standing square. There should be a waist, an inward curve behind the rib cage. A straight line from rib to hip is the first sign of extra weight.
+3. **Look from the side.** The belly should tuck up from the end of the rib cage toward the hind legs, not run level or sag.
+4. **Feel the base of the tail and the loin.** Soft pads there are fat, not fur.
+
+::: figure | food-bcs | The nine-point score, in one strip | Where the ribs, waist, and tuck put a dog on the scale veterinarians use. | Descriptions follow the AAHA 2021 body condition score resource. The score is a range, not a diagnosis: a dog with heavy bone or a thick coat can sit one point off what the ribs suggest, which is why the hands matter as much as the eye.
+
+The arithmetic that makes this useful: **each point above 5 is roughly 10–15% of body weight**. A dog at 7 is carrying 20–30% more than its ideal. So a 55 lb (25 kg) dog at 7 has an ideal weight near **42–46 lb (19–21 kg)**, and that is the weight to calculate calories for, not the current one. For a dog at 8 or 9, the road is longer and worth doing with a vet.
+
+This is not a cosmetic question. In the Association for Pet Obesity Prevention's 2022 survey, **59% of dogs** examined by veterinary professionals in the United States were overweight or had obesity, and more than a third of the owners of those dogs had described them as normal, ideal or thin. The gap between what we see and what is there is the whole problem, and it is why the check is done with hands in a published protocol rather than by glance.
+
+::: photo | assets/src/food-ribs.jpg | A hand rests flat against the side of a medium brown short-haired dog, fingers feeling for the ribs behind the front leg. | Fingers, not eyes. Ribs you can find without pressing are ribs at a healthy cover; ribs you can see across the room are a dog to weigh, not a dog to praise. | Illustration: PawCare Guide
+
+::: photo | assets/src/food-waist.jpg | A slim gray-brown short-haired dog stands squarely on a pale oak floor, photographed from directly above, with a clear waist behind the rib cage. | From above, the outline should narrow behind the ribs and widen again at the hips. This dog has a waist; a dog with none has a straight back from shoulder to tail. | Illustration: PawCare Guide
+
+### From calories to cups
+
+Every bag states its energy density somewhere, and finding it is the one label skill worth learning.
+
+Look for a line that reads **"3,600 kcal/kg"** or **"360 kcal/cup"** or, on older labels, **"metabolizable energy (ME) 3,600 kcal/kg"**. The guaranteed analysis above it, with protein and fat percentages, does not tell you the calories and cannot be used to work them out.
+
+If the label gives kcal per kilogram, convert with the weight of a cup:
+
+> kcal per cup = (kcal per kg × grams per cup) ÷ 1,000
+
+A food at 3,800 kcal/kg, with a cup that weighs 110 g, is (3,800 × 110) ÷ 1,000 = **418 kcal per cup**. A 22 lb dog at 630 kcal then gets 1.5 cups a day, not the 1.75 the earlier example assumed. Same dog, different food, different scoop.
+
+| Food | Energy, typically | What it means for a 22 lb (10 kg) dog |
+| --- | --- | --- |
+| Dry kibble | 300–450 kcal/cup | 1.1–2.1 cups a day; the bag's number decides |
+| Canned food | 70–90 kcal per 3 oz (85 g) can | 5–9 cans if fed alone, which is why most people mix |
+| Fresh-cooked diets | 35–50 kcal per oz (28 g) | 9–18 oz a day, weighed, not scooped |
+| Training treats | 2–5 kcal each | 10–30 a day inside the treat budget |
+| Dental chews | 50–120 kcal each | One chew can be a meal's worth of calories |
+
+**How many meals.** Two a day suits most adult dogs: it spreads the load, keeps hunger quieter, and gives an owner two chances to notice a missing appetite. Puppies eat three or four times a day until roughly 4–6 months, then two. One large meal a day is a risk factor for gastric dilatation-volvulus in deep-chested breeds, and Cornell's guidance for prevention is two or more smaller meals, with no hard exercise in the hour after eating. Free-feeding a bowl all day works for a few dogs and fails for most, because it hides the total and makes a second dog's intake impossible to read.
+
+**Mixing wet and dry** is fine as long as both are counted. A half-can of food at 40 kcal plus 400 kcal of kibble is a 440 kcal day. Water content differs enormously between the two, which is why a dog on wet food drinks less; the [water guide](how-much-water-should-a-dog-drink.html) covers how to check that side of the bowl.
+
+**Check the adequacy statement before trusting any number.** Somewhere on the bag is a sentence naming AAFCO and a life stage, such as "formulated to meet the nutritional levels established by the AAFCO Dog Food Nutrient Profiles for maintenance." That sentence is what makes the calories complete rather than merely filling, and a food labeled for "all life stages" or "growth" is the one a puppy needs. If you are changing foods, do it over seven days, mixing a quarter of the new food in at first, so the gut has time to adjust and you can see whether the dog's appetite and stool follow.
+
+::: card | The kitchen card
+Print this and stick it inside the cabinet where the food lives.
+
+- **RER**: 70 × (weight in kg)^0.75. **Neutered adult**: × 1.6. **Intact**: × 1.8. **Puppy under 4 months**: × 3.
+- **Portion**: daily calories ÷ kcal per cup on the bag = cups a day. Weigh it in grams once and write the number down.
+- **Body condition**: ribs under a thin layer, a waist from above, a tuck from the side. 4–5 out of 9.
+- **Adjust**: 10% up or down, then two weeks before judging.
+- **Treats**: 10% of the day's calories, out of the day's total.
+- **Cups lie**: one cup of kibble is 3.5–4.5 oz (100–130 g), and a scoop is looser than any cup.
+:::
+
+### Puppies, seniors, and the dog that needs to lose weight
+
+**Puppies** are the one group where underfeeding is as common a mistake as overfeeding. A puppy under 4 months needs about **3 × RER**, which for a 22 lb puppy is 1,180 kcal a day, and a puppy over 4 months needs 2 × RER. A smaller example: a 10 lb (4.5 kg) puppy at 3 months needs 70 × 4.5^0.75 × 3, or about **650 kcal a day**, which is roughly double what the same dog will need once it is grown and neutered. Feed a diet labeled for growth, and for a large or giant breed use a large-breed growth formula until at least 12–18 months; the calcium and calorie balance in those diets is designed to protect developing joints. Free-feeding a puppy is the usual route to a fat adult.
+
+**The long game.** In a 14-year study of 48 Labrador Retrievers, the dogs fed 25% less than their littermates had a median lifespan of **13.0 years** against **11.2** in the group fed freely, and they reached treatment for chronic disease later. That is the strongest evidence there is that keeping a dog lean is not vanity.
+
+**Seniors** usually need **10–20% fewer calories** than they did at age 5, because lean muscle falls before body weight does. The trap is cutting food for a dog that is losing muscle, not fat: feel the spine and the muscles beside it, and if the muscle is going, the answer is a protein-adequate senior diet and a vet visit, not a smaller bowl.
+
+**A dog that needs to lose weight** should lose **1–2% of body weight per week**, which for a 55 lb dog is about 0.5–1 lb. The AAHA protocol is to calculate the RER at the *ideal* weight and feed about **80% of it**, or simply to cut 10–20% from what the dog eats now if the current intake is known and stable. Recheck every two weeks. If the loss stalls, cut another 10%, and do not go below **60% of the RER at ideal weight** without a veterinary nutritionist, because that is where nutrient gaps and scavenging behavior start.
+
+::: photo | assets/src/food-wait.jpg | A medium brown short-haired dog sits beside an empty cream stoneware bowl on a linen mat in a warm minimal kitchen. | Dinner is a time, not a request. Two measured meals on a schedule turn feeding from a negotiation into a routine. | Illustration: PawCare Guide
+
+### Treats, chews and the 10% line
+
+Treats are food, and the veterinary rule is simple: they should be **less than 10% of the day's calories**, with the other 90% coming from a complete and balanced diet. For a 22 lb dog inside a 470–630 kcal day, that is **47–63 kcal of treats**, total, including the biscuit at the vet's desk and the crust handed under the table.
+
+That budget is smaller than most people expect, because treats are denser than they look. Here are the numbers for what dogs are handed most often, from the WSAVA guide to feeding treats and from typical commercial biscuits:
+
+| Treat | Calories |
+| --- | --- |
+| Small training treat | 2–5 |
+| Cooked chicken breast, 1 oz (28 g) | 47 |
+| Peanut butter, 1 tbsp | 81 |
+| Large biscuit | 85 |
+| Cheddar, 1 oz (28 g) | 120 |
+| Dried pig's ear, 2 oz (56 g) | 242 |
+| Rawhide chew, 6.7 oz (190 g) | 700 |
+
+Read the middle rows again with a 22 lb dog in mind. One large biscuit is more than the dog's entire daily treat allowance. A tablespoon of peanut butter, the standard vehicle for a pill, is 81 kcal, which is more than the whole treat budget of a 22 lb dog. A single rawhide chew is 700 kcal, or a full day of food in something the dog finishes in an hour.
+
+The fixes are unglamorous and they work: break training treats into quarters, use part of the weighed daily kibble as the training reward, keep the high-value items for the vet and the nail trim, and count the chew in the day rather than adding it after dinner. A few wedges of apple cost a fraction of a biscuit's calories, which is why the [apple guide](can-dogs-eat-apples-safely.html) does the portion math for the fruit bowl. If a dog needs to lose weight, the treat budget comes out of the food, not on top of it.
+
+**Cold weather is the other direction.** A dog that spends a winter day outside burns more keeping warm, and the change is large enough to matter for a thin-coated or small dog; the [winter walk guide](how-cold-is-too-cold-for-dogs.html) has the temperature cutoffs and the signs of a dog spending energy faster than it should.
+
+::: figure | food-treats | The 10% jar | Five common treats against the daily treat budget of a 22 lb (10 kg) dog. | Values from the WSAVA guide to feeding treats, plus a typical large commercial biscuit. The dashed line is the 47–63 kcal budget for this size of dog. A rawhide chew at 700 kcal would run off the chart five times over.
+
+::: photo | assets/src/food-treats.jpg | A small cream ceramic dish holding five bone-shaped training treats beside a clear glass jar of dog biscuits on a pale oak counter, a folded linen cloth and a pencil nearby. | Five small treats is a day's budget for a small dog. The jar is where the calories actually live. | Illustration: PawCare Guide
+
+### When the number is a symptom
+
+Feeding is usually the explanation for a weight that moves. Sometimes it is not, and the difference is worth knowing.
+
+**Losing weight while eating well** is the pattern that deserves a vet rather than a bigger bowl. The common causes are dental pain, intestinal parasites, exocrine pancreatic insufficiency, inflammatory bowel disease, diabetes and cancer. A dog that is hungry, thin and eating everything in sight has a medical problem until proven otherwise.
+
+**Gaining weight on very little** is less often a mystery than it feels: free-feeding with another pet, a second breakfast from another household member, a chew nobody counted. Genuine metabolic causes, such as hypothyroidism or Cushing's disease, are real but less common than an uncounted bowl. A dog that is also drinking more, panting, or losing coat should be checked.
+
+**A puppy that is not gaining** on the expected curve belongs at the vet inside a week, not on a different food.
+
+**A dog that stops eating** for 24 hours, or for 12 hours with vomiting or a painful belly, is urgent. Refusal is a symptom, not a preference.
+
+And the slow one: a dog two or three pounds over ideal is at higher risk of arthritis, diabetes, and a shorter life, and the change is invisible day to day. That is the argument for the waist check and the kitchen scale, and for doing both when the dog is still fine.
 
 ### What about cats?
 
-There are no published threshold values for cats. Use the same mg/kg arithmetic with the cat's weight, and call if a cat has eaten visible dark or baking chocolate. Cats are not at risk from xylitol, but they are at risk from the fat, and feline pancreatitis is easy to miss.
+A cat's numbers look different because a cat's body is different. A healthy neutered adult cat needs about **1.2 × RER**, so a 10 lb (4.5 kg) cat comes to roughly **260 kcal a day**, with a practical range of **200–260** depending on activity. Pet food labels for cats are usually read in cans: a 3 oz (85 g) can of wet food is typically **70–90 kcal**, so a 10 lb cat eating canned food alone might eat three cans a day.
 
-### The short version
+Two cat-specific cautions. Cats are easier to overfeed than dogs and harder to slim: the 2022 APOP survey found **61% of cats** overweight or obese. And a cat must never be crash-dieted. When a cat stops eating or loses weight quickly, fat moves to the liver faster than the liver can process it, which causes hepatic lipidosis, a serious and sometimes fatal condition. The safe rate is **0.5–2% of body weight per week**, with a vet involved from the start.
 
-If you take one thing from this guide, take the four-step sequence and the number it produces. Weigh the dog, read the wrapper, multiply grams by milligrams per gram, divide by kilograms. Under 20 mg/kg is usually a phone call and a quiet night. Forty and above is a drive. Sixty and above is a drive with the hazard lights on.
+Wet food does most of the work for cats, because it carries water as well as calories. The same logic as for a dog applies: count the calories, then let the waist answer.
 
-The chocolate is not the emergency. The delay is.
+### Frequently asked questions
+
+### How many cups should I feed my dog?
+
+It depends entirely on the calories in a cup of your food. Take the daily calorie figure for your dog's weight, divide by the kcal per cup on the bag, and you have the answer: a 22 lb (10 kg) dog at 630 kcal gets 1.75 cups of a 360 kcal/cup food, or 1.5 cups of a 418 kcal/cup food. Weigh the first portion in grams so the cups stop drifting.
+
+### How many calories should my dog eat a day?
+
+A healthy adult at ideal weight needs about 470–630 kcal for every 22 lb (10 kg), or 280–370 kcal at 11 lb (5 kg). For an individual number, calculate RER as 70 × (weight in kg)^0.75 and multiply by 1.6 for a neutered adult, 1.8 for an intact one, 3 for a puppy under 4 months, and 2 for a puppy over 4 months.
+
+### Is the feeding chart on the bag wrong?
+
+Not wrong, but written for a different dog: an active adult, usually intact, in a wide weight band. Spaying or neutering cuts energy needs by 20–30%, so a neutered dog fed the middle of the bag's range can be well over its requirement. Treat the chart as a ceiling and the body condition score as the correction.
+
+### Should I feed my dog once or twice a day?
+
+Twice is the better default for adult dogs. It keeps hunger steadier and it is the recommendation for reducing the risk of bloat in deep-chested breeds, where once-daily feeding of a large meal is a recognized risk factor. Puppies eat three or four small meals until about 4–6 months.
+
+### How do I know if my dog is at a healthy weight?
+
+Feel the ribs: they should be easy to find under a thin layer of fat, not visible and not buried. Look from above for a waist behind the ribs, and from the side for a belly that tucks up. On the nine-point scale, 4 and 5 are ideal. A dog at 7 is carrying roughly 20–30% more than its ideal weight.
+
+### How much should I feed my dog to lose weight?
+
+Calculate the calories for the dog's **ideal** weight, not its current weight, and feed about 80% of that resting requirement, or cut 10–20% from its current intake. The target rate is 1–2% of body weight per week. Weigh the dog every two weeks and adjust by 10% at a time. Do not go below 60% of the RER at ideal weight without a veterinary nutritionist.
+
+### How much should a puppy eat?
+
+A puppy under 4 months needs about 3 × RER and one over 4 months about 2 × RER, which is roughly double an adult's requirement for the same weight. Use a diet labeled for growth, and a large-breed formula for large and giant breeds until 12–18 months. Weigh the food and check the ribs weekly; puppies should be lean, not round.
+
+### How many treats can my dog have a day?
+
+Less than 10% of daily calories: about 47–63 kcal for a 22 lb (10 kg) dog, which is one large biscuit or a tablespoon of peanut butter. Small training treats at 2–5 kcal each fit 10–30 times. Count chews too, because a single rawhide can be 700 kcal.
+
+### Do senior dogs need less food?
+
+Usually 10–20% less than they needed at middle age, because lean muscle declines with age. The exception is a dog losing muscle rather than fat, which needs a protein-adequate senior diet and a vet check instead of a smaller portion. Muscle condition is scored separately from body condition for exactly this reason.
+
+### Can I mix wet and dry food?
+
+Yes, and many dogs do better on a mix. Add the calories from both: half a can at 40 kcal plus 400 kcal of kibble is a 440 kcal day. A dog on wet food will drink less from the bowl, because canned food is 60–87% water.
 
 ### FAQ
-Q: How much chocolate is lethal to a dog?
-A: The published oral LD50 for theobromine and caffeine in dogs is 100–200 mg/kg. For milk chocolate that works out at roughly 1 oz per lb of body weight, so a 25 lb dog would need about 25 oz (700 g), and for unsweetened baking chocolate about 0.1 oz per lb, or 2.5 oz (70 g) for the same dog. Deaths are uncommon below those doses, but severe signs and seizures begin far earlier, at 60 mg/kg, which is why the lethal figure is the wrong one to plan around.
+Q: How many cups should I feed my dog?
+A: It depends entirely on the calories in a cup of your food. Take the daily calorie figure for your dog’s weight, divide by the kcal per cup on the bag, and you have the answer: a 22 lb (10 kg) dog at 630 kcal gets 1.75 cups of a 360 kcal/cup food, or 1.5 cups of a 418 kcal/cup food. Weigh the first portion in grams so the cups stop drifting.
 
-Q: My dog ate one chocolate chip. Should I worry?
-A: Almost certainly not. A single milk chocolate chip weighs about 0.5 g and carries roughly 1 mg of methylxanthines; in a 25 lb dog that is about 0.08 mg/kg, some 250 times below the first-sign line. A handful is still small. The cases that matter are dark chocolate, baking chocolate, cocoa powder, and any amount in a dog under 10 lb (4.5 kg), where the same handful divides by a much smaller number.
+Q: How many calories should my dog eat a day?
+A: A healthy adult at ideal weight needs about 470–630 kcal for every 22 lb (10 kg), or 280–370 kcal at 11 lb (5 kg). For an individual number, calculate RER as 70 × (weight in kg)^0.75 and multiply by 1.6 for a neutered adult, 1.8 for an intact one, 3 for a puppy under 4 months, and 2 for a puppy over 4 months.
 
-Q: How long after eating chocolate do symptoms appear?
-A: Usually within six to twelve hours, and sometimes as early as two. That delay is why a dog that looks fine an hour later has not been cleared. Signs can persist for 24 to 72 hours because theobromine’s half-life in dogs is about 17.5 hours.
+Q: Is the feeding chart on the bag wrong?
+A: Not wrong, but written for a different dog: an active adult, usually intact, in a wide weight band. Spaying or neutering cuts energy needs by 20–30%, so a neutered dog fed the middle of the bag’s range can be well over its requirement. Treat the chart as a ceiling and the body condition score as the correction.
 
-Q: Can I make my dog vomit at home?
-A: Only if a veterinarian or a poison service tells you to. Inducing vomiting at home risks aspiration pneumonia, especially in a dog that is already agitated or uncoordinated, and hydrogen peroxide causes esophageal and stomach injury. Clinics can still induce vomiting several hours after ingestion because chocolate absorbs slowly, so the window is not as short as it feels.
+Q: Should I feed my dog once or twice a day?
+A: Twice is the better default for adult dogs. It keeps hunger steadier and it is the recommendation for reducing the risk of bloat in deep-chested breeds, where once-daily feeding of a large meal is a recognized risk factor. Puppies eat three or four small meals until about 4–6 months.
 
-Q: Is white chocolate safe for dogs?
-A: It contains almost no methylxanthines — 0.04 mg per gram — so it is not a chocolate toxicity case in any realistic amount. It is still a large fat and sugar load that can cause vomiting, diarrhea or pancreatitis, and sugar-free white chocolate may contain xylitol, which is far more dangerous.
+Q: How do I know if my dog is at a healthy weight?
+A: Feel the ribs: they should be easy to find under a thin layer of fat, not visible and not buried. Look from above for a waist behind the ribs, and from the side for a belly that tucks up. On the nine-point scale, 4 and 5 are ideal. A dog at 7 is carrying roughly 20–30% more than its ideal weight.
 
-Q: Is dark chocolate worse than milk chocolate?
-A: Yes, by roughly 2.5 to 6 times per gram, and more than that at high cacao percentages. Semisweet and dark chocolate carry 5.3–5.6 mg per gram against milk chocolate’s 2.3 mg, and an 85% bar is higher still. A single 3.5 oz (101 g) bar of 70–85% chocolate is 891 mg — a seizure-band dose for a 25 lb dog.
+Q: How much should I feed my dog to lose weight?
+A: Calculate the calories for the dog’s ideal weight, not its current weight, and feed about 80% of that resting requirement, or cut 10–20% from its current intake. The target rate is 1–2% of body weight per week. Weigh the dog every two weeks and adjust by 10% at a time. Do not go below 60% of the RER at ideal weight without a veterinary nutritionist.
 
-Q: My dog ate chocolate and seems fine. Can I wait?
-A: Do the arithmetic first. Under 20 mg/kg in a healthy adult dog with no signs, waiting and watching is reasonable after a phone call. At 40 mg/kg or more, or in a puppy, a senior, or a dog under 15 lb (7 kg) with dark chocolate, go now — the dog looks fine because signs have not started yet, not because the dose is small.
+Q: How much should a puppy eat?
+A: A puppy under 4 months needs about 3 × RER and one over 4 months about 2 × RER, which is roughly double an adult’s requirement for the same weight. Use a diet labeled for growth, and a large-breed formula for large and giant breeds until 12–18 months. Weigh the food and check the ribs weekly; puppies should be lean, not round.
 
-Q: Does milk or water help?
-A: Water is useful for a dog that is vomiting or dehydrated, and it is what the clinic will give intravenously in volume. Milk does not bind or neutralize anything and adds fat. There is no home food or drink that reduces the methylxanthine dose; only time and, in the clinic, decontamination and supportive care do that.
+Q: How many treats can my dog have a day?
+A: Less than 10% of daily calories: about 47–63 kcal for a 22 lb (10 kg) dog, which is one large biscuit or a tablespoon of peanut butter. Small training treats at 2–5 kcal each fit 10–30 times. Count chews too, because a single rawhide can be 700 kcal.
 
-Q: What if my dog ate brownies or chocolate chip cookies?
-A: Calculate from the chocolate in the recipe, not the weight of the baked good. A brownie square is about 45 mg and a chocolate chip cookie about 23 mg, so a 25 lb dog needs about five squares or ten cookies to reach 20 mg/kg — and by then the fat and sugar are a problem of their own. If the batch used baking chocolate or cocoa powder, it is a much higher dose than the same weight of chips suggests.
+Q: Do senior dogs need less food?
+A: Usually 10–20% less than they needed at middle age, because lean muscle declines with age. The exception is a dog losing muscle rather than fat, which needs a protein-adequate senior diet and a vet check instead of a smaller portion. Muscle condition is scored separately from body condition for exactly this reason.
 
-Q: What about cats?
-A: There are no published threshold values for cats. Use the same mg/kg arithmetic with the cat’s weight, and call if a cat has eaten visible dark or baking chocolate. Cats are not at risk from xylitol, but they are at risk from the fat, and feline pancreatitis is easy to miss.
+Q: Can I mix wet and dry food?
+A: Yes, and many dogs do better on a mix. Add the calories from both: half a can at 40 kcal plus 400 kcal of kibble is a 440 kcal day. A dog on wet food will drink less from the bowl, because canned food is 60–87% water.
 
 Sources:
-- Merck Veterinary Manual, "Chocolate Toxicosis in Animals", full review September 2024, updated February 2026 - https://www.merckvetmanual.com/toxicology/food-hazards/chocolate-toxicosis-in-animals
-- Merck Veterinary Manual, "Methylxanthine Content of Various Types of Chocolate" (table) - https://www.merckvetmanual.com/multimedia/table/methylxanthine-content-of-various-types-of-chocolate
-- Merck Veterinary Manual, "Xylitol Toxicosis in Dogs", updated June 2025 - https://www.merckvetmanual.com/toxicology/food-hazards/xylitol-toxicosis-in-dogs
-- Hayes C, ASPCA Animal Poison Control Center, "Chocolate Intoxication", ASPCA Pro toxicology brief - https://www.aspcapro.org/sites/default/files/m-toxbrief_0201.pdf
-- Schmid R, Brutlag A, "Chocolate Poisoning in Dogs", VCA Animal Hospitals - https://vcahospitals.com/know-your-pet/chocolate-poisoning-in-dogs
-- Cornell Richard P. Riney Canine Health Center, "Chocolate toxicity: What should I do if my dog eats chocolate?" - https://www.vet.cornell.edu/departments-centers-and-institutes/riney-canine-health-center/canine-health-topics/chocolate-toxicity-what-should-i-do-if-my-dog-eats-chocolate
-- PetMD, "Dog Chocolate Toxicity Meter", product values from USDA FoodData Central - https://www.petmd.com/dog/chocolate-toxicity
-- Pet Poison Helpline, "Chocolate" - https://www.petpoisonhelpline.com/poison/chocolate/
-- ASPCA, "ASPCA Poison Control", 24/7 line and consultation fee - https://www.aspca.org/pet-care/aspca-poison-control
-- AAHA Trends, "Pet poison hotlines impacted by new law", September 2025 - https://www.aaha.org/trends-magazine/publications/pet-poison-hotlines-impacted-by-new-law/
-- Washington State University Veterinary Teaching Hospital, "Chocolate toxicity in dogs", March 2026 - https://hospital.vetmed.wsu.edu/2026/03/02/chocolate-toxicity-in-dogs/
-- Veterinary Poisons Information Service, "Revised treatment doses for chocolate", 2014 case series - https://www.vpisglobal.com/2014/12/02/revised-treatment-doses-for-chocolate/
-- USDA FoodData Central, chocolate and cocoa entries (theobromine and caffeine per 100 g) - https://fdc.nal.usda.gov/
+- WSAVA, "Calorie Ranges for an Average Healthy Adult Dog in Ideal Body Condition", updated July 2020 - https://wsava.org/wp-content/uploads/2020/07/Calorie-Needs-for-Healthy-Adult-Dogs-updated-July-2020.pdf
+- Merck Veterinary Manual, "Nutritional Requirements of Small Animals", reviewed September 2024 - https://www.merckvetmanual.com/management-and-nutrition/nutrition-small-animals/nutritional-requirements-of-small-animals
+- Merck Veterinary Manual, "Daily Maintenance Energy Requirements for Dogs and Cats" (table) - https://www.merckvetmanual.com/multimedia/table/daily-maintenance-energy-requirements-for-dogs-and-cats
+- AAHA, "2021 Nutrition and Weight Management Guidelines: Weight Reduction in the Obese Pet" - https://www.aaha.org/resources/2021-aaha-nutrition-and-weight-management-guidelines/weight-reduction-in-the-obese-pet/
+- AAHA, "Canine Body Condition Score", 2021 guidelines resource - https://www.aaha.org/wp-content/uploads/globalassets/02-guidelines/2021-nutrition-and-weight-management/resourcepdfs/nutritiongl_bcs.pdf
+- WSAVA, "Feeding treats to your dog", 2024 - https://wsava.org/wp-content/uploads/2024/06/Feeding-treats-to-your-dog-v2.pdf
+- Association for Pet Obesity Prevention, "2022 U.S. State of Pet Obesity Report" - https://www.petobesityprevention.org/2022-state-of-pet-obesity-report-summary
+- Coe JB, Rankovic A, Edwards TR, Parr JM, "Dog owners' accuracy measuring different volumes of dry dog food using three different measuring devices", 2019 - https://pmc.ncbi.nlm.nih.gov/articles/PMC6902066/
+- Pet Nutrition Alliance, "Calculating Calories Based on Pet Needs" - https://petnutritionalliance.org/wp-content/uploads/2023/03/MER.RER_.PNA_.pdf
+- Cornell Richard P. Riney Canine Health Center, "Gastric dilatation volvulus (GDV) or bloat", updated April 2025 - https://www.vet.cornell.edu/departments-centers-and-institutes/riney-canine-health-center/canine-health-topics/gastric-dilatation-volvulus-gdv-or-bloat
+- Kealy RD et al., "Effects of diet restriction on life span and age-related changes in dogs", JAVMA 2002 - https://doi.org/10.2460/javma.2002.220.1315
+- Purina Institute, "The Purina Body Condition System" - https://www.purinainstitute.com/centresquare/nutritional-and-clinical-assessment-tools/the-purina-body-condition-system
+- PetMD, "How Much Food Should I Feed My Dog?", reviewed by Veronica Higgs, DVM - https://www.petmd.com/dog/nutrition/are-you-feeding-your-dog-right-amount
+- American Kennel Club, "How Much Should I Feed My Dog?", updated March 2026 - https://www.akc.org/content/dog-care/articles/how-much-should-i-feed-my-dog/
 
 ---
 

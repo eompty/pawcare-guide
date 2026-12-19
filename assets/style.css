@@ -577,9 +577,10 @@ section.block { padding-block: clamp(2.2rem, 5vw, 3.6rem); }
 }
 .figure .figure-title { font-size: 1.22rem; letter-spacing: -.02em; margin: 0 0 .35rem; }
 .figure .figure-deck { font-size: .88rem; color: var(--ink-2); margin: 0; max-width: 44ch; }
-.figure--photo .fig-label {
-  display: inline; font-size: .7rem; letter-spacing: .14em; text-transform: uppercase;
-  color: var(--brand); margin-right: .4rem;
+.figure--photo .fig-caption { display: inline; }
+.figure--photo .fig-credit {
+  font-size: .7rem; letter-spacing: .14em; text-transform: uppercase;
+  color: var(--brand);
 }
 .figure figcaption {
   font-size: .74rem; color: var(--muted); line-height: 1.5;
@@ -590,7 +591,7 @@ section.block { padding-block: clamp(2.2rem, 5vw, 3.6rem); }
 .figure--photo .plate-frame { overflow: hidden; border: 1px solid var(--line); border-radius: var(--radius); background: var(--paper-2); aspect-ratio: 3 / 2; }
 .figure--photo img { width: 100%; height: 100%; object-fit: cover; }
 .figure--photo figcaption { border-top: 0; padding: .65rem 0 0; display: flex; justify-content: space-between; gap: 1rem; }
-.figure--photo figcaption > span:last-child { flex: none; white-space: nowrap; }
+.figure--photo figcaption > .fig-credit { flex: none; white-space: nowrap; }
 @media (max-width: 560px) {
   /* on a phone the credit sits under the caption instead of squeezing it into a column */
   .figure--photo figcaption { flex-direction: column; gap: .3rem; }
@@ -1389,6 +1390,51 @@ tbody td:first-child { font-weight: 500; color: var(--ink); }
   color: var(--muted); border-top: 1px solid var(--line-soft); padding-top: .5rem;
 }
 
+/* --- figure: body condition score strip -------------------------------- */
+
+.bcs { display: grid; gap: .55rem; }
+.bcs-track { display: grid; grid-template-columns: repeat(9, 1fr); gap: 2px; }
+.bcs-cell {
+  display: flex; align-items: center; justify-content: center;
+  min-height: 2.3rem; border-radius: 2px;
+  font-size: .82rem; font-weight: 600; font-variant-numeric: tabular-nums;
+}
+.bcs-thin { background: var(--clay-soft); color: var(--clay-ink); }
+.bcs-lean { background: var(--sand); color: var(--ink-2); }
+.bcs-ideal { background: var(--brand); color: var(--surface); }
+.bcs-over { background: var(--sand); color: var(--ink-2); }
+.bcs-high { background: var(--clay-soft); color: var(--clay-ink); }
+.bcs-marks {
+  display: grid; grid-template-columns: repeat(9, 1fr); gap: 2px;
+  font-size: .6rem; letter-spacing: .08em; color: var(--muted);
+  text-align: center; font-variant-numeric: tabular-nums;
+}
+.bcs-key { list-style: none; margin: .55rem 0 0; padding: 0; display: grid; gap: .55rem; }
+.bcs-key li {
+  display: grid; grid-template-columns: .7rem 1fr; gap: .65rem; align-items: start;
+  border-top: 1px solid var(--line-soft); padding-top: .55rem;
+}
+.bcs-dot { width: .6rem; height: .6rem; border-radius: 50%; margin-top: .34rem; }
+.bcs-dot-thin { background: var(--clay-soft); box-shadow: inset 0 0 0 1px var(--clay); }
+.bcs-dot-ideal { background: var(--brand); }
+.bcs-dot-over { background: var(--sand); box-shadow: inset 0 0 0 1px var(--line); }
+.bcs-name { display: block; font-size: .88rem; font-weight: 600; color: var(--ink); }
+.bcs-copy { font-size: .8rem; color: var(--ink-2); line-height: 1.45; margin: .15rem 0 0; }
+
+/* --- figure: the treat budget ------------------------------------------ */
+
+.budget-fill.is-over { background: var(--clay); }
+.budget-mark {
+  position: absolute; top: 0; bottom: 0; left: 52%;
+  border-left: 1px dashed var(--ink-2); opacity: .45;
+}
+
+/* The treat figure names the calories in each label, so the trailing figure is
+   redundant on a phone and is dropped there. */
+@media (max-width: 559px) {
+  .budget--treats .budget-value { display: none; }
+}
+
 /* the shaking guide's three numbered figures: the four checks, the nine causes,
    the seizure numbers. Same paper, hairlines and small-caps labels as the rest. */
 
@@ -1456,4 +1502,195 @@ tbody td:first-child { font-weight: 500; color: var(--ink); }
   .thresh.temp .thresh-ticks span:first-child { align-items: flex-start; }
   .thresh.temp .thresh-ticks span:last-child { transform: translateX(-100%); align-items: flex-end; }
   .thresh.temp .thresh-ticks em { font-size: .56rem; }
+}
+
+/* --- figure: the flea life cycle ---------------------------------------- */
+
+.flea-cycle { display: grid; gap: 1rem; }
+.flea-cycle-bar {
+  display: flex; height: 2.6rem; border-radius: 3px; overflow: hidden;
+  border: 1px solid var(--line);
+}
+.flea-seg {
+  display: flex; align-items: center; justify-content: center;
+  font-size: .68rem; font-weight: 600; letter-spacing: .02em;
+  color: var(--brand-ink); min-width: 0;
+}
+.flea-seg--egg { background: color-mix(in srgb, var(--gold) 45%, var(--surface)); }
+.flea-seg--larva { background: color-mix(in srgb, var(--sand) 70%, var(--surface)); }
+.flea-seg--pupa { background: var(--clay-soft); color: var(--clay-ink); }
+.flea-seg--adult { background: color-mix(in srgb, var(--brand) 82%, var(--surface)); color: var(--surface); }
+.flea-seg-name { display: none; white-space: nowrap; overflow: hidden; }
+
+@media (min-width: 560px) {
+  .flea-seg--larva .flea-seg-name,
+  .flea-seg--pupa .flea-seg-name,
+  .flea-seg--adult .flea-seg-name { display: block; }
+}
+
+.flea-keys {
+  list-style: none; margin: 0; padding: 0; display: grid; gap: .8rem;
+  font-size: .84rem; color: var(--ink-2); line-height: 1.4;
+}
+.flea-keys li { display: grid; grid-template-columns: auto 1fr; gap: 0 .55rem; align-items: start; }
+.flea-key-text { display: block; }
+.flea-keys strong { color: var(--ink); font-weight: 600; }
+.flea-key-time { color: var(--ink-2); font-variant-numeric: tabular-nums; }
+.flea-keys em { display: block; font-style: normal; color: var(--muted); font-size: .76rem; margin-top: .1rem; }
+.flea-dot {
+  width: .62rem; height: .62rem; border-radius: 2px; margin-top: .3rem; display: block;
+}
+.flea-dot--egg { background: color-mix(in srgb, var(--gold) 45%, var(--surface)); }
+.flea-dot--larva { background: color-mix(in srgb, var(--sand) 70%, var(--surface)); }
+.flea-dot--pupa { background: var(--clay-soft); }
+.flea-dot--adult { background: color-mix(in srgb, var(--brand) 82%, var(--surface)); }
+.flea-cycle-note {
+  font-size: .78rem; color: var(--muted); margin: 0; line-height: 1.55;
+  border-top: 1px solid var(--line-soft); padding-top: .7rem;
+}
+.flea-cycle-note strong { color: var(--ink-2); }
+
+@media (min-width: 620px) {
+  .flea-keys { grid-template-columns: 1fr 1fr; gap: .8rem 1.6rem; }
+}
+
+/* --- figure: the dosing calendar ---------------------------------------- */
+
+.dosecal { display: grid; gap: .55rem; }
+.dosecal-cap {
+  font-size: .62rem; letter-spacing: .12em; text-transform: uppercase;
+  color: var(--muted); font-weight: 600; margin: 1.1rem 0 0;
+}
+.dosecal-cap:first-child { margin-top: 0; }
+.dosecal-months {
+  display: grid; grid-template-columns: repeat(6, 1fr); gap: 3px;
+}
+.dosecal-m {
+  display: grid; justify-items: center; gap: .1rem;
+  padding: .4rem .1rem; border-radius: 2px;
+  background: var(--paper-2); font-size: .82rem; font-variant-numeric: tabular-nums;
+  color: var(--ink-2);
+}
+.dosecal-m b {
+  font-size: .58rem; font-weight: 600; letter-spacing: .08em;
+  text-transform: uppercase; color: var(--muted);
+}
+.dosecal-m--over { background: var(--clay-soft); color: var(--clay-ink); font-weight: 600; }
+.dosecal-m--over b { color: var(--clay-ink); }
+.dosecal-legend {
+  display: flex; align-items: center; gap: .45rem; margin: .1rem 0 0;
+  font-size: .72rem; color: var(--muted); line-height: 1.4;
+}
+.dosecal-legend--end { margin-top: .3rem; }
+.dosecal-swatch {
+  width: .7rem; height: .7rem; border-radius: 2px; flex: none;
+  background: var(--clay-soft); border: 1px solid color-mix(in srgb, var(--clay) 30%, var(--surface));
+}
+.dosecal-swatch--open {
+  background: repeating-linear-gradient(135deg, var(--clay-soft) 0 3px, var(--surface) 3px 6px);
+}
+.dosecal-facts {
+  list-style: none; margin: .2rem 0 0; padding: 0; display: grid; gap: .5rem;
+}
+.dosecal-facts li {
+  display: grid; grid-template-columns: 1fr auto; gap: 0 .8rem;
+  padding: .5rem .6rem; background: var(--paper-2); border-radius: 2px;
+  font-size: .78rem; color: var(--ink-2);
+}
+.dosecal-facts strong {
+  font-family: var(--serif); font-size: .95rem; color: var(--ink);
+  font-variant-numeric: tabular-nums; align-self: center;
+}
+.dosecal-facts em { grid-column: 1 / -1; font-style: normal; font-size: .72rem; color: var(--muted); }
+.dosecal-weeks { display: flex; gap: 2px; height: 1.9rem; }
+.dosecal-w {
+  display: flex; align-items: center; justify-content: center;
+  font-size: .7rem; font-weight: 600; font-variant-numeric: tabular-nums;
+  background: color-mix(in srgb, var(--brand) 76%, var(--surface)); color: var(--surface);
+  border-radius: 2px; min-width: 0;
+}
+.dosecal-w--open {
+  background: repeating-linear-gradient(135deg, var(--clay-soft) 0 4px, var(--surface) 4px 8px);
+  color: var(--clay-ink); border: 1px dashed color-mix(in srgb, var(--clay) 45%, var(--surface));
+}
+
+@media (min-width: 620px) {
+  .dosecal-months { grid-template-columns: repeat(12, 1fr); }
+  .dosecal-facts { grid-template-columns: 1fr 1fr; }
+}
+
+/* --- figure: the weight bands ------------------------------------------- */
+
+.bandchart { display: grid; gap: .6rem; }
+.bandchart-cap {
+  font-size: .62rem; letter-spacing: .12em; text-transform: uppercase;
+  color: var(--muted); font-weight: 600; margin: 0;
+}
+.bandchart-plot { display: grid; gap: .55rem; }
+.band-row { display: grid; grid-template-columns: 1fr auto; gap: .15rem .6rem; align-items: center; }
+.band-range {
+  grid-column: 1; grid-row: 1;
+  font-size: .8rem; font-weight: 500; color: var(--ink); font-variant-numeric: tabular-nums;
+}
+.band-track {
+  grid-column: 1 / -1; grid-row: 2; position: relative; height: 1.05rem;
+  background: var(--paper-2); border-radius: 999px;
+}
+.band-track::after {
+  content: ""; position: absolute; left: 45.8%; top: -3px; bottom: -3px;
+  border-left: 1px dashed color-mix(in srgb, var(--clay) 80%, var(--surface));
+}
+.band-line {
+  position: absolute; top: 50%; height: 2px; transform: translateY(-50%);
+  background: color-mix(in srgb, var(--brand) 42%, var(--surface));
+}
+.band-dot {
+  position: absolute; top: 50%; width: .58rem; height: .58rem; border-radius: 50%;
+  transform: translate(-50%, -50%);
+}
+.band-dot--low { background: var(--brand); }
+.band-dot--high { background: var(--surface); border: 2px solid var(--brand); }
+.band-value {
+  grid-column: 2; grid-row: 1;
+  font-family: var(--serif); font-size: .82rem; font-weight: 600; color: var(--ink-2);
+  font-variant-numeric: tabular-nums; text-align: right; white-space: nowrap;
+}
+.band-minline { display: none; }
+.bandchart-note {
+  font-size: .74rem; color: var(--muted); margin: .1rem 0 0; line-height: 1.55;
+  border-top: 1px solid var(--line-soft); padding-top: .6rem;
+}
+.bandchart-note--body { border-top: 0; padding-top: 0; }
+.band-key { display: inline-flex; align-items: center; gap: .35rem; margin-right: .9rem; color: var(--ink-2); }
+.band-key-dot { width: .5rem; height: .5rem; border-radius: 50%; background: var(--brand); display: block; }
+.band-key-dot--high { background: var(--surface); border: 2px solid var(--brand); }
+
+@media (min-width: 560px) {
+  .band-row { grid-template-columns: 6rem 1fr 5.2rem; }
+  .band-track { grid-column: 2; grid-row: 1; }
+  .band-value { grid-column: 3; grid-row: 1; }
+}
+
+/* --- figure: the cat dose ----------------------------------------------- */
+
+.catdose { display: grid; gap: .8rem; }
+.catdose-rows { display: grid; gap: .8rem; }
+.catdose-row { display: grid; grid-template-columns: 1fr auto; gap: .25rem .7rem; align-items: center; }
+.catdose-label { font-size: .8rem; color: var(--ink); line-height: 1.35; }
+.catdose-track {
+  grid-column: 1 / -1; height: .72rem; border-radius: 999px;
+  background: var(--line-soft); overflow: hidden;
+}
+.catdose-fill { display: block; height: 100%; border-radius: 999px; background: var(--brand); }
+.catdose-fill--clay { background: var(--clay); }
+.catdose-value {
+  font-family: var(--serif); font-size: .95rem; font-weight: 600; color: var(--ink);
+  font-variant-numeric: tabular-nums; text-align: right;
+}
+.catdose-note { font-size: .78rem; color: var(--muted); margin: 0; line-height: 1.55; }
+.catdose-note strong { color: var(--ink-2); }
+
+@media (min-width: 560px) {
+  .catdose-row { grid-template-columns: 13rem 1fr 5rem; }
+  .catdose-track { grid-column: auto; }
 }
