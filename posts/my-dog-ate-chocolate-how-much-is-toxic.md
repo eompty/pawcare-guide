@@ -1,12 +1,13 @@
 ---
 title: My Dog Ate Chocolate: How Much Is Toxic? A Chart by Weight
-description: The dose that matters is methylxanthines per kilogram: 20 mg/kg brings the first signs, 60 mg/kg seizures. Charts by body weight and by product.
+description: The dose that matters is methylxanthines per kilogram: 20 mg/kg brings the first signs, 60 mg/kg brings seizures. Charts by body weight and by product.
 slug: my-dog-ate-chocolate-how-much-is-toxic
-date: 2026-12-11
-updated: 2026-12-11
+date: 2026-12-19
+updated: 2026-12-19
 category: Emergency & Safety
 tags: chocolate, theobromine, poisoning, dog safety, emergency, holiday hazards, toxic dose
-reading: 13
+reading: 15
+disclaimer: This guide is educational. Chocolate toxicity depends on the dog's weight, the type of chocolate and how much was eaten, so the dose calculated here is a starting point for a phone call, not a diagnosis. If your dog has eaten chocolate, especially dark, baking or cocoa powder, or is vomiting, pacing, trembling or having a seizure, call your vet, an emergency clinic or a poison control line now.
 hero_image: assets/src/choc-hero.jpg
 image_alt: A dark chocolate bar broken into squares on rumpled cream linen, one square turned over to show the pale underside, morning window light
 hero_caption: The wrapper tells you the type. The scale tells you the amount. Those two facts, plus the dog's weight, are the whole calculation.
@@ -32,13 +33,13 @@ carousel:
       - Under 20 mg/kg, no signs yet
       - Milk chocolate, a small amount, a big dog
       - No vomiting, no pacing, normal gums
-      - Water down, and check every hour
+      - Fresh water, and check every hour
     right_label: Go now
     right:
       - 40 mg/kg or more on the math
       - Dark, baking, or cocoa powder
       - Vomiting, pacing, panting, tremors
-      - A dog under 15 lb (7 kg) with any dark chocolate
+      - A puppy, a senior, or a dog under 15 lb (7 kg)
     alt: Two columns - under 20 milligrams per kilogram a dog can usually be watched after a call; at 40 or more the dog goes to the emergency clinic.
     note: The phone call comes first in both columns. The calculation decides which building you drive to.
   - kind: bars
@@ -59,7 +60,7 @@ carousel:
     steps:
       - "Keep the wrapper | Type, cacao percentage, net weight, and the time eaten."
       - "Weigh the dog | At home or at the clinic. The arithmetic needs kilograms."
-      - "Do the division | Grams eaten x mg per gram / weight in kg."
+      - "Do the division | Grams eaten × mg per gram ÷ weight in kg."
       - "Call, do not wait | (888) 426-4435 or your vet, with the wrapper in hand."
     alt: Four steps after a dog eats chocolate - keep the wrapper, weigh the dog, calculate the milligrams per kilogram, and call poison control or the vet.
     note: Do not make the dog vomit unless a vet or a toxicologist tells you to. Aspiration pneumonia is a real second emergency.
@@ -73,13 +74,13 @@ carousel:
       - Assuming white chocolate is the same risk
       - Forgetting the xylitol, raisins or macadamias beside it
     aside_label: The same box
-    aside: Sugar-free chocolate can carry xylitol, which is a worse emergency than the chocolate. Over 0.1 g/kg brings low blood sugar.
+    aside: Sugar-free chocolate can carry xylitol, which is a more dangerous poison than chocolate. Over 0.1 g/kg brings low blood sugar.
     alt: Five things that make a chocolate ingestion worse - inducing vomiting at home, waiting for symptoms, giving milk or oil, assuming white chocolate is harmless, and missing the xylitol or raisins in the same box.
     note: Chocolate poisoning is rarely fatal with treatment. The delay is what changes the outcome.
 tldr:
   - Chocolate toxicity is a dose, not an ingredient. Methylxanthines (theobromine plus caffeine) start causing vomiting and restlessness around 20 mg/kg of body weight, upset the heart at 40–50 mg/kg, and cause seizures at 60 mg/kg and above.
   - For a 25 lb (11.3 kg) dog, that 20 mg/kg line sits at about 3.5 oz (99 g) of milk chocolate, 1.5 oz (42 g) of semisweet or dark chocolate, 0.5 oz (15 g) of unsweetened baking chocolate, or 0.3 oz (8 g) of cocoa powder. Halve those amounts for a 12 lb dog and double them for a 50 lb dog.
-  - Weigh the dog, read the wrapper for type and cacao percentage, multiply grams eaten by the milligrams per gram, and divide by the dog's weight in kilograms. Then call the ASPCA Animal Poison Control Center at (888) 426-4435 ($95) or Pet Poison Helpline at (855) 764-7661 ($99). Do not induce vomiting unless a veterinarian tells you to.
+  - Weigh the dog, read the wrapper for type and cacao percentage, multiply grams eaten by the milligrams per gram, and divide by the dog's weight in kilograms. Then call the ASPCA Animal Poison Control Center at (888) 426-4435 ($95) or Pet Poison Helpline at (855) 764-7661 ($89). Do not induce vomiting unless a veterinarian tells you to.
 sources:
   - Merck Veterinary Manual, "Chocolate Toxicosis in Animals", full review September 2024, updated February 2026 | https://www.merckvetmanual.com/toxicology/food-hazards/chocolate-toxicosis-in-animals
   - Merck Veterinary Manual, "Methylxanthine Content of Various Types of Chocolate" (table) | https://www.merckvetmanual.com/multimedia/table/methylxanthine-content-of-various-types-of-chocolate
@@ -98,11 +99,11 @@ sources:
 
 It is rarely a dramatic theft. Chocolate arrives in a house the way small objects do: a square left on the coffee table beside a mug, a foil wrapper in the pocket of the coat by the door, a dark bar pushed to the back of the second shelf after a recipe used four squares. What follows is a dog standing in the middle of the kitchen with an expression that is either guilt or satisfaction, and a wrapper on the floor with the corner torn off.
 
-The vet's first three questions are always the same, and they are not about symptoms. How much does the dog weigh. What kind of chocolate was it. How much is missing. The answers turn a panicked evening into arithmetic, and the arithmetic is genuinely useful: it tells you whether you are watching a dog at home or driving to an emergency clinic at 11 p.m. on a Sunday, and it is the difference between a $95 phone call and a $2,000 hospital stay.
+The vet's first three questions are always the same, and they are not about symptoms. How much does the dog weigh? What kind of chocolate was it? How much is missing? The answers turn a panicked evening into arithmetic, and the arithmetic is genuinely useful: it tells you whether you are watching a dog at home or driving to an emergency clinic at 11 p.m. on a Sunday, and it is the difference between a $95 phone call and a $2,000 hospital stay.
 
-Most guides stop at "it depends on the type, the amount and the size of the dog," which is true and useless when you are the one holding the wrapper. This one gives you the numbers: what is in each kind of chocolate, how much of it a dog of your dog's weight can eat before the first signs, what the products actually on your shelf work out to, the order in which things go wrong, and the first ten minutes to spend if the answer is bad. If you are reading this with a dog in front of you, skip to the heading called *The first ten minutes*.
+Most guides stop at "it depends on the type, the amount and the size of the dog," which is true and useless when you are the one holding the wrapper. This one gives you the numbers: what is in each kind of chocolate, how much of it a dog your dog's size can eat before the first signs appear, what the products actually on your shelf work out to, the order in which things go wrong, and the first ten minutes to spend if the answer is bad. If you are reading this with a dog in front of you, skip to the heading called *The first ten minutes*.
 
-## The dose, and why the type matters more than the amount
+## The dose, and why the type matters as much as the amount
 
 Chocolate comes from the roasted seeds of *Theobroma cacao*, and the two compounds that matter are methylxanthines: **theobromine** and **caffeine**. Dogs clear them far more slowly than people do, and theobromine is present in three to ten times the concentration of caffeine, which is why theobromine gets the blame. Both count toward the dose. The clinical thresholds published by the ASPCA Animal Poison Control Center and repeated in the Merck Veterinary Manual are written for the sum of the two.
 
@@ -126,16 +127,16 @@ Two things trip people up here. The first is the unit: the dose only means anyth
 
 ### A worked example, with a wrapper and a scale
 
-A 38 lb (17.2 kg) beagle has eaten most of a 2.6 oz (74 g) bar of 60% dark chocolate. The type and the percentage are on the wrapper, so the content can be estimated from the table below: 15.5 mg per gram of unsweetened chocolate times 0.60 gives 9.3 mg per gram. Then:
+A 38 lb (17.2 kg) beagle has eaten most of a 2.6 oz (74 g) bar of 60% dark chocolate. The type and the percentage are on the wrapper, so the content can be estimated from the table below: 15.5 mg per gram of unsweetened chocolate × 0.60 = 9.3 mg per gram. Then:
 
 - 74 g × 9.3 mg per gram = **688 mg** of methylxanthines
 - 688 mg ÷ 17.2 kg = **40 mg/kg**
 
-That lands at the bottom of the cardiotoxic band. The dog may still look perfectly fine, because signs usually take six to twelve hours to appear, but a 40 mg/kg dose is a dog that needs to be seen, not monitored from the sofa. A call to poison control with those three numbers, 38 lb, 60% dark, 2.6 oz, gets exactly this answer from a veterinary toxicologist in about four minutes.
+That lands at the bottom of the cardiotoxic band. The dog may still look perfectly fine, because signs usually take six to twelve hours to appear, but a 40 mg/kg dose is a dog that needs to be seen, not monitored from the sofa. Call poison control with those three numbers — 38 lb, 60% dark, 2.6 oz — and a veterinary toxicologist will walk through the same arithmetic and tell you what to do next.
 
 Now the same arithmetic with a different wrapper. A 65 lb (29.5 kg) Labrador has eaten one 1.55 oz (43 g) Hershey's milk chocolate bar: 73 mg of methylxanthines, divided by 29.5 kg, is **2.5 mg/kg**. That is well under the 20 mg/kg line, so theobromine is not the problem. The fat and sugar still can be, in a dog with a sensitive gut or a history of pancreatitis, and a dog that has never eaten chocolate before may bring it all back up on the rug. This is a watch-at-home case after a phone call, not an emergency — provided the bar really was the only one.
 
-| | 38 lb (17.2 kg) beagle, 60% dark | 65 lb (29.5 kg) Labrador, milk chocolate |
+| Measure | 38 lb (17.2 kg) beagle, 60% dark | 65 lb (29.5 kg) Labrador, milk chocolate |
 | --- | --- | --- |
 | Amount eaten | 2.6 oz (74 g) | 1.55 oz (43 g) |
 | Content, per gram | 9.3 mg | 1.7 mg |
@@ -169,11 +170,11 @@ Those are the Merck figures, and they are the reference most veterinary calculat
 | 72% cacao | 11.2 mg/g | 1,120 mg |
 | 85% cacao | 13.2 mg/g | 1,320 mg |
 
-A "healthy" 85% bar is therefore roughly six to eight times the concentration of the milk chocolate bar beside it at the checkout. The darker and more bitter the chocolate, the smaller the amount that matters — and the more likely a one-square habit turns into a real dose.
+A "healthy" 85% bar is therefore roughly five to six times the concentration of the milk chocolate bar beside it at the checkout. The darker and more bitter the chocolate, the smaller the amount that matters — and the more likely a one-square habit turns into a real dose.
 
 Three exceptions are worth knowing.
 
-**White chocolate** contains essentially no methylxanthines: 0.04 mg per gram, which is below the level worth calculating. A 10 lb (4.5 kg) dog would have to eat about 5 lb (2.3 kg) of it to reach the 20 mg/kg line, which is not a realistic ingestion. The fat and sugar still matter — a large amount causes vomiting, diarrhea and, in a predisposed dog, pancreatitis — and sugar-free white chocolate may be sweetened with xylitol, which is a far more dangerous substance than the chocolate ever was.
+**White chocolate** contains essentially no methylxanthines: 0.04 mg per gram, which is below the level worth calculating. A 10 lb (4.5 kg) dog would have to eat about 5 lb (2.3 kg) of it to reach the 20 mg/kg line, which is not a realistic ingestion. The fat and sugar still matter — a large amount causes vomiting, diarrhea and, in a predisposed dog, pancreatitis — and sugar-free white chocolate may be sweetened with xylitol, which is far more dangerous than the chocolate itself.
 
 **Cocoa powder** is the most concentrated form in a kitchen and the easiest to underestimate, because a tablespoon is not a serving of chocolate in anyone's mind. One level tablespoon is about 0.18 oz (5 g) and carries roughly 140 mg of methylxanthines. In a 10 lb dog that is 31 mg/kg, past the first-sign line, from a spoon that tipped over beside the baking tin.
 
@@ -181,7 +182,7 @@ Three exceptions are worth knowing.
 
 ## How much your dog can eat, by weight
 
-This is the table to screenshot. It gives the amount of each type of chocolate that brings a dog to the 20 mg/kg line, where the first signs usually begin. The seizure threshold is three times these amounts, at 60 mg/kg; the potentially lethal range for milk chocolate, about 1 oz per lb of body weight, is roughly seven times them.
+This is the table to screenshot. It gives the amount of each type of chocolate that brings a dog to the 20 mg/kg line, where the first signs usually begin. The seizure threshold is three times these amounts, at 60 mg/kg; the potentially lethal range for milk chocolate, about 1 oz per lb of body weight, is roughly seven times these amounts.
 
 | Body weight | Milk chocolate | Semisweet / dark | Baking chocolate | Cocoa powder |
 | --- | --- | --- | --- | --- |
@@ -194,9 +195,9 @@ This is the table to screenshot. It gives the amount of each type of chocolate t
 
 Read the first column and the small dog at the top of it. A 6 lb (2.7 kg) Yorkshire terrier reaches the first-sign line at 0.8 oz (24 g) of milk chocolate — a little over half of a standard 1.55 oz bar — and at 0.4 oz (10 g) of dark, which is one square. This is the reason small-dog chocolate calls are so common and so often serious: the dog does not have to eat much, and the owner does not have to be careless.
 
-Read the bottom row and the large dog. A 100 lb (45.4 kg) dog needs 13.9 oz (394 g) of milk chocolate to reach 20 mg/kg, which is nine bars, and would need 2.1 oz (59 g) of baking chocolate, which is two squares. The same 2.1 oz (59 g) is 161 mg/kg in a 12 lb dog, nearly three times the seizure threshold. Nothing about the chocolate changed; only the denominator did.
+Read the bottom row and the large dog. A 100 lb (45.4 kg) dog needs 13.9 oz (394 g) of milk chocolate to reach 20 mg/kg, which is nine bars, and would need 2.1 oz (59 g) of baking chocolate, which is two squares. The same 2.1 oz (59 g) is 168 mg/kg in a 12 lb dog, nearly three times the seizure threshold. Nothing about the chocolate changed; only the denominator did.
 
-::: figure | choc-threshold | The first-sign line, by weight | How much chocolate of each type it takes to reach 20 mg/kg, in ounces, for four dog sizes. | Calculated from the Merck methylxanthine content: milk chocolate 2.3 mg/g, semisweet and dark 5.45 mg/g (midpoint of 5.3–5.6), unsweetened 15.5 mg/g. Seizures begin at about three times these amounts.
+::: figure | choc-threshold | The first-sign line, by weight | How much chocolate of each type it takes to reach 20 mg/kg, in ounces, for four dog sizes. | Calculated from the Merck methylxanthine content: milk chocolate 2.3 mg/g, semisweet and dark 5.45 mg/g (midpoint of 5.3–5.6), unsweetened 15.5 mg/g, cocoa powder 28.5 mg/g. Seizures begin at about three times these amounts.
 
 ### What the numbers do not cover
 
@@ -204,7 +205,7 @@ The table stops at methylxanthines, and real ingestions bring more than that. A 
 
 ## The shelf, item by item
 
-The abstraction becomes useful when it is a product with a net weight on the front. These figures are USDA FoodData Central values for named products and typical servings, as compiled by PetMD, converted here into the dose for three dog sizes. Treat the last three columns as the number to quote on the phone.
+The type table becomes useful once it is a product with a net weight on the front. These figures are USDA FoodData Central values for named products and typical servings, as compiled by PetMD, converted here into the dose for three dog sizes. Treat the last three columns as the number to quote on the phone.
 
 | Product, as sold | Methylxanthines | 10 lb (4.5 kg) | 25 lb (11.3 kg) | 50 lb (22.7 kg) |
 | --- | --- | --- | --- | --- |
@@ -224,13 +225,13 @@ The abstraction becomes useful when it is a product with a net weight on the fro
 
 The rows tell a story the type tables hide.
 
-**A small dog is about one milk bar from the line.** A 10 lb dog reaches it at roughly one 1.55 oz bar — 39 to 51 g depending on the brand and how much cocoa butter is in it. That is why the classic Halloween call — a terrier, one fun-size bar, an empty bowl — usually ends with a phone call and a quiet night rather than a hospital.
+**A small dog is about one milk bar from the line.** A 10 lb dog reaches it at roughly one 1.55 oz (44 g) bar; depending on the brand and how much cocoa butter is in it, the same dose can take anywhere from 39 to 53 g. That is why the classic Halloween call — a terrier, one fun-size bar, an empty bowl — usually ends with a phone call and a quiet night rather than a hospital.
 
 **One dark bar is a different animal.** A single 3.5 oz (101 g) bar of 70–85% chocolate carries 891 mg. In a 10 lb dog that is 196 mg/kg, more than three times the seizure threshold, from one bar that fits in a coat pocket. A 25 lb dog gets 79 mg/kg from the same bar — still well into the seizure band. If there is one row worth remembering, it is that one.
 
 **A quarter of the bar is enough.** For the 25 lb dog, a quarter of that dark bar reaches 20 mg/kg. This is why "he only ate a couple of squares" is not the reassuring sentence it sounds like when the squares came off an 85% bar.
 
-**The baking drawer is more dangerous than the candy bowl.** One tablespoon of semisweet baking bar is 62 mg, and the box of instant pudding mix shaken out on the floor is 195 mg. The pudding mix is dry powder whose label reads like dessert and whose dose lands a 10 lb dog at 43 mg/kg, in the cardiac band.
+**The baking drawer is more dangerous than the candy bowl.** One tablespoon of semisweet baking bar is 62 mg, and the box of instant pudding mix shaken out on the floor is 195 mg. The pudding mix is a dry powder whose label reads like dessert, and its dose lands a 10 lb dog at 43 mg/kg, in the cardiac band.
 
 **The cookie is not the problem, the dozen is.** One medium chocolate chip cookie is 23 mg, which is 2 mg/kg in a 25 lb dog. Ten cookies is 20 mg/kg plus a fat load, and ten cookies is a plausible thing for a dog to do to a cooling rack.
 
@@ -267,8 +268,8 @@ If the wrapper is on the floor and the dog is in front of you, work in this orde
 1. **Keep every piece of evidence.** The wrapper, the box, the foil, the recipe if it was a brownie, and the time you think it happened. The cacao percentage, net weight and product name are what make the arithmetic possible. Photograph the wrapper with your phone before you throw anything away.
 2. **Weigh the dog.** A bathroom scale works: weigh yourself, then yourself holding the dog, and subtract. Guessing a dog's weight is the most common error in the whole calculation, and it goes both ways — a "small" Labrador is often 80 lb (36 kg).
 3. **Do the division before you call.** Grams eaten × milligrams per gram ÷ weight in kilograms. If you are not sure how much was eaten, assume the worst: the whole bar, the most concentrated piece in the box.
-4. **Call one of the two poison services, or your vet.** ASPCA Animal Poison Control Center, (888) 426-4435, 24 hours a day, consultation fee $95. Pet Poison Helpline, (855) 764-7661, 24 hours a day, incident fee $99. Both are staffed by veterinary toxicologists, and both will give you a risk assessment and a plan rather than a phone tree. In Georgia, a 2025 state law has limited both services' ability to advise owners directly, as of late 2025; your veterinarian can call them on your behalf.
-5. **Decide on transport with the number in hand.** Under 20 mg/kg with a normal dog, the usual plan is a call, water down, and hourly checks — and a bowl whose normal level you actually know is more useful than a guess, which is the method in [how much water a dog should drink](how-much-water-should-a-dog-drink.html). At 40 mg/kg or above, or any tremor, pacing or vomiting, go. If the dog is a puppy, elderly, or has a heart or liver condition, go earlier than the number suggests.
+4. **Call one of the two poison services, or your vet.** ASPCA Animal Poison Control Center, (888) 426-4435, 24 hours a day, consultation fee $95. Pet Poison Helpline, (855) 764-7661, 24 hours a day, incident fee $89. Both are staffed by veterinary toxicologists, and both will give you a risk assessment and a plan rather than a phone tree. One exception: a Georgia law that took effect on July 1, 2025, has left both services unable to advise Georgia pet owners directly. There, call your veterinarian, who can call the hotline on your behalf.
+5. **Decide on transport with the number in hand.** Under 20 mg/kg with a normal dog, the usual plan is a call, fresh water, and a check every hour. Knowing what the bowl normally looks like helps here: sudden heavy drinking is one of the first signs, and [how much water a dog should drink](how-much-water-should-a-dog-drink.html) covers that baseline. At 40 mg/kg or above, or any tremor, pacing or vomiting, go. If the dog is a puppy, a senior, or has a heart or liver condition, go earlier than the number suggests.
 
 ### What the toxicologist will ask
 
@@ -286,7 +287,7 @@ Bring the wrapper to the clinic. It is worth more than a description, and it let
 
 ## What not to do
 
-**Do not make the dog vomit at home unless a veterinarian or a toxicologist tells you to.** It is the single most common home mistake. Induced vomiting sends stomach contents into the lungs in a dog that is arousable and uncoordinated, and aspiration pneumonia is a second, longer emergency than the chocolate. Hydrogen peroxide, the usual home method, also causes stomach and esophageal injury at the doses people use, and it is easy to get the dose wrong in a small dog. Cornell notes that vomiting can still be induced in the clinic several hours after ingestion, because chocolate absorbs slowly — the window is wider than the internet suggests, and it belongs to the vet.
+**Do not make the dog vomit at home unless a veterinarian or a toxicologist tells you to.** It is the single most common home mistake. Vomiting brings stomach contents up with little warning, and in a dog that is already wobbly or drowsy they can end up in the lungs; aspiration pneumonia is a second, longer emergency than the chocolate. Hydrogen peroxide, the usual home method, also causes stomach and esophageal injury at the doses people use, and it is easy to get the dose wrong in a small dog. Cornell notes that vomiting can still be induced in the clinic several hours after ingestion, because chocolate absorbs slowly — the window is wider than the internet suggests, and it belongs to the vet.
 
 **Do not wait for symptoms when the math says 40 mg/kg or more.** Signs take six to twelve hours to appear, and the treatment that works best — decontamination — is most effective before they do. Waiting for the dog to look sick is waiting until the easiest intervention has passed.
 
@@ -300,7 +301,7 @@ Bring the wrapper to the clinic. It is worth more than a description, and it let
 
 ## At the clinic
 
-What happens in the first hour depends on the dose and the clock. A dog that is seen within two to four hours and has no signs is usually a decontamination case: emesis induced under supervision, then a single low dose of activated charcoal if it is appropriate. Merck sounds a caution on charcoal here, because chocolate's sugar load and the methylxanthines' diuretic effect leave many of these dogs dehydrated, and charcoal has been associated with hypernatremia in exactly this scenario. It is a considered decision, not a routine one.
+What happens in the first hour depends on the dose and the clock. A dog seen within a couple of hours of eating chocolate that is still acting normally is usually a decontamination case: emesis induced under supervision, then a single low dose of activated charcoal only if the dose was high enough to justify it. Merck urges caution with charcoal here, because chocolate's sugar load and the methylxanthines' diuretic effect leave many of these dogs dehydrated, and charcoal has been associated with high blood sodium in dogs with chocolate exposure. It is a considered decision, not a routine one.
 
 A dog with signs, or a dose above 40 mg/kg, gets more:
 
@@ -308,16 +309,16 @@ A dog with signs, or a dose above 40 mg/kg, gets more:
 - Medications to control tremors and seizures, usually benzodiazepines
 - Antiarrhythmics such as lidocaine or a beta-blocker if the rhythm is unstable, with a rhythm strip to guide them
 - Active cooling if body temperature climbs
-- Frequent urination support, because the methylxanthines are diuretics and the drug is cleared in the urine
+- Urinary catheterization or frequent walks to encourage urination, because the methylxanthines are diuretics and are cleared in the urine
 - Blood work for potassium, glucose and kidney values, repeated
 
-Most dogs with a moderate dose are monitored for 12 to 24 hours and go home when the heart rate and rhythm are stable and they are keeping water down. A dog that seized or had an arrhythmia stays longer, sometimes two or three days, because the half-life keeps the dose in play. The cost drivers are the overnight monitoring, the fluids and the repeat blood work, not the antidote — there is no antidote.
+Most dogs with a moderate dose are monitored for 12 to 24 hours and go home when the heart rate and rhythm are stable and they are keeping water down. A dog that seized or had an arrhythmia stays longer, sometimes two or three days, because the half-life keeps the dose in play. Most of the bill is monitoring, fluids and repeat blood work, not an antidote — there is no antidote.
 
 The prognosis is good when the dog is seen early. Chocolate ingestion is one of the most common toxicology calls in veterinary practice and one of the least fatal: in a Veterinary Poisons Information Service review of about 1,000 canine cases with follow-up, five were fatal. Half the reported cases never developed signs at all. What separates the good outcomes from the bad ones is not luck, it is the delay between the wrapper and the phone call.
 
 ## The same box, a different poison
 
-Chocolate is rarely the only hazard in the tin, and two of its neighbors are more dangerous per gram.
+Chocolate is rarely the only hazard in the tin, and several of its neighbors are more dangerous, gram for gram.
 
 | Also in the box | The number that matters | Why it is worse than the chocolate |
 | --- | --- | --- |
@@ -329,19 +330,19 @@ Chocolate is rarely the only hazard in the tin, and two of its neighbors are mor
 | Alcohol-filled truffles, rum balls | Ethanol | A second toxin with its own dose, and a small dog can be drunk on one or two |
 | Cocoa bean hull mulch | 9 mg/g, unless de-theobrominated in processing | Outdoors, all day, in quantity |
 
-The xylitol row deserves its own paragraph, because it is the one that gets missed. Dogs are the only domestic species in which xylitol toxicosis is reported, and the mechanism is a rapid insulin release. A dog that eats xylitol-sweetened chocolate can be hypoglycemic before any chocolate sign appears, and the treatment is dextrose, not decontamination alone. If the package says sugar-free, read the ingredients for xylitol, birch sugar or "sugar alcohol" and say so on the phone. Cats are not at risk from xylitol, which is one of the few places where the cat is the easier patient. And if the real question is the everyday one — what a dog can share from a plate, and how much of it — [the apples guide](can-dogs-eat-apples-safely.html) sets out the 10% treat budget that keeps a square of chocolate a treat rather than a habit.
+The xylitol row deserves its own paragraph, because it is the one that gets missed. Dogs are the only domestic species in which xylitol toxicosis is reported, and the mechanism is a rapid insulin release. A dog that eats xylitol-sweetened chocolate can be hypoglycemic before any chocolate sign appears, and the treatment is dextrose, not decontamination alone. If the package says sugar-free, read the ingredients for xylitol, birch sugar or "sugar alcohol" and say so on the phone. Cats are not at risk from xylitol, which is one of the few places where the cat is the easier patient. And if the real question is the everyday one — what a dog can share from a plate, and how much of it — [the apples guide](can-dogs-eat-apples-safely.html) sets out the 10% treat budget and which foods fit inside it.
 
 ## Cats, and the rest of the house
 
-There are no published methylxanthine thresholds for cats, because the cases are rare and the data is thin. The same arithmetic is still the best available approximation, and it lands harder: a 10 lb (4.5 kg) cat is the same denominator as a 10 lb dog, and cats do not taste sweetness but will still eat butter, cream and chocolate mousse. The fat is often the bigger problem in a cat, and pancreatitis in cats is quiet and serious.
+There are no published methylxanthine thresholds for cats, because the cases are rare and the data is thin. The same arithmetic is still the best available approximation, and a 10 lb (4.5 kg) cat is the same denominator as a 10 lb dog. Cats cannot taste sweetness, but they will still lap up butter, cream or chocolate mousse. The fat is often the bigger problem in a cat, and pancreatitis in cats is quiet and serious.
 
-The practical difference is not the dose, it is the accessibility. Cats do not counter-surf for chocolate, they walk on the counter and knock it down, and a cat that has licked a bowl of chocolate ganache has taken in far less than a dog would. Call if a cat has eaten a visible amount of dark or baking chocolate; watch a cat that licked a spoon.
+The practical difference is not the dose, it is the accessibility. Dogs counter-surf; cats walk on the counter and knock the bar down. A cat that has licked a bowl of chocolate ganache has taken in far less than a dog would. Call if a cat has eaten a visible amount of dark or baking chocolate; watch a cat that licked a spoon.
 
-## So it happens once
+## So it happens only once
 
-December is the busiest month for this, and not because the chocolate changes: the same weeks that bring [cold-weather walks](how-cold-is-too-cold-for-dogs.html) bring tins, gift boxes and visitors who put a bag down by the door. The prevention that works is boring and specific. Chocolate goes in a closed container on a shelf above the dog's jump height — not the coffee table, not the bedside, not the low pantry shelf where the baking supplies live. Gift bags and boxes are unpacked onto a counter or a table, never the floor. Advent calendars come down from the mantel at night, because the foil doors are the perfect size for a dog to investigate. Halloween buckets live on a high shelf, not in a child's room. Handbags, backpacks and coat pockets are hung up, since a wrapped chocolate in a coat pocket is the most common single-ingestion story in the emergency room.
+December is the busiest month for this, and not because the chocolate changes: the same weeks that bring [cold-weather walks](how-cold-is-too-cold-for-dogs.html) bring tins, gift boxes and visitors who put a bag down by the door. The prevention that works is boring and specific. Chocolate goes in a closed container on a shelf above the dog's jump height — not the coffee table, not the bedside, not the low pantry shelf where the baking supplies live. Gift bags and boxes are unpacked onto a counter or a table, never the floor. Advent calendars come down from the mantel at night, because the foil doors are the perfect size for a dog to investigate. Halloween buckets live on a high shelf, not in a child's room. Handbags, backpacks and coat pockets are hung up, since a wrapped chocolate in a coat pocket is a story every emergency clinic knows.
 
-Two habits do most of the work. The first is that the dog is taught "leave it" and "drop it" with something better on offer, so the wrapper can be traded rather than chased. The second is that the house has one chocolate shelf, and everyone in the house knows where it is. A dog cannot eat what is behind a closed door.
+Two habits do most of the work. The first is that the dog is taught "leave it" and "drop it" with something better on offer, so the wrapper can be traded rather than chased. The second is that the house has one chocolate shelf, and everyone in the house knows where it is. A dog cannot eat what is out of reach.
 
 If it does happen again, the sequence is the same as it was tonight: wrapper, weight, division, call. The number is what makes it manageable. Everything else — the guilt, the mess, the ruined evening — is noise around four lines of arithmetic.
 
@@ -355,7 +356,7 @@ The published oral LD50 for theobromine and caffeine in dogs is 100–200 mg/kg.
 
 ### My dog ate one chocolate chip. Should I worry?
 
-Almost certainly not. A single milk chocolate chip weighs about 0.5 g and carries roughly 1 mg of methylxanthines; in a 25 lb dog that is about 0.08 mg/kg, some 250 times below the first-sign line. A handful is still small. The cases that matter are dark chocolate, baking chocolate, cocoa powder, and any amount in a dog under 10 lb (4.5 kg), where the same handful divides by a much smaller number.
+Almost certainly not. A single milk chocolate chip weighs about 0.5 g and carries roughly 1 mg of methylxanthines; in a 25 lb dog that is about 0.08 mg/kg, more than 200 times below the first-sign line. A handful is still small. The cases that matter are dark chocolate, baking chocolate, cocoa powder, and any amount in a dog under 10 lb (4.5 kg), where the same handful divides by a much smaller number.
 
 ### How long after eating chocolate do symptoms appear?
 
@@ -371,7 +372,7 @@ It contains almost no methylxanthines — 0.04 mg per gram — so it is not a ch
 
 ### Is dark chocolate worse than milk chocolate?
 
-Yes, by roughly 2.5 to 6 times per gram, and more than that at high cacao percentages. Semisweet and dark chocolate carry 5.3–5.6 mg per gram against milk chocolate's 2.3 mg, and an 85% bar is higher still. A single 3.5 oz (101 g) bar of 70–85% chocolate is 891 mg — a seizure-band dose for a 25 lb dog.
+Yes. Semisweet and dark chocolate carry 5.3–5.6 mg per gram against milk chocolate's 2.3 mg — roughly 2.3 times as much — and an 85% bar is higher still, at about 13 mg per gram. A single 3.5 oz (101 g) bar of 70–85% chocolate is 891 mg — a seizure-band dose for a 25 lb dog.
 
 ### My dog ate chocolate and seems fine. Can I wait?
 
