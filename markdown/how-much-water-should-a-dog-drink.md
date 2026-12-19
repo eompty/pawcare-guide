@@ -7,6 +7,7 @@ updated: 2026-12-09
 category: Everyday Care
 tags: water, hydration, dehydration, drinking, dog health, body weight
 reading: 10
+disclaimer: This guide is educational. How much water a dog needs depends on its weight, diet, activity and the weather, so the range here is a starting point for judging your own dog's baseline, not a diagnosis. If your dog refuses water for 12 hours, is vomiting or has diarrhea, has tacky gums or sunken eyes, or is drinking more than 100 mL/kg a day (1.6 fl oz per pound) - the veterinary line for excessive thirst (polydipsia) - call your vet or an emergency clinic now.
 hero_image: assets/src/water-hero.jpg
 image_alt: A wide stoneware bowl of fresh water on rumpled linen beside a sprig of pine, in morning light from a window
 hero_caption: The bowl is the cheapest diagnostic tool in the house. It only works if you know what the dog usually drinks.
