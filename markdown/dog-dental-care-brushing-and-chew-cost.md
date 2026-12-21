@@ -7,7 +7,7 @@ updated: 2026-12-21
 category: Health
 tags: dental care, brushing, periodontal disease, dental chews, VOHC, tartar, teeth cleaning cost
 reading: 16
-disclaimer: This guide is educational, not a diagnosis or a treatment plan. How often a dog needs a professional cleaning, and whether it can safely be anesthetized, are decisions for a veterinarian who has examined the mouth. A dog that stops eating, drools, holds its head to one side or has a swollen jaw under the eye needs an appointment now, not a new chew.
+disclaimer: This guide is educational, not a diagnosis or a treatment plan. How often a dog needs a professional cleaning, and whether it can safely go under anesthesia, are decisions for a veterinarian who has examined the dog. A dog that stops eating, drools, holds its head to one side or has a swollen jaw under the eye needs an appointment now, not a new chew.
 hero_image: assets/src/dental-hero.jpg
 image_alt: A woman's hand lifts a brown dog's lip to expose the side teeth and gum line while a soft pet toothbrush rests against the back teeth, lit by warm window light on cream linen
 hero_caption: The back teeth are where the brush stops and the chew starts. They are also where most of the tartar in a dog's mouth collects, and the last place an owner sees.
@@ -52,7 +52,7 @@ carousel:
     kicker: Two minutes, once a day
     title: The routine behind those numbers
     steps:
-      - "Paste first | Pet toothpaste only. Human paste is fluoride and detergent that the dog swallows."
+      - "Paste first | Pet toothpaste only. Human paste is full of fluoride and detergents the dog will swallow."
       - "Bristles at 45 degrees | Aim at the gum line, small circles, back teeth first."
       - "Outside walls | Ten seconds a side. The tongue side mostly looks after itself."
       - "Pay with something | A marker word and the walk, not a biscuit."
@@ -75,11 +75,11 @@ carousel:
       - A chew small enough to gulp whole
       - Anesthesia-free scraping sold as a cleaning
     alt: Two columns - safe dental care with a VOHC seal, the right size chew, one a day taken from the meal, and a soft brush with pet paste; against cooked bones, antlers, ice, chews small enough to gulp, and anesthesia-free scraping.
-    note: Jaw swelling under the eye, one-sided chewing, dropping food or a month of new breath means an appointment, not a different chew.
+    note: Jaw swelling under the eye, one-sided chewing, dropped food or a month of bad breath means booking an appointment, not trying a different chew.
 tldr:
   - **Plaque is soft for about a day.** It forms within six hours of a meal or a cleaning and begins to mineralize within 24, so a brush has to get there every 24 to 48 hours. **Every other day is the floor, daily is the target.** In a 28-day trial, daily brushing cut plaque 37% and tartar 80%; every other day cut plaque 25% and tartar 62%; once a week cut plaque 10%, which was no better than not brushing.
-  - **A daily dental chew costs $218 to $608 a year; a professional cleaning averages $388.** Spread over an 18-month interval, that cleaning is $259 a year and 71 cents a day, and four of the six chew options in this guide cost more per year than that. A $15.29 brush-and-paste kit plus one spare tube is about $23 a year.
-  - **Most daily chews eat about 10% to 13% of the day's calories.** A Greenies Regular is 91 kcal against a 69 kcal treat budget for a 25 lb dog; a Greenies Large is 147 kcal against 143 for a 66 lb dog. The label says to cut the meal by 88 and 145 kcal, and that instruction is the part owners skip.
+  - **A daily dental chew costs $218 to $608 a year; a professional cleaning averages $388.** Spread over an 18-month interval, that cleaning is $259 a year and 71 cents a day, and four of the six home-care options in this guide cost more per year than that. A $15.29 brush-and-paste kit plus one spare tube is about $23 a year.
+  - **Most daily chews add about 10% to 13% of the day's calories.** A Greenies Regular is 91 kcal against a 69 kcal treat budget for a 25 lb dog; a Greenies Large is 147 kcal against 143 for a 66 lb dog. The label says to cut the meal by 88 and 145 kcal, and that instruction is the part owners skip.
 sources:
   - Cornell University College of Veterinary Medicine, Riney Canine Health Center, "Periodontal disease" | https://www.vet.cornell.edu/departments-centers-and-institutes/riney-canine-health-center/health-topics/canine-health-information/periodontal-disease
   - Cornell University College of Veterinary Medicine, "Dental disease and home dental care" | https://www.vet.cornell.edu/departments-centers-and-institutes/riney-canine-health-center/canine-health-information/dental-disease-and-home-dental-care
@@ -110,9 +110,9 @@ sources:
   - PawPrices, "Greenies Price per Chew by Size and Pack", updated December 2026 (tub prices) | https://pawprices.com/blog/greenies-cost-per-chew-by-size/
 ---
 
-A dog's mouth has 42 teeth, and almost everything that goes wrong in it happens where no toothbrush can see. Cornell's numbers are the ones to keep: **80 to 90% of dogs over three already have some periodontal disease**, small breeds sooner, and the damage is usually advanced before an owner notices anything at all.
+A dog's mouth has 42 teeth, and almost everything that goes wrong in it happens where no toothbrush can see. Cornell's numbers are the ones to keep: **80 to 90% of dogs over three already have some periodontal disease**, small breeds even sooner, and the damage is usually advanced before an owner notices anything at all.
 
-So the useful questions are not "which chew is best" or "how often should I really brush", asked separately. They are the same question: what gets removed before the plaque sets, and what does the rest cost? This guide does the three sums that are usually printed apart - how often brushing still works, what a year of each option costs in dollars, and what the calories in a daily chew do to a dog's waistline - and then the bill for the one part of dental care an owner cannot do at home.
+So the useful questions are not "which chew is best?" or "how often should I really brush?", asked separately. They are the same question: what gets removed before the plaque sets, and what does the rest cost? This guide does the three sums that are usually printed apart - how often brushing still works, what a year of each option costs in dollars, and what the calories in a daily chew do to a dog's waistline - and then the bill for the one part of dental care an owner cannot do at home.
 
 ## The 48-hour clock
 
@@ -120,9 +120,9 @@ Plaque is a biofilm: bacteria that build a sticky, organized layer on the tooth 
 
 The clock starts as soon as the tooth is clean. VCA notes that **plaque forms in as little as six hours** after a professional cleaning. Cornell adds the next step: within as little as **24 hours**, calcium and other minerals in saliva begin to harden that film into calculus, which is the rough material an owner recognizes. Once it has mineralized, bristles skate over it. The area it covers also grows, and rough mineral attracts more plaque the way a scuffed wall attracts dirt.
 
-::: figure | dental-clock | What happens in the first three days | What happens to plaque on a clean tooth over three days, and the point where a brush stops working. | Forming within six hours from VCA; mineralization beginning within 24 hours from Cornell; the matte, mineralized layer is the point at which scaling, not brushing, is the only removal.
+::: figure | dental-clock | What happens in the first three days | What happens to plaque on a clean tooth over three days, and the point where a brush stops working. | Forming within six hours from VCA; mineralization beginning within 24 hours from Cornell; the matte, mineralized layer is the point where scaling, not brushing, is the only thing that works.
 
-There are two consequences, and both cost money if they are missed.
+There are two consequences, and both get expensive if you miss them.
 
 **Gingivitis is reversible; periodontitis is not.** The gums react to plaque with inflammation, which is stage 1 periodontal disease - red, puffy, often bleeding a little when a nail runs along the gum. Clean the teeth properly at that stage and the gum returns to normal. Past it, the infection moves into the tissues that hold the tooth in the bone, and the AAHA staging system measures the result in attachment loss: under 25% at stage 2, 25 to 50% at stage 3, over 50% at stage 4, where the choice is periodontal surgery or extraction. Bone that has been lost does not grow back, which is why "I will deal with it next year" is a decision with a permanent price.
 
@@ -130,11 +130,11 @@ There are two consequences, and both cost money if they are missed.
 
 ## How often to brush, measured
 
-Most advice says "daily", and then leaves the reader to decide how much of that matters. There is a trial that answers the question properly, and it is worth knowing the shape of it because the numbers are the argument.
+Most advice says "daily," and then leaves the reader to decide how much of that matters. There is a trial that answers the question properly, and it is worth knowing the shape of it because the numbers are the argument.
 
-Harvey, Serfilippi and Barnvos brushed the teeth of 125 beagles for 28 days in five groups of 25: daily, every other day, weekly, every other week, and not at all. Every group ate the same dry food, every technician used the same technique - bristles at 45 degrees to the gum line, three back-and-forth strokes, then one stroke away from the gum - and the scoring used the standard plaque, calculus and gingivitis indices on the teeth scored in dental trials.
+Harvey, Serfilippi and Barnvos brushed the teeth of 125 beagles for 28 days in five groups of 25: daily, every other day, weekly, every other week, and not at all. Every group ate the same dry food, every technician used the same technique - bristles at 45 degrees to the gum line, three back-and-forth strokes, then one stroke away from the gum - and the scoring followed the standard plaque, calculus and gingivitis indices used in dental trials.
 
-::: figure | dental-brushing | Brushing frequency, measured | What 28 days of daily, alternate-day, weekly and every other week brushing did to plaque, against dogs that were never brushed. | Plaque reduction against the unbrushed control group, Harvey et al., Journal of Veterinary Dentistry 32(1), 2015. Tartar and gingivitis figures in the sub-lines are from the same trial.
+::: figure | dental-brushing | Brushing frequency, measured | What 28 days of daily, alternate-day, weekly and every other week brushing did to plaque, against dogs that were never brushed. | Plaque reduction against the unbrushed control group, Harvey et al., Journal of Veterinary Dentistry 32(1), 2015. The tartar and gingivitis figures in the detail lines come from the same trial.
 
 The results, against the dogs that were never brushed:
 
@@ -145,11 +145,11 @@ The results, against the dogs that were never brushed:
 | Once a week | 9.9% less (not significant) | 22.8% less | no significant change |
 | Every other week | 1.8% less (no effect) | no significant change | no significant change |
 
-Read the middle two rows together and the rule writes itself. **Daily and every other day both worked; weekly and every other week did not, on the measure that matters most.** Plaque that stays a week has already begun to set, so the brush is no longer removing a film, it is polishing a mineral. Tartar still fell 22.8% with weekly brushing, which is worth having, but the gum - the tissue that decides whether the tooth stays - did not improve.
+Read the top two rows against the bottom two and the rule writes itself. **Daily and every other day both worked; weekly and every other week did not, on the measure that matters most.** Plaque that stays a week has already begun to set, so the brush is no longer removing a film; it is polishing a mineral. Tartar still fell 22.8% with weekly brushing, which is worth having, but the gum - the tissue that decides whether the tooth stays - did not improve.
 
-That gives most households a realistic target. If daily is achievable, do it; the trial says it is the best result available from a toothbrush. If daily is not, **every other day captures about two thirds of the tartar benefit and roughly half the plaque and gum benefit**, and it is a routine that survives a busy week. Once a week is the point where the money spent on paste and brushes stops buying much.
+That gives most households a realistic target. If daily is achievable, do it; the trial says it is the best result available from a toothbrush. If daily is not, **every other day keeps about two thirds of the plaque benefit, three quarters of the tartar benefit and half of the gum benefit**, and it is a routine that survives a busy week. Once a week is the point where the money spent on paste and brushes stops buying much.
 
-One more finding is worth carrying into the next section. A review of home-care evidence reaches the same order of merit: daily brushing controls plaque better than a daily dental chew or a dental diet. Chews are an addition to the plan, not a swap.
+One more finding is worth carrying into the next section. A review of home-care evidence reaches the same ranking: daily brushing controls plaque better than a daily dental chew or a dental diet. Chews are an addition to the plan, not a swap.
 
 ## The two-minute routine that produced those numbers
 
@@ -187,7 +187,7 @@ Applied to the products most owners actually buy, at Chewy prices checked in Dec
 
 ::: figure | dental-costs | A year of each option | Seven ways to spend the dental budget, drawn on one scale, with the cleaning marked in clay. | One item a day for 365 days, at Chewy prices checked in December 2026; Greenies tub prices from a December 2026 price check. The cleaning bar is $388 twice in three years, divided by three.
 
-The clay bar is the part that reorganizes the decision. **A cleaning every 18 months works out to $259 a year, or 71 cents a day.** Four of the six home-care options in the table above cost more per year than that, and the most expensive costs 2.3 times as much. That does not make chews a waste - the trials behind the VOHC seal show daily chewing reduces plaque or tartar, and a dog that will not tolerate a brush still needs something - but it does mean the chew is not the economical substitute for a cleaning that the price per bag suggests. It is the convenient half of a plan that still needs the other half.
+The clay bar is the one that reframes the decision. **A cleaning every 18 months works out to $259 a year, or 71 cents a day.** Four of the six home-care options in the table above cost more per year than that; the priciest chew runs 2.3 times as much, and the dental diet more than five times. That does not make chews a waste - the trials behind the VOHC seal show daily chewing reduces plaque or tartar, and a dog that will not tolerate a brush still needs something - but it does mean the chew is not the economical substitute for a cleaning that the price per bag suggests. It is the convenient half of a plan that still needs the other half.
 
 Two products deserve their own arithmetic, because their cost depends on the dog rather than the pack.
 
@@ -206,11 +206,11 @@ Those water figures are the normal ranges from the [water intake guide](how-much
 
 ## The calorie tax on a daily chew
 
-Here is the part that no product page puts next to the price. A dental chew is a treat, and a treat has calories. Veterinary nutrition guidance, including the WSAVA Global Nutrition Toolkit, puts all treats together under **about 10% of daily calories**, with the rest coming from a complete diet. The [feeding guide](how-much-should-i-feed-my-dog.html) works the calorie budget out weight by weight; the short version is 70 x kg^0.75 x 1.6 for a neutered adult at ideal weight.
+Here is the part that no product page puts next to the price. A dental chew is a treat, and a treat has calories. Veterinary nutrition guidance, including the WSAVA Global Nutrition Toolkit, puts all treats together under **about 10% of daily calories**, with the rest coming from a complete diet. The [feeding guide](how-much-should-i-feed-my-dog.html) works the calorie budget out weight by weight; the short version is 70 × kg^0.75 × 1.6 for a neutered adult at ideal weight.
 
 A 25 lb (11 kg) dog needs roughly 690 kcal a day, so its whole treat budget is 69 kcal. One Greenies Regular is 91.
 
-::: figure | dental-calories | One chew, one treat budget | Four common chews, each counted against the 10% treat budget of a dog at the bottom of its own size band. | Calories are the labeled values per chew; budgets are 70 x kg^0.75 x 1.6. The line marks the 10% limit, which is where the sub-lines on a pack stop being a suggestion.
+::: figure | dental-calories | One chew, one treat budget | Four common chews, each counted against the 10% treat budget of a dog near the low end of its own size band. | Calories are the labeled values per chew; budgets are 70 × kg^0.75 × 1.6. The line marks the 10% limit; a chew that crosses it has to come out of the meal, not go on top of it.
 
 | Chew | Labeled for | Calories | Dog in that band | Daily calories | Share of the day | Share of the treat budget |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -219,9 +219,9 @@ A 25 lb (11 kg) dog needs roughly 690 kcal a day, so its whole treat budget is 6
 | Greenies Large | 50-100 lb | 147 kcal | 66 lb (30 kg) | 1,433 kcal | 10% | 103% |
 | DentaLife Large | 40 lb and up | 100 kcal | 44 lb (20 kg) | 1,058 kcal | 9% | 95% |
 
-Three of the four exceed the treat budget for a dog at the bottom of the band the pack recommends. The labels know this, which is why Greenies prints the correction on the box: **reduce the main meal by 88 kcal for a Regular, 145 kcal for a Large.** That line is not fine print, it is the difference between a dental chew and a slow weight gain of about a pound a month on a small dog that gets no other treats.
+Three of the four exceed the treat budget for a dog near the low end of the band the pack recommends. The labels account for this. Greenies prints the correction right on the box: **reduce the main meal by 88 kcal for a Regular, 145 kcal for a Large.** That line is not fine print; it is the difference between a dental chew and a slow weight gain of about a pound a month on a small dog that gets no other treats.
 
-The practical version is one sentence: count the chew in the day's food, not on top of it. Put a quarter cup less kibble in the bowl, or feed the chew instead of the evening biscuit. The budget is the same one every treat comes out of, and the [apple guide](can-dogs-eat-apples-safely.html) shows what it buys in a food that costs 12 kcal a wedge.
+The practical version is one sentence: count the chew in the day's food, not on top of it. Put a quarter cup less kibble in the bowl, or feed the chew instead of the evening biscuit. The budget is the same one every treat comes out of, and the [apple guide](can-dogs-eat-apples-safely.html) shows what the budget buys in a food that costs 12 kcal a wedge.
 
 ## What the seal means, and which products earn it
 
@@ -277,7 +277,7 @@ Stacked, the same dog's bill climbs: cleaning alone $388, with bloodwork $656, w
 
 ::: photo | assets/src/dental-xray.jpg | A veterinarian in gloves holds a dog dental radiograph against a lit viewing box, the roots and jaw bone visible on the film | Most of the tooth is under the gum. The radiograph is what turns "the teeth look okay" into a decision about three specific roots. | Illustration: PawCare Guide
 
-**Is anesthesia the risk worth worrying about?** Less than most owners believe, and more than a groomer's reassurance suggests. The largest prospective study of the question, the UK's CEPSAF cohort of about 98,000 dogs, put anesthetic-related death at **0.17% overall, 0.05% in healthy dogs (about 1 in 2,000) and 1.33% in sick dogs**. Risk rises with age and falls with weight: the same study's case-control analysis found dogs under 11 lb (5 kg) with nearly eight times the odds, and dogs 12 and older with about seven times the odds, of a young adult. That is an argument for bloodwork, an IV, monitoring and a clinic that does dental work routinely - not for skipping the procedure and letting periodontal disease advance, which carries its own measurable risk of pain, infection and tooth loss.
+**Is anesthesia the risk worth worrying about?** Less than most owners believe, and more than a groomer's reassurance suggests. The largest prospective study of the question, the UK's CEPSAF cohort of about 98,000 dogs, put anesthetic-related death at **0.17% overall, 0.05% in healthy dogs (about 1 in 2,000) and 1.33% in sick dogs**. Risk rises with age and falls with weight in the same study: dogs under 11 lb (5 kg) were about eight times as likely to die as dogs weighing 5 to 15 kg (11 to 33 lb), and dogs 12 and older about seven times as likely as dogs in the 6-month to 8-year range. That is an argument for bloodwork, an IV, monitoring and a clinic that does dental work routinely - not for skipping the procedure and letting periodontal disease advance, which carries its own measurable risk of pain, infection and tooth loss.
 
 ## Anesthesia-free scraping, and why it is not a cleaning
 
@@ -289,7 +289,7 @@ The illustration the AVMA used is hard to forget: a 5-year-old Cavalier King Cha
 
 ## What never goes in the mouth
 
-The FDA's warning about bone treats is the clearest number in this whole subject. Between November 2010 and September 2017 the agency received about **68 reports involving roughly 90 dogs, and about 15 of those dogs died**. The products were processed and packaged - ham bones, pork femurs, rib bones, smoked knuckle bones - not raw butcher bones, and the injuries were the ones you would predict: choking, obstruction, cuts to the mouth and tonsils, vomiting, bloody stool.
+The FDA's warning about bone treats has the clearest numbers in this whole subject. Between November 2010 and September 2017 the agency received about **68 reports involving roughly 90 dogs, and about 15 of those dogs died**. The products were processed and packaged - ham bones, pork femurs, rib bones, smoked knuckle bones - not raw butcher bones, and the injuries were the ones you would predict: choking, obstruction, cuts to the mouth and tonsils, vomiting, bloody stool.
 
 The same logic covers the rest of the hard-chew shelf. Antlers, hooves, nylon bones and ice cubes are all harder than a dog's tooth, and the tooth loses; the damage is usually a slab fracture of an upper fourth premolar, which is a root canal or an extraction under anesthesia. Cornell's home-care guidance names bones, antlers, hooves, rawhide and hard manufactured toys as the group to be careful with, and adds the reason a dental chew is different: a VOHC-accepted chew is soft enough to give, and shaped to wrap the tooth, so it abrades rather than breaks.
 
@@ -316,13 +316,13 @@ Putting the parts together, a workable 12-month plan looks like this:
 | --- | --- | --- | --- |
 | Brushing target | Every other day, moving to daily | Every other day | Every other day |
 | Chew, if used | Teenie or Petite, 6 months and up | Regular | Large |
-| Calories to take out of the meal | the figure on the pack | 88-91 kcal | 145-147 kcal |
+| Calories to take out of the meal | The figure on the pack | 88-91 kcal | 145-147 kcal |
 | Awake oral exam | Twice a year | Once a year | Once a year |
 | Cleaning interval | Often 12 months; crowded teeth progress faster | 12-24 months, by stage | 12-24 months, by stage |
 | Home-care cost a year | $23 brushing, or $218-$608 with a daily chew | Same | Same |
 | Cleaning, per year | $388 at 12 months, $259 at 18 | Same | Same, near the top of the clinic range |
 
-The last row is the one to plan for. A dog whose mouth is maintained with a brush, an annual exam and a cleaning every 18 months costs about $282 a year in dental care, an average of 77 cents a day, and keeps its teeth. A dog that gets a $608-a-year chew and no cleaning spends more than twice that and still loses the teeth the chewing cannot reach.
+The last row is the one to plan for. A dog whose mouth is maintained with a brush, an annual exam and a cleaning every 18 months costs about $282 a year in brushing and cleanings, an average of 77 cents a day, and keeps its teeth. A dog that gets a $608-a-year chew and no cleaning spends more than twice that and still loses the teeth the chewing cannot reach.
 
 ## Frequently asked questions
 
