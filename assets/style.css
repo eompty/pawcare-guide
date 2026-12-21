@@ -1744,6 +1744,7 @@ tbody td:first-child { font-weight: 500; color: var(--ink); }
 }
 .budget--kcal .budget-track { overflow: visible; }
 .budget--kcal .budget-fill { inset: 0 auto 0 0; }
+.budget--kcal .budget-sub { display: block; margin-left: 0; }
 
 /* --- figure: periodontal stages ---------------------------------------- */
 
