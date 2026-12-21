@@ -6,7 +6,7 @@
     <atom:link href="https://eomblog.com/rss.xml" rel="self" type="application/rss+xml"/>
     <description>Short, source-cited guides to dog and cat nutrition, behavior and preventive health, with the numbers and the veterinary source behind every answer.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 21 Dec 2026 17:13:12 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 17:13:39 +0000</lastBuildDate>
     <item>
       <title>Dog Dental Care: How Often to Brush, and What Chews Cost</title>
       <link>https://eomblog.com/posts/dog-dental-care-brushing-and-chew-cost.html</link>
@@ -14,6 +14,14 @@
       <pubDate>Mon, 21 Dec 2026 09:00:00 -0800</pubDate>
       <category>Health</category>
       <description>Plaque hardens within 24 hours, so every other day is the brushing floor. The chew, water-additive and cleaning math, priced by body weight.</description>
+    </item>
+    <item>
+      <title>My Dog Ate Chocolate: How Much Is Toxic? A Chart by Weight</title>
+      <link>https://eomblog.com/posts/my-dog-ate-chocolate-how-much-is-toxic.html</link>
+      <guid isPermaLink="true">https://eomblog.com/posts/my-dog-ate-chocolate-how-much-is-toxic.html</guid>
+      <pubDate>Sat, 19 Dec 2026 09:00:00 -0800</pubDate>
+      <category>Emergency &amp; Safety</category>
+      <description>The dose that matters is methylxanthines per kilogram: 20 mg/kg brings the first signs, 60 mg/kg brings seizures. Charts by body weight and by product.</description>
     </item>
     <item>
       <title>Flea and Tick Prevention for Dogs: A 12-Month Dosing Chart</title>
