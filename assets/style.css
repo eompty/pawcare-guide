@@ -1780,3 +1780,44 @@ tbody td:first-child { font-weight: 500; color: var(--ink); }
   .stages-cell--3 { border-top-color: var(--clay); }
   .stages-cell--4 { border-top-color: var(--clay-ink); }
 }
+
+/* --- figure: the joint-supplement guide -------------------------------- */
+
+/* Figure 1: force-plate change around a zero line */
+.jbar { display: grid; gap: .9rem; }
+.jbar-row {
+  display: grid; grid-template-columns: 1fr; gap: .35rem;
+  padding-bottom: .8rem; border-bottom: 1px solid var(--line-soft);
+}
+.jbar-row:last-of-type { border-bottom: 0; }
+.jbar-label { font-size: .84rem; font-weight: 600; color: var(--ink); }
+.jbar-sub { display: block; font-weight: 400; color: var(--muted); font-size: .76rem; margin-top: .1rem; }
+.jbar-track { position: relative; height: .85rem; background: var(--line-soft); border-radius: 2px; }
+.jbar-zero { position: absolute; top: -.22rem; bottom: -.22rem; left: 18.18%; width: 2px; background: var(--ink-2); opacity: .55; z-index: 2; }
+.jbar-fill { position: absolute; top: 0; bottom: 0; background: var(--brand); border-radius: 2px; }
+.jbar-fill--neg { background: var(--clay); }
+.jbar-value { font-size: .78rem; color: var(--ink-2); font-variant-numeric: tabular-nums; }
+.jbar-row--ref .jbar-label { color: var(--clay-ink); }
+@media (min-width: 560px) {
+  .jbar-row { grid-template-columns: 14rem 1fr 4.2rem; align-items: center; gap: .8rem; }
+  .jbar-value { text-align: right; }
+}
+.jbar-note { font-size: .84rem; color: var(--ink-2); margin: 0; max-width: 50ch; }
+.jbar-axis { position: relative; height: .95rem; border-top: 1px solid var(--line-soft); font-size: .66rem; letter-spacing: .06em; color: var(--muted); font-variant-numeric: tabular-nums; }
+.jbar-axis span { position: absolute; top: .35rem; transform: translateX(-50%); }
+.jbar-axis span:first-child { transform: none; }
+.jbar-axis span:last-child { transform: translateX(-100%); }
+.jbar-unit { font-size: .66rem; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); margin: 0; }
+
+/* Figures 2-4: budget bars with a sub-line under each label */
+.budget--jointdose .budget-sub,
+.budget--jointcost .budget-sub,
+.budget--jointweight .budget-sub { display: block; margin-left: 0; }
+.budget--jointdose .budget-value,
+.budget--jointcost .budget-value { white-space: nowrap; }
+.budget--jointweight + .dclock-facts { margin-top: .2rem; }
+
+/* Figure 5: "Week 0" needs a wider first column on a phone */
+@media (max-width: 699px) {
+  .dclock--trial .dclock-step { grid-template-columns: 4.6rem 1fr; }
+}
