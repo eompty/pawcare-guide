@@ -1780,3 +1780,37 @@ tbody td:first-child { font-weight: 500; color: var(--ink); }
   .stages-cell--3 { border-top-color: var(--clay); }
   .stages-cell--4 { border-top-color: var(--clay-ink); }
 }
+
+/* --- figure: the ear-infection guide ----------------------------------- */
+
+/* Figure 1: the L-shaped canal (same grid as the apple-parts diagram) */
+.ear-art { width: 100%; height: auto; display: block; }
+.ear-art .e-pinna { fill: var(--sand); stroke: var(--line); stroke-width: 1.4; }
+.ear-art .e-fold { fill: none; stroke: var(--line); stroke-width: 1.2; stroke-linecap: round; }
+.ear-art .e-wall { fill: none; stroke: var(--sand); stroke-width: 30; stroke-linecap: round; }
+.ear-art .e-lumen { fill: none; stroke: var(--paper); stroke-width: 16; stroke-linecap: round; }
+.ear-art .e-mid { fill: none; stroke: var(--muted); stroke-width: 1.2; stroke-dasharray: 3 6; opacity: .55; }
+.ear-art .e-drum { fill: none; stroke: var(--clay); stroke-width: 4.5; stroke-linecap: round; }
+.ear-art .e-cavity { fill: var(--clay-soft); stroke: var(--clay); stroke-width: 1.4; stroke-dasharray: 4 3; }
+.ear-art .e-debris { fill: var(--clay); }
+.ear-art .e-drop { fill: var(--brand); }
+.ear-art .e-stem { fill: none; stroke: var(--brand); stroke-width: 2.4; stroke-linecap: round; }
+.ear-art .e-badge { fill: var(--brand); }
+.ear-art .e-num { fill: var(--paper); font-family: var(--sans); font-size: 11px; font-weight: 700; }
+
+.ear-sw-pinna { background: #d9c49a; }
+.ear-sw-canal { background: #b9c6b4; }
+.ear-sw-debris { background: #a8452c; }
+.ear-sw-drum { background: #c98a5a; }
+.ear-sw-cavity { background: #f0d7c4; }
+
+/* Figures 2-3: budget bars with a sub-line under each label */
+.budget--earcost .budget-sub,
+.budget--eartubes .budget-sub { display: block; margin-left: 0; }
+.budget--earcost .budget-value,
+.budget--eartubes .budget-value { white-space: nowrap; }
+
+/* Figure 4: the seven-day timeline needs a wider first column on a phone */
+@media (max-width: 699px) {
+  .dclock--earweek .dclock-step { grid-template-columns: 5.4rem 1fr; }
+}

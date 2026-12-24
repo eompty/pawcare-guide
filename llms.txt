@@ -9,6 +9,7 @@ ASPCA, WSAVA, USDA FoodData Central) and carries published and
 last-reviewed dates. Content is educational, not a diagnosis.
 
 ## Guides
+- [Dog Ear Infection: Signs, Drops by Weight, and What It Costs](https://eomblog.com/posts/dog-ear-infection-signs-drops-cost.html): Ear infections hit 1 in 14 dogs a year. The signs that mean today, the drops by weight band, and what one episode costs from a $45 swab to $3,800 surgery.
 - [Dog Dental Care: How Often to Brush, and What Chews Cost](https://eomblog.com/posts/dog-dental-care-brushing-and-chew-cost.html): Plaque hardens within 24 hours, so every other day is the brushing floor. The chew, water-additive and cleaning math, priced by body weight.
 - [My Dog Ate Chocolate: How Much Is Toxic? A Chart by Weight](https://eomblog.com/posts/my-dog-ate-chocolate-how-much-is-toxic.html): The dose that matters is methylxanthines per kilogram: 20 mg/kg brings the first signs, 60 mg/kg brings seizures. Charts by body weight and by product.
 - [Flea and Tick Prevention for Dogs: A 12-Month Dosing Chart](https://eomblog.com/posts/flea-and-tick-prevention-for-dogs.html): A monthly dose covers 30 days, not a month, so 12 doses leave five days open. The gap math, the weight bands, and the tick steps that beat Lyme.
@@ -25,7 +26,7 @@ last-reviewed dates. Content is educational, not a diagnosis.
 - [Full text for language models](https://eomblog.com/llms-full.txt): the complete text of every guide in one file, for retrieval and citation.
 - Raw Markdown of any guide: swap the post path for `/markdown/<slug>.md`, linked from each page as `rel="alternate" type="text/markdown"`.
 ## Topics
-- Health: Dog Dental Care: How Often to Brush, and What Chews Cost; Why Is My Dog Shaking? Nine Causes, and the Ones That Are Emergencies
+- Health: Dog Ear Infection: Signs, Drops by Weight, and What It Costs; Dog Dental Care: How Often to Brush, and What Chews Cost; Why Is My Dog Shaking? Nine Causes, and the Ones That Are Emergencies
 - Emergency & Safety: My Dog Ate Chocolate: How Much Is Toxic? A Chart by Weight
 - Parasites: Flea and Tick Prevention for Dogs: A 12-Month Dosing Chart
 - Nutrition: How Much Should I Feed My Dog? A Calorie Chart by Weight; Can Dogs Eat Apples? How Much Is Safe, and What to Avoid
