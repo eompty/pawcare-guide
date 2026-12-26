@@ -6,231 +6,1297 @@ Source: https://eomblog.com/  |  Licence: quote with attribution and a link.
 
 ---
 
-## Cat Not Eating? How Long Is Too Long, and What to Do Tonight
+## Dog Dental Care: How Often to Brush, and What Chews Cost
 
-URL: https://eomblog.com/posts/cat-not-eating.html
-Published: 2026-12-22  |  Last reviewed: 2026-12-22  |  Category: Health
-Summary: A cat that stops eating is on a clock: 24 hours for an adult, 12 for a kitten, and faster for a fat cat. The rule, the causes, and what to try before the vet.
+URL: https://eomblog.com/posts/dog-dental-care-brushing-and-chew-cost.html
+Published: 2026-12-21  |  Last reviewed: 2026-12-21  |  Category: Health
+Summary: Plaque hardens within 24 hours, so every other day is the brushing floor. The chew, water-additive and cleaning math, priced by body weight.
 
 ### Key points
-- A cat who stops eating is not being fussy. Anorexia is a symptom, and in a mature cat it can do real harm within 24 hours; in a kitten under six weeks, 12 hours without food can be lethal.
-- The danger is hepatic lipidosis, or fatty liver. When a cat stops eating, fat moves to the liver faster than the liver can process it, and in an overweight cat that can happen within a few days. More than 90% of cases sit on top of another disease – dental pain, kidney disease, pancreatitis, diabetes, cancer, or stress.
-- Call the vet at 24 hours without food, and go in the same day for a kitten, an overweight or senior cat, a diabetic cat, a cat who is vomiting, hiding, jaundiced or straining in the litter box with no urine. Feed about 167 to 281 kcal a day depending on size, warm the food, and never force-feed or give a human medication.
+- Plaque is soft for about a day. It forms within six hours of a meal or a cleaning and begins to mineralize within 24, so a brush has to get there every 24 to 48 hours. Every other day is the floor, daily is the target. In a 28-day trial, daily brushing cut plaque 37% and tartar 80%; every other day cut plaque 25% and tartar 62%; once a week cut plaque 10%, which was no better than not brushing.
+- A daily dental chew costs $218 to $608 a year; a professional cleaning averages $388. Spread over an 18-month interval, that cleaning is $259 a year and 71 cents a day, and four of the six home-care options in this guide cost more per year than that. A $15.29 brush-and-paste kit plus one spare tube is about $23 a year.
+- Most daily chews add about 10% to 13% of the day’s calories. A Greenies Regular is 91 kcal against a 69 kcal treat budget for a 25 lb dog; a Greenies Large is 147 kcal against 143 for a 66 lb dog. The label says to cut the meal by 88 and 145 kcal, and that instruction is the part owners skip.
 
-The bowl is still full at the end of the day. Not empty and refilled, not licked clean and pushed against the wall - full, with the food dried at the edges in the shape of the can. The cat is on the windowsill. She looks fine. She looks at you when you pick up the bowl, and then she looks past you, at the bird outside, and the evening continues.
+A dog's mouth has 42 teeth, and almost everything that goes wrong in it happens where no toothbrush can see. Cornell's numbers are the ones to keep: **80 to 90% of dogs over three already have some periodontal disease**, small breeds even sooner, and the damage is usually advanced before an owner notices anything at all.
 
-This is the moment the clock starts, and most owners do not know it, because a cat who is not eating does not look sick on day one. By the time she looks sick - hiding, hunched, yellow around the ears - the problem has usually moved from "she is off her food" to something with a hospital bill attached. Cats are good at this. They are also genuinely different from dogs in what a missed meal costs them, and that difference is the reason this guide exists.
+So the useful questions are not "which chew is best?" or "how often should I really brush?", asked separately. They are the same question: what gets removed before the plaque sets, and what does the rest cost? This guide does the three sums that are usually printed apart - how often brushing still works, what a year of each option costs in dollars, and what the calories in a daily chew do to a dog's waistline - and then the bill for the one part of dental care an owner cannot do at home.
 
-The short version: a healthy adult cat has about 24 hours of skipped meals before it becomes a medical problem, a kitten under six weeks has about 12, and an overweight cat has less slack than her owner expects. Call the vet at the 24-hour mark. Go in sooner - tonight - if there is vomiting, hiding, jaundice, or a litter box with no urine in it. What follows is the why, the numbers, the causes worth investigating, and what to try at home while you wait for the clinic to open.
+### The 48-hour clock
 
-### Why a missed meal matters more for a cat
+Plaque is a biofilm: bacteria that build a sticky, organized layer on the tooth surface, above and below the gum line. It is invisible, it is not tartar, and tartar is not the enemy. Cornell puts the distinction as plainly as anyone: plaque, not the tan buildup, is what destroys the tooth, because plaque is what touches the gum.
 
-Dogs and cats both lose weight when they stop eating, but cats do something else. In the first days of anorexia, fat is mobilised from storage and sent to the liver, which is supposed to break it down and export it as energy. A cat's liver is unusually good at taking fat in and unusually bad at dealing with the volume. When the supply outruns the machinery, triglycerides fill the liver cells, the liver enlarges, and it stops doing its job.
+The clock starts as soon as the tooth is clean. VCA notes that **plaque forms in as little as six hours** after a professional cleaning. Cornell adds the next step: within as little as **24 hours**, calcium and other minerals in saliva begin to harden that film into calculus, which is the rough material an owner recognizes. Once it has mineralized, bristles skate over it. The area it covers also grows, and rough mineral attracts more plaque the way a scuffed wall attracts dirt.
 
-That condition is hepatic lipidosis, or fatty liver. It is the reason a skipped meal is a veterinary problem and not a diet. Cornell's feline health center is blunt about the timeline: anorexia can have a severe impact on a mature cat's health if it persists for as little as 24 hours, and for a kitten younger than six weeks, food avoidance for just 12 hours can pose a lethal threat. Cornell's internists put the same point another way - a cat who stops eating is never simply deciding not to eat. It is a clinical sign, and it deserves a workup.
+::: figure | dental-clock | What happens in the first three days | What happens to plaque on a clean tooth over three days, and the point where a brush stops working. | Forming within six hours from VCA; mineralization beginning within 24 hours from Cornell; the matte, mineralized layer is the point where scaling, not brushing, is the only thing that works.
 
-Three facts about fatty liver change how you read a cat who is off her food.
+There are two consequences, and both get expensive if you miss them.
 
-**It is usually secondary.** In more than 90% of cases, hepatic lipidosis is a consequence of something else: obesity, diabetes, cancer, hyperthyroidism, pancreatitis, kidney disease, or another liver problem. The appetite is the smoke; the fire is somewhere underneath. That is why "she is eating again" is not the same as "she is fine", and why a vet will want bloodwork even after the cat starts eating.
+**Gingivitis is reversible; periodontitis is not.** The gums react to plaque with inflammation, which is stage 1 periodontal disease - red, puffy, often bleeding a little when a nail runs along the gum. Clean the teeth properly at that stage and the gum returns to normal. Past it, the infection moves into the tissues that hold the tooth in the bone, and the AAHA staging system measures the result in attachment loss: under 25% at stage 2, 25 to 50% at stage 3, over 50% at stage 4, where the choice is periodontal surgery or extraction. Bone that has been lost does not grow back, which is why "I will deal with it next year" is a decision with a permanent price.
 
-**Body condition decides the speed.** Cornell's internal medicine service sees the condition in cats of every age and body type, but reports a much higher incidence in obese cats. A fat cat has more stored fat to mobilise, and mobilises it faster. The practical version: a lean 8 lb cat and a 16 lb cat can both stop eating on Monday, and by Thursday only one of them is in serious trouble. Assume it is the fat one.
+**The teeth that look fine are the ones to worry about.** Cornell makes the point that early disease is usually invisible on a visual check, because the culprit sits under the gum line, where an awake exam cannot reach. A dog that eats enthusiastically is not evidence of a healthy mouth either; dogs eat through periodontal disease for a long time before a dropped mouthful or a tilt of the head gives it away.
 
-**Recovery is slow and needs food, not rest.** A cat treated early can go home in a few days, but owners commonly continue tube-feeding for about a month while the liver recovers. Cornell notes that cats who survive an episode rarely relapse. The corollary is the hard part: cats who are not fed do not recover, no matter what else is treated.
+### How often to brush, measured
 
-::: figure | cat-clock | The clock, by hours | What to do at each stretch of time, from the first missed meal to the second day. | The 24-hour threshold for a mature cat and the 12-hour threshold for a kitten under six weeks follow the Cornell Feline Health Center. Shorter windows for kittens, seniors, overweight, diabetic and chronically ill cats reflect how much faster they decompensate.
+Most advice says "daily," and then leaves the reader to decide how much of that matters. There is a trial that answers the question properly, and it is worth knowing the shape of it because the numbers are the argument.
 
-A cat who is eating a quarter of a meal a day is not in the clear either. Partial anorexia - enough food to keep her walking around, not enough to keep the liver out of trouble - can run for weeks and end in the same place. Cornell describes cats who become reclusive and avoid the bowl as if frightened of it; by the time a cat is showing that, the disease has a head start.
+Harvey, Serfilippi and Barnvos brushed the teeth of 125 beagles for 28 days in five groups of 25: daily, every other day, weekly, every other week, and not at all. Every group ate the same dry food, every technician used the same technique - bristles at 45 degrees to the gum line, three back-and-forth strokes, then one stroke away from the gum - and the scoring followed the standard plaque, calculus and gingivitis indices used in dental trials.
 
-### How much a cat should actually eat
+::: figure | dental-brushing | Brushing frequency, measured | What 28 days of daily, alternate-day, weekly and every other week brushing did to plaque, against dogs that were never brushed. | Plaque reduction against the unbrushed control group, Harvey et al., Journal of Veterinary Dentistry 32(1), 2015. The tartar and gingivitis figures in the detail lines come from the same trial.
 
-Most owners measure food in scoops, and most feeding guides are written for a cat who is a healthy weight, neutered, indoor and moderately active - which is to say, not your cat exactly. The number that matters when a cat is sick is calories, and there is a formula vets use for the resting requirement:
+The results, against the dogs that were never brushed:
 
-**Resting energy requirement (RER) = 70 x kg^0.75**, with the body weight in kilograms.
+| Brushing | Plaque | Tartar | Gingivitis |
+| --- | --- | --- | --- |
+| Daily | 37.4% less | 80.2% less | 61% less |
+| Every other day | 24.8% less | 62.1% less | 33% less |
+| Once a week | 9.9% less (not significant) | 22.8% less | no significant change |
+| Every other week | 1.8% less (no effect) | no significant change | no significant change |
 
-For a 10 lb (4.5 kg) cat that is about 216 kcal a day. A healthy adult cat at maintenance typically eats a little more than that, around 1.2 times RER, and a sick cat is often started at RER and worked up. What matters for the next week is the comparison: if your 10 lb cat is eating 50 kcal a day, she is at a quarter of what she needs, and that is a cat who needs help rather than another flavor.
+Read the top two rows against the bottom two and the rule writes itself. **Daily and every other day both worked; weekly and every other week did not, on the measure that matters most.** Plaque that stays a week has already begun to set, so the brush is no longer removing a film; it is polishing a mineral. Tartar still fell 22.8% with weekly brushing, which is worth having, but the gum - the tissue that decides whether the tooth stays - did not improve.
 
-::: figure | cat-calories | Three cats, one day of food | Daily calories at rest, and what that looks like in a standard 3 oz can of pâté. | RER is 70 x kg^0.75; wet food is figured at about 30 kcal per oz (28 g), which is typical of supermarket and veterinary pâté diets. Check the label on the can you actually use.
+That gives most households a realistic target. If daily is achievable, do it; the trial says it is the best result available from a toothbrush. If daily is not, **every other day keeps about two thirds of the plaque benefit, three quarters of the tartar benefit and half of the gum benefit**, and it is a routine that survives a busy week. Once a week is the point where the money spent on paste and brushes stops buying much.
 
-Two practical notes. Canned food makes this easier, because a 3 oz (85 g) can is roughly 80 to 95 kcal and you can see what is left in the bowl. Dry food is denser - about 300 to 450 kcal per cup depending on the formula - so a cat eating "a few bites" of kibble may be taking in very little, or more than you think. And a cat on canned food takes most of her water from the food, which is why a cat who stops eating can dehydrate even with a bowl of water in the room.
+One more finding is worth carrying into the next section. A review of home-care evidence reaches the same ranking: daily brushing controls plaque better than a daily dental chew or a dental diet. Chews are an addition to the plan, not a swap.
 
-Weigh her. A kitchen scale that reads in grams, with a towel on it, is the single most useful piece of equipment for the next two weeks. A 10 lb (4.5 kg) cat who loses 8 oz (230 g) has lost 5% of her body weight; that is a call to the vet on its own, whatever the bowl looks like.
+### The two-minute routine that produced those numbers
 
-### The causes, in the order a vet checks them
+::: photo | assets/src/dental-brush.jpg | A soft pet toothbrush held against the outside of a golden retriever's back teeth, with the dog's lip lifted by a hand | The bristles go where the gum meets the tooth, not across the flat of the crown. That angle is the difference between brushing and rubbing. | Illustration: PawCare Guide
 
-The list is long, and that is the point: a cat who will not eat is a diagnostic puzzle, not a behavior problem. Three groups cover most of it, and the third includes the parts of a cat's life that are not medical at all.
+The brushing in the trial was not a scrub. It was a specific motion, and it is easy to copy:
 
-::: figure | cat-causes | Three places the answer hides | Mouth, gut, whole body, and the parts of a cat's life that are not medical at all. | Grouping follows the workup order in Cornell's anorexia guidance and the hepatic lipidosis literature: oral pain first, then nausea and gut disease, then systemic illness, then stress and food aversion.
+1. **Start with a finger, not a brush.** Cornell's trainers run a finger along the outside of the lips, then along the gums, then with paste on it - each step rewarded, each step repeated until the dog leans in. A week of that buys years of cooperation.
+2. **Use pet toothpaste.** Human paste contains fluoride and detergents that are meant to be spat out. Dogs swallow. Enzymatic pet pastes are made to be swallowed and taste of poultry or malt, which is most of the battle.
+3. **Angle the bristles at 45 degrees to the gum line.** That is where plaque does its damage, and it is the line a flat scrub misses. Small circles, then one stroke away from the gum.
+4. **Ten seconds a side, outside surfaces first.** The cheek side of the upper back teeth is where tartar collects first, and where an owner can see it. The tongue side is largely kept clean by the tongue and is the hard part; do what the dog will tolerate.
+5. **Finish with something that is not food.** A marker word and a walk, or a game. Paying with a biscuit undoes a little of the calorie work below.
 
-**The mouth.** Dental pain is one of the most common reasons a cat stops eating and one of the easiest to miss, because cats do not stop chewing - they chew on one side, drop food, or swallow kibble whole. Tooth resorption, fractured teeth, severe periodontal disease and stomatitis all hurt enough to suppress appetite. A cat who runs to the bowl, takes a piece, and then walks away may be telling you her mouth hurts rather than that she dislikes the food.
+**The checklist before the first attempt:** a soft brush or finger brush, a tube of pet paste, a towel for the lap, thirty seconds on the clock for the first week, and a dog that is tired rather than excited.
 
-**The gut.** Nausea is the most underrated cause. A nauseated cat licks her lips, swallows, drools, and sits over the water bowl without drinking. Behind the nausea: gastritis, inflammatory bowel disease, pancreatitis, a foreign body (linear foreign bodies - string, tinsel, ribbon - are a classic and a surgical emergency), constipation severe enough to stop eating, and intestinal lymphoma.
+### What a year of home care costs
 
-**The whole body.** Chronic kidney disease, hyperthyroidism, diabetes, heart disease, cancer, fever, pain anywhere, and any severe illness will take an appetite with it. Older cats are the ones to watch: kidney disease and hyperthyroidism both change appetite, and both are common enough that bloodwork is routine rather than excessive.
+Prices only mean something per day, so here is the arithmetic that turns a shelf of products into a number an owner can compare with a vet bill.
 
-**The life.** A new food, a new home, a new baby, a new pet, boarding, remodeling, a dog who guards the bowl, a bowl next to the litter box, a household that has become loud. Stress anorexia is real, and it is usually short if the stress is removed. It becomes fatty liver if it goes on for a week.
+- **Cost per use** = the pack price divided by the number of chews, brushes or doses in it.
+- **Cost per year** = cost per use, multiplied by 365 if it is a daily item.
+- **A cleaning, per year** = the price of one cleaning, divided by the number of months between cleanings, multiplied by 12.
 
-A few of these present in a way owners describe almost word for word, which is why the pattern is worth knowing before the appointment.
+Applied to the products most owners actually buy, at Chewy prices checked in December 2026:
 
-| What you see | What it usually means | How soon |
+| Option | What you buy | Cost per use | Cost a year |
+| --- | --- | --- | --- |
+| Paste and a brush | C.E.T. kit, $15.29, plus one 70 g tube, $7.37 | about 6 cents | $23 |
+| DentaLife, large | 30 chews, $17.88 | $0.60 | $218 |
+| Whimzees Brushzees, medium | 12 chews, $15.22 | $1.27 | $463 |
+| OraVet, medium | 30 chews, $47.49 | $1.58 | $578 |
+| Greenies, large | 24-chew tub, $39.96 | $1.67 | $608 |
+| Hill's Prescription Diet t/d | 25 lb bag, $125.99, fed as the diet | $3.80 a day for a 50 lb dog | $1,387 |
+| A professional cleaning | $388 national average, every 18 months | - | $259 |
+
+::: figure | dental-costs | A year of each option | Seven ways to spend the dental budget, drawn on one scale, with the cleaning marked in clay. | One item a day for 365 days, at Chewy prices checked in December 2026; Greenies tub prices from a December 2026 price check. The cleaning bar is $388 twice in three years, divided by three.
+
+The clay bar is the one that reframes the decision. **A cleaning every 18 months works out to $259 a year, or 71 cents a day.** Four of the six home-care options in the table above cost more per year than that; the priciest chew runs 2.3 times as much, and the dental diet more than five times. That does not make chews a waste - the trials behind the VOHC seal show daily chewing reduces plaque or tartar, and a dog that will not tolerate a brush still needs something - but it does mean the chew is not the economical substitute for a cleaning that the price per bag suggests. It is the convenient half of a plan that still needs the other half.
+
+Two products deserve their own arithmetic, because their cost depends on the dog rather than the pack.
+
+**The water additive is priced by thirst.** Vetradent's label calls for two teaspoons per cup of water, so the bottle's cost per day is set by how much the dog drinks. A 17 fl oz bottle holds 102 teaspoons.
+
+| Dog | Water a day | Additive a day | Bottle lasts | Cost a day | Cost a year |
+| --- | --- | --- | --- | --- | --- |
+| 11 lb (5 kg) | about 1.1 cups | 2.2 tsp | 46 days | $0.34 | $124 |
+| 22 lb (10 kg) | about 2.1 cups | 4.2 tsp | 24 days | $0.65 | $237 |
+| 44 lb (20 kg) | about 4.25 cups | 8.5 tsp | 12 days | $1.31 | $479 |
+| 66 lb (30 kg) | about 6.4 cups | 12.8 tsp | 8 days | $1.98 | $722 |
+
+Those water figures are the normal ranges from the [water intake guide](how-much-water-should-a-dog-drink.html), which also covers what a sudden change in drinking means. The point here is that the same $15.76 bottle is a cheap habit for a spaniel and an expensive one for a Labrador, and nobody prints that on the label.
+
+**The dental diet is a food, not an add-on.** Hill's t/d is priced per bag and fed as the whole diet, which is what its VOHC acceptance assumes. At 248 kcal a cup, a 50 lb dog eats about 4.75 cups a day, so a 25 lb bag - 157.5 cups - lasts 33 days. That is $3.80 a day, or $1,387 a year, for food the dog was going to eat anyway. Whether that is expensive depends entirely on what the household was feeding before, which is why the honest comparison is the difference between the two bags, not the total.
+
+### The calorie tax on a daily chew
+
+Here is the part that no product page puts next to the price. A dental chew is a treat, and a treat has calories. Veterinary nutrition guidance, including the WSAVA Global Nutrition Toolkit, puts all treats together under **about 10% of daily calories**, with the rest coming from a complete diet. The [feeding guide](how-much-should-i-feed-my-dog.html) works the calorie budget out weight by weight; the short version is 70 × kg^0.75 × 1.6 for a neutered adult at ideal weight.
+
+A 25 lb (11 kg) dog needs roughly 690 kcal a day, so its whole treat budget is 69 kcal. One Greenies Regular is 91.
+
+::: figure | dental-calories | One chew, one treat budget | Four common chews, each counted against the 10% treat budget of a dog near the low end of its own size band. | Calories are the labeled values per chew; budgets are 70 × kg^0.75 × 1.6. The line marks the 10% limit; a chew that crosses it has to come out of the meal, not go on top of it.
+
+| Chew | Labeled for | Calories | Dog in that band | Daily calories | Share of the day | Share of the treat budget |
+| --- | --- | --- | --- | --- | --- | --- |
+| Greenies Regular | 25-50 lb | 91 kcal | 25 lb (11 kg) | 692 kcal | 13% | 132% |
+| Whimzees Brushzees Medium | 25-40 lb | 87 kcal | 30 lb (14 kg) | 794 kcal | 11% | 110% |
+| Greenies Large | 50-100 lb | 147 kcal | 66 lb (30 kg) | 1,433 kcal | 10% | 103% |
+| DentaLife Large | 40 lb and up | 100 kcal | 44 lb (20 kg) | 1,058 kcal | 9% | 95% |
+
+Three of the four exceed the treat budget for a dog near the low end of the band the pack recommends. The labels account for this. Greenies prints the correction right on the box: **reduce the main meal by 88 kcal for a Regular, 145 kcal for a Large.** That line is not fine print; it is the difference between a dental chew and a slow weight gain of about a pound a month on a small dog that gets no other treats.
+
+The practical version is one sentence: count the chew in the day's food, not on top of it. Put a quarter cup less kibble in the bowl, or feed the chew instead of the evening biscuit. The budget is the same one every treat comes out of, and the [apple guide](can-dogs-eat-apples-safely.html) shows what the budget buys in a food that costs 12 kcal a wedge.
+
+### What the seal means, and which products earn it
+
+The Veterinary Oral Health Council seal is the only independent screen a US owner has, and it is narrower than the marketing around it suggests.
+
+A product earns the seal by submitting at least two controlled trials run to VOHC protocols, and it must show a **statistically significant reduction of at least 15% in plaque or tartar in each trial, with an average of at least 20%** across the two. Acceptance is granted for a specific claim - plaque, tartar, or both - on a specific product, not for a brand.
+
+That last detail matters more than it sounds. Among the products in this guide, **Greenies carries both claims, OraVet's seal is for tartar only, DentaLife's is tartar only, and the Whimzees seal covers Brushzees and Toothbrush shapes rather than every Whimzees shape.** OraVet's packaging talks about plaque; the seal is for tartar. Hill's t/d is accepted for both, which is a genuine result and also the reason it is fed as a diet rather than as a biscuit.
+
+One surprise for most owners: **the popular C.E.T. toothpaste is not on the VOHC list; the C.E.T. chews are.** The paste that carries a plaque claim is Petsmile Professional. In practice the brush does the mechanical work and the paste mostly makes the brush acceptable to the dog, so this is not a reason to throw a tube away - it is a reason not to pay extra for a claim that is not there.
+
+| Product | VOHC claim | Sizes and age | Pack and price | Per day | Calories |
+| --- | --- | --- | --- | --- | --- |
+| Greenies Original | Plaque and tartar | Teenie 5-15 lb, Petite 15-25, Regular 25-50, Large 50-100; 6 months and up | 24 Large, $39.96; 36 Regular, $39.96 | $1.67 / $1.11 | 147 / 91 kcal |
+| OraVet Dental Hygiene Chews | Tartar | XS 3.5-9 lb, S 10-24, M 25-50, L 50+; 6 months and up | 30 Medium, $47.49 | $1.58 | not published |
+| Whimzees Brushzees | Plaque and tartar | XS to L, adult | 12 Medium, $15.22 | $1.27 | 87 kcal medium |
+| Purina DentaLife Daily Oral Care | Tartar | Large, 40 lb and up, adult | 30 Large, $17.88 | $0.60 | 100 kcal |
+| Hill's Prescription Diet t/d | Plaque and tartar | Adult, prescription | 25 lb, $125.99 | $3.80 (food) | 248 kcal a cup |
+| Vetradent water additive | Tartar | Dogs and cats, all sizes | 17 fl oz, $15.76 | $0.34-$1.98 | none |
+| C.E.T. kit and enzymatic paste | None on the paste | All sizes | Kit $15.29, paste $7.37 | about $0.06 | none |
+
+**How to choose between them.** If the dog takes a chew, buy the size printed for its weight - a chew that is too small is swallowed before it scrubs anything - and pick one with the claim you need. A dog whose problem is tan tartar on the back teeth is served by a tartar claim; a dog with puffy gums needs plaque control, which is the harder claim to earn and the one Greenies, Whimzees and t/d hold. If the dog is a gulper, a water additive and a brush are the safer plan.
+
+### The cleaning: what $388 buys
+
+At some point the arithmetic stops being about chews. Once tartar is mineralized, or the gum has started to separate from the tooth, nothing sold in a pet shop removes it, and the work has to be done under anesthesia.
+
+What a proper cleaning involves, in order: an awake exam and pre-anesthetic bloodwork; an intravenous catheter and fluids; induction and a cuffed endotracheal tube, which protects the airway from the water and debris of scaling; a tooth-by-tooth examination with a periodontal probe, measuring the pockets where the gum has detached; full-mouth intraoral X-rays, because most of each tooth sits under the gum, where bone loss can be advanced before the crown looks wrong; ultrasonic and hand scaling above and below the gum line; polishing to smooth the scratches that scaling leaves; charting of every tooth; and recovery with monitoring. Extractions, if the X-rays call for them, happen in the middle of that sequence, which is why the clinic asks for a phone number it can reach during the procedure.
+
+::: figure | dental-stages | Four stages, four futures | The AAHA staging of periodontal disease, and what each stage can still be treated with. | Staging is most accurate under anesthesia, after radiographs and probing; attachment loss is the measure, and it does not reverse. Staging from AAHA, 2019 Dental Care Guidelines.
+
+The stage found under anesthesia decides both the treatment and the bill:
+
+| Stage | What it means | What it takes |
 | --- | --- | --- |
-| Runs to the bowl, takes one piece, walks away | Mouth pain - tooth resorption, a fractured tooth, stomatitis | Today |
-| Sits over the water bowl, licks her lips, swallows | Nausea - gastritis, pancreatitis, kidney disease, a medication | Today |
-| Eats treats and lickable snacks, refuses meals | Pain or nausea. Not fussiness | Today |
-| Hides under the bed, hunches, stops grooming | Pain or significant illness | Today |
-| Drinks more, eats less, loses weight slowly | Kidney disease, hyperthyroidism, diabetes | This week |
-| Eats well for two days, then nothing for a day | Stress, or food aversion after a nauseated episode | The 24-hour rule, each time |
+| 1 | Gingivitis only | Scaling, polish, irrigation, home care |
+| 2 | Under 25% attachment loss | Stage 1 care plus local antimicrobials, subgingival scaling |
+| 3 | 25-50% attachment loss | Periodontal therapy; extraction if home care will not happen |
+| 4 | Over 50% attachment loss | Extraction or periodontal surgery; guarded prognosis |
 
-There is also a category that is not a cause but a trap: food aversion. A cat who ate something while nauseated can develop a lasting dislike of that food, which is why a cat treated for pancreatitis may refuse the exact diet she was eating before. Rotating flavors during recovery, or asking the vet for a different recovery diet, is often necessary.
+**What the price looks like.** CareCredit's 2025-26 cost study, run across all 50 states, puts a dog dental cleaning at a national average of **$388, with a range of $307 to $702**, and Washington at $427. That figure is the cleaning itself. The parts that turn a quote into an invoice are itemized, and clinics bundle them differently:
 
-### What to try tonight
+| Line | Typical price | What it pays for |
+| --- | --- | --- |
+| Pre-anesthetic bloodwork | $75-$268 | Confirms kidney, liver and clotting are fit for anesthesia |
+| Full-mouth dental X-rays | $130-$187 | Finds disease under the gum that no exam can see |
+| IV fluids and monitoring | $50-$200 | Holds blood pressure, speeds recovery |
+| Simple extraction, per tooth | $62-$142 | A loose incisor or a single-rooted tooth |
+| Surgical extraction, per tooth | $130 and up | A multi-rooted molar, a canine, a flap |
+| Pain medication to go home | about $35 | The part owners most often decline and should not |
 
-Before the clinic opens, there is a useful hour of work. None of it replaces the vet at 24 hours, but all of it produces information: whether she is interested at all, whether she is interested and then stops, and whether the problem is the food or the eating.
+Stacked, the same dog's bill climbs: cleaning alone $388, with bloodwork $656, with X-rays $843, with two simple extractions $999. A 2026 compilation of published clinic prices shows how far the range runs: a St. Petersburg, Florida practice quotes from $414 for a dog under 50 lb and $494 over it; a Huntsville, Alabama practice publishes $370 for grade 1 to $520 for grade 4; a San Diego practice quotes $900 to $1,500 at grade 1 for a dog under 50 lb, and $1,979 to $3,355 at grade 4 for a dog over 50 lb; a Texas nonprofit charges $165 to $205 by stage, with cleanings capped at $450 and no intraoral X-rays. **A "cleaning" in one clinic and a "cleaning" in another are not the same product**, and the differences that matter are X-rays, extractions and monitoring, not the polish.
 
-::: photo | assets/src/cat-offer.jpg | A hand holding out a small ceramic dish of warm wet food to a hesitant tabby cat | Warm, strong-smelling food, offered at floor level in a quiet room. The dish is small on purpose: a full bowl is a decision, a spoonful is a taste. | Illustration: PawCare Guide
+::: photo | assets/src/dental-xray.jpg | A veterinarian in gloves holds a dog dental radiograph against a lit viewing box, the roots and jaw bone visible on the film | Most of the tooth is under the gum. The radiograph is what turns "the teeth look okay" into a decision about three specific roots. | Illustration: PawCare Guide
 
-::: figure | cat-tempting | Before the vet, four things worth trying | In order, and each one for a few minutes rather than an hour. | Warming food to about body temperature and offering strong-smelling foods are standard appetite measures in veterinary nursing; forced feeding is not, and belongs to a vet.
+**Is anesthesia the risk worth worrying about?** Less than most owners believe, and more than a groomer's reassurance suggests. The largest prospective study of the question, the UK's CEPSAF cohort of about 98,000 dogs, put anesthetic-related death at **0.17% overall, 0.05% in healthy dogs (about 1 in 2,000) and 1.33% in sick dogs**. Risk rises with age and falls with weight in the same study: dogs under 11 lb (5 kg) were about eight times as likely to die as dogs weighing 5 to 15 kg (11 to 33 lb), and dogs 12 and older about seven times as likely as dogs in the 6-month to 8-year range. That is an argument for bloodwork, an IV, monitoring and a clinic that does dental work routinely - not for skipping the procedure and letting periodontal disease advance, which carries its own measurable risk of pain, infection and tooth loss.
 
-**Warm it.** Food at refrigerator temperature smells like almost nothing, and a cat decides whether to eat mostly by smell. Warm a spoonful to about body temperature - 100 °F (38 °C), the temperature of a mouse - in the microwave for a few seconds, stir, and test it on your wrist. Do not microwave a whole can, and do not serve it hot.
+### Anesthesia-free scraping, and why it is not a cleaning
 
-**Make it smell like something.** Tuna packed in water, a sardine in water, a spoon of chicken-only baby food with no onion or garlic, or a veterinary recovery diet (Hill's a/d, Royal Canin Recovery) warmed up. These are appetite tools, not meals: a cat cannot live on tuna water, and a cat fed only tuna develops a thiamine deficiency.
+The service sold as an anesthesia-free dental is, in the AVDC's preferred term, anesthesia-free tooth scraping. The college's position statement is blunt: it is not a replacement for a comprehensive dental procedure, and it is not an effective form of prevention.
 
-**Change the setting.** A quiet room, a bowl away from the dog and the other cat, and a bowl that is not next to the litter box. Some cats will not eat while being watched; put the food down and leave. Food on a flat plate rather than a deep bowl helps cats with whisker sensitivity or a sore mouth, because they can reach the edges without their whiskers touching the sides.
+The reasons are mechanical. The critical part of scaling is below the gum line, in the pocket where periodontal disease is active, and that cannot be reached or even seen in an awake dog. A complete oral exam - the surfaces facing the tongue, the back of the mouth, the probe into every pocket - is not possible in an awake dog either, and neither are the radiographs that find disease inside the root. And the scraping itself, done on a restrained animal with a sharp curette, can damage enamel, which makes plaque stick faster afterward.
 
-**Offer it by hand, then step back.** A little on a finger, then a spoon. If she takes a few bites and stops, write down how much - that is the number the vet needs. Do not chase her around the house with the bowl; that turns food into a threat and makes the next attempt harder.
+The illustration the AVMA used is hard to forget: a 5-year-old Cavalier King Charles Spaniel that had been receiving regular anesthesia-free cleanings, examined under anesthesia and X-rayed, needed 15 teeth out. The teeth had looked clean. The disease was under the gum the whole time.
 
-**What not to do.** Do not force-feed dry food or syringe food into a cat's mouth unless a vet has shown you how, with the right food and the right volume. Aspiration pneumonia is a real risk, and a cat who has been force-fed often develops a stronger aversion to the food and to the person. Do not give cow's milk - most adult cats are lactose intolerant - and do not give any human medication. Acetaminophen and ibuprofen are lethal to cats at doses a person would consider trivial.
+### What never goes in the mouth
 
-::: photo | assets/src/cat-scale.jpg | A cat sitting on a digital kitchen scale on a cream towel while a hand steadies it | Grams, once a day, same time, same scale. A hundred grams lost is invisible on a cat and obvious on the display. | Illustration: PawCare Guide
+The FDA's warning about bone treats has the clearest numbers in this whole subject. Between November 2010 and September 2017 the agency received about **68 reports involving roughly 90 dogs, and about 15 of those dogs died**. The products were processed and packaged - ham bones, pork femurs, rib bones, smoked knuckle bones - not raw butcher bones, and the injuries were the ones you would predict: choking, obstruction, cuts to the mouth and tonsils, vomiting, bloody stool.
 
-### The signs that skip the clock
+The same logic covers the rest of the hard-chew shelf. Antlers, hooves, nylon bones and ice cubes are all harder than a dog's tooth, and the tooth loses; the damage is usually a slab fracture of an upper fourth premolar, which is a root canal or an extraction under anesthesia. Cornell's home-care guidance names bones, antlers, hooves, rawhide and hard manufactured toys as the group to be careful with, and adds the reason a dental chew is different: a VOHC-accepted chew is soft enough to give, and shaped to wrap the tooth, so it abrades rather than breaks.
 
-Some cats should not wait 24 hours, and some should not wait for morning. The following are the reasons a cat goes to an emergency clinic tonight rather than an appointment tomorrow.
+::: photo | assets/src/dental-chews.jpg | Three dental chews of different sizes laid out beside a small kitchen scale on cream linen, with a white dish and a folded napkin | Size is not a suggestion on the pack. A chew small enough to swallow is a choking risk that cleans nothing on the way down. | Illustration: PawCare Guide
 
-**No urine, and straining.** A male cat who visits the litter box repeatedly, squats, produces nothing or a few drops, and cries is obstructed until proven otherwise. The bladder can rupture, and the potassium changes can stop the heart, within 24 to 48 hours. This is the most time-critical thing on the list, and it can look like constipation to an owner.
+### When to book the exam, and what to look at tonight
 
-**Jaundice.** Yellow gums, yellow skin inside the ear flap, yellow whites of the eyes. Jaundice in a cat is always significant and always needs same-day evaluation.
+An annual awake oral exam is the minimum, and small breeds - whose crowded teeth develop disease earlier - often need one twice a year. Between appointments, a thirty-second check at home catches most of what matters:
 
-**Breathing that is not normal.** Open-mouth breathing, a cat resting with elbows out, or a rate over about 40 breaths a minute at rest. Cats hide respiratory disease well and decompensate fast.
+- **Lift the lip on both sides.** Compare left and right. A line of red along the gum, especially where the gum meets the tooth, is gingivitis.
+- **Look at the upper back teeth**, the big ones halfway along the cheek. That is where tartar starts.
+- **Smell the breath** at the same distance every time. A change within a month is information; breath that has always been bad is not new information.
+- **Watch one meal.** A dog that carries food to the side, drops hard kibble, chews with the head tilted or suddenly prefers wet food is telling you something hurts.
 
-**Vomiting, especially repeated vomiting or vomiting with blood.** One hairball a week is normal. Several times in a day, or vomiting without food in it, is not.
+::: photo | assets/src/dental-exam.jpg | A veterinarian in sage scrubs lifts a brown dog's lip and shines a small penlight along the gum line during an awake exam on an exam table | The annual awake exam is a screening, not a diagnosis. What it can see is the front of the tooth and the color of the gum; what it cannot see is the pocket. | Illustration: PawCare Guide
 
-**Hiding, hunched posture, crying, or not moving.** A cat under the bed who will not come out for food is a cat in pain or very ill. Hiding is a symptom.
+Book an appointment rather than a chew if you see a swollen jaw or a bump under the eye (a tooth-root abscess), bleeding from the mouth, drooling, a loose tooth, or a dog that stops eating. Those are not home-care problems.
 
-**Collapse, seizures, pale or white gums.** Emergency, without discussion.
+### A year of dental care, by dog size
 
-**A kitten, a senior, a diabetic, or a cat with known kidney disease.** These cats have less reserve. The 24-hour rule shrinks to 12 hours, and sometimes less, for all of them.
+Putting the parts together, a workable 12-month plan looks like this:
 
-**Any suspected poison.** Lily pollen and leaves, antifreeze, permethrin flea products meant for dogs, human medications, and household cleaners. A cat who stops eating after exposure to any of these needs poison control and a vet, and the ASPCA Animal Poison Control Center is at (888) 426-4435.
+| | Small, under 25 lb | Medium, 25-50 lb | Large, over 50 lb |
+| --- | --- | --- | --- |
+| Brushing target | Every other day, moving to daily | Every other day | Every other day |
+| Chew, if used | Teenie or Petite, 6 months and up | Regular | Large |
+| Calories to take out of the meal | The figure on the pack | 88-91 kcal | 145-147 kcal |
+| Awake oral exam | Twice a year | Once a year | Once a year |
+| Cleaning interval | Often 12 months; crowded teeth progress faster | 12-24 months, by stage | 12-24 months, by stage |
+| Home-care cost a year | $23 brushing, or $218-$608 with a daily chew | Same | Same |
+| Cleaning, per year | $388 at 12 months, $259 at 18 | Same | Same, near the top of the clinic range |
 
-::: photo | assets/src/cat-exam.jpg | A veterinarian in green scrubs holding a cat's head steady and shining a small penlight into its mouth | The mouth is the first place a good exam goes. Tooth resorption and periodontal disease hurt enough to stop a cat eating, and neither shows up in a bowl. | Illustration: PawCare Guide
-
-### What the vet will do
-
-A cat who has not eaten for a day gets a full physical exam, and the exam is more informative than most owners expect. Weight and body condition score, temperature, hydration, gum color, heart and lungs, abdominal palpation, and a careful look at every tooth and the back of the throat. Then the tests, chosen by what the exam suggests:
-
-- **Bloodwork.** A complete blood count and a chemistry panel, plus a T4 in any cat over about eight years old. This is where kidney disease, diabetes, hyperthyroidism, pancreatitis (with a specific test), and liver changes show up.
-- **Urine.** Concentrating ability, protein, crystals, infection, and glucose. A urine sample from a cat is worth the wait.
-- **Blood pressure.** High blood pressure is common in kidney disease and hyperthyroidism and can cause the blindness that owners notice before anything else.
-- **Imaging.** X-rays for a foreign body or a mass, ultrasound for the gut, pancreas, liver and kidneys, especially if pancreatitis or inflammatory bowel disease is suspected.
-- **A liver assessment.** If fatty liver is a possibility, the vet will feel for an enlarged liver, look for jaundice, and check liver enzymes and bilirubin. Confirmation can need ultrasound and sometimes a biopsy, but treatment usually starts before the diagnosis is final.
-
-Treatment depends on the cause, and the appetite is often treated while the cause is still being investigated. Anti-nausea medication (maropitant, ondansetron) makes a nauseated cat willing to eat again. Appetite stimulants help a cat who is interested but not enough: mirtazapine, often as a transdermal gel rubbed on the inside of the ear, and capromorelin (Elura), which is FDA-approved for weight loss in cats with chronic kidney disease. Neither is a substitute for finding the reason.
-
-If the cat will not eat despite all of that, the next step is assisted feeding - an esophagostomy tube placed under short anesthesia, or a nasoesophageal tube for a short stay. It sounds drastic to owners and is usually a relief to the cat: food goes in without a fight, medication can be given through the tube, and the cat can go home and be fed four times a day by her own people. Cornell describes owners continuing tube feeding for about a month after an early fatty liver case goes home.
-
-Expect the bill to follow the work. A routine exam is commonly $75 to $150, bloodwork and a T4 another $150 to $300, X-rays around $150 to $250, and an ultrasound $300 to $500. A hospital stay is the expensive part: one night in a general practice runs around $580 to $620 for a cat in the CareCredit/Synchrony cost data, and a night in an emergency hospital averages about $1,300. A feeding tube and a few days of hospital care is a $1,000 to $2,500 event in most of the country, before whatever the underlying disease costs.
-
-### The first week at home
-
-The cat comes home with a plan, and the plan is mostly about numbers. Weigh her every morning, before food, on the same scale. Write down what she eats, in ounces of canned or grams of dry, and convert it to calories at the end of the day. A cat eating 80% of her calculated need for three days in a row is doing well; a cat eating a third of it is a phone call.
-
-Offer small meals often - four to six times a day is easier on a cat with a sore mouth or a queasy stomach than two big ones - and keep the food fresh. A bowl of canned food that has been down for six hours smells wrong to a cat and right to a fly. Warm what you serve, and put away what she leaves.
-
-Watch the litter box, the water bowl, and the hiding places. A cat who starts using the box normally, comes out when you open a can, and grooms again is a cat who is recovering. A cat who eats a little and goes back under the bed is a cat who needs a recheck sooner than scheduled.
-
-And keep the follow-up appointment. The underlying cause is the thing that will bring the appetite back down again, and the bloodwork that diagnosed it is also the baseline that shows whether treatment is working. A cat who had fatty liver needs her liver values rechecked; a cat who had pancreatitis needs to be watched for a repeat; a cat who had dental pain needs the teeth dealt with, not just the appetite.
+The last row is the one to plan for. A dog whose mouth is maintained with a brush, an annual exam and a cleaning every 18 months costs about $282 a year in brushing and cleanings, an average of 77 cents a day, and keeps its teeth. A dog that gets a $608-a-year chew and no cleaning spends more than twice that and still loses the teeth the chewing cannot reach.
 
 ### Frequently asked questions
 
-### My cat has not eaten for 24 hours but seems completely normal. Is that an emergency?
+### How often do dogs really need their teeth brushed?
 
-It is a phone call to the vet, today, and an appointment within the next 24 hours. "Normal" in a cat is a low bar: cats hide illness well, and the physical exam plus a blood panel is what separates a cat who is stressed about a new food from a cat with kidney disease. If she is also vomiting, hiding, or has not used the litter box, it is an emergency now.
+Every other day is the minimum that produced a measurable benefit in the controlled trial, and daily is better: 37% less plaque and 80% less tartar against unbrushed dogs. Once a week did not significantly reduce plaque or gum inflammation.
 
-### My cat is drinking but not eating. Is that better?
+### Can I use human toothpaste on my dog?
 
-No. Drinking does not protect against fatty liver, and a cat who drinks more than usual while eating less is showing a classic pattern for kidney disease, diabetes or hyperthyroidism. Increased thirst with a reduced appetite is a reason to book the appointment rather than to wait.
+No. Human toothpaste contains fluoride and detergents that are designed to be spat out, and dogs swallow. Use an enzymatic pet paste, which is made to be swallowed.
 
-### How long can a cat actually go without food?
+### Is a dental chew as good as brushing?
 
-Longer than 24 hours without dying, and that is the wrong question. Cornell's guidance is that anorexia can seriously affect a mature cat within 24 hours and can be lethal within 12 hours for a kitten under six weeks. In practice, the safe answer is that a cat should not go a full day without eating, and a cat who does needs to be seen.
+No. A review of home-care studies puts daily brushing ahead of a daily chew or a dental diet for plaque control. A VOHC-accepted chew is a useful addition, particularly for a dog that will not tolerate a brush, and it is not a substitute.
 
-### Can I force-feed my cat with a syringe?
+### Are Greenies safe for dogs?
 
-Only under a vet's direction, with the right food and volume. A cat's airway is easy to flood, aspiration pneumonia is serious, and force-feeding tends to create a lasting aversion to food and to the person doing it. A cat who will not eat at all is more safely fed through a tube placed by a vet, which is kinder than it sounds and can be done at home.
+Greenies Original holds the VOHC seal for plaque and tartar, and the label sets a size by weight and a minimum age of six months, with a warning to watch the dog while it chews. The risks are the ones common to any edible chew: gulping, and a piece that is too large for the dog's mouth. Feed the size on the pack, one a day, and subtract the calories.
 
-### Is my cat just being picky?
+### Does dry food clean a dog's teeth?
 
-Maybe, for a day. Pickiness looks like a cat who eats a new food eagerly for a week and then refuses it, or who holds out for treats while still eating something. A cat who refuses everything, including the food she loved last week, and who is losing weight, is not picky - she is anorexic, and that is a medical word.
+Ordinary kibble does very little. Only diets formulated and tested for the purpose - Hill's t/d, Purina DH, Royal Canin Dental and a few others - carry a VOHC claim, and the claim depends on being fed as the main diet.
 
-### Will an appetite stimulant fix this?
+### How much does a dog dental cleaning cost?
 
-It can buy time while the cause is found, and it is not a diagnosis. Mirtazapine and capromorelin both increase food intake in cats, and both need a vet's prescription and a vet's dose. A stimulant given to a cat with a blockage, kidney failure or severe pancreatitis without treating the underlying problem can make the numbers look better while the cat gets worse.
+$388 on average in the United States, with a published range of $307 to $702, before extractions. Bloodwork, X-rays and extractions each add a line, and a mouth with several bad teeth can pass $1,500.
 
-### She will only eat treats. Is that enough?
+### Is anesthesia-free teeth cleaning safe?
 
-No, and it is a useful warning sign. A cat who takes a few treats or a lickable snack but refuses meals is interested in food and unable to eat a meal, which points to pain, nausea or a dental problem. Count the calories: treats are usually 2 to 5 kcal each, and a cat needs 170 to 280 a day.
+There is no anesthetic risk, and there is also no cleaning: it removes visible tartar, cannot reach the pockets under the gum, and cannot be combined with X-rays or an oral exam. The AVDC states it is not an effective form of prevention.
 
-### How long does fatty liver take to develop?
+### Can bad teeth shorten a dog's life?
 
-In an overweight cat, the fat mobilisation that starts with anorexia can overwhelm the liver within a few days, and Cornell's clinicians report the condition in cats of every age and body type with a much higher incidence in obese cats. In a thin cat it can take longer, which is exactly why the 24-hour rule exists: you cannot tell from the outside which cat you have.
+Periodontal disease is painful, causes tooth loss, and is associated in studies with changes in the heart, liver and kidneys, although association is not proof of cause. What is certain is that the disease progresses, that bone loss is permanent, and that treatment gets more expensive and more invasive the longer it is left.
 
-### What if my cat eats a little and then stops after a few bites?
+### My dog is 8 and has never had a cleaning. Is it too late?
 
-Write down how much and call the vet with the number. A cat who starts a meal and quits is often a cat with mouth pain or nausea, and the pattern is more useful to a vet than "she is not eating much". If the pattern repeats for two days, it is an appointment, not a wait-and-see.
+No, but it is a different conversation: the exam and bloodwork matter more, the X-rays will find more, and extractions are more likely. Age alone is not a reason to skip anesthesia - the risk study found age raises the odds, and pre-anesthetic testing exists to price that risk properly rather than guess at it.
+
+### How long does it take to train a dog to accept brushing?
+
+Usually one to two weeks of daily thirty-second sessions, starting with a finger and paste and adding the brush once the dog leans in. Cornell's trainers reward every step, and the reward is what makes the second week possible.
+
+### Do dental wipes work as well as a brush?
+
+They remove plaque from the surfaces they touch, which is better than nothing and less effective than bristles at the gum line. For a dog that will not tolerate a brush, a finger brush or a wipe is a reasonable start and worth doing.
 
 ### FAQ
-Q: My cat has not eaten for 24 hours but seems completely normal. Is that an emergency?
-A: It is a phone call to the vet, today, and an appointment within the next 24 hours. “Normal” in a cat is a low bar: cats hide illness well, and the physical exam plus a blood panel is what separates a cat who is stressed about a new food from a cat with kidney disease. If she is also vomiting, hiding, or has not used the litter box, it is an emergency now.
+Q: How often do dogs really need their teeth brushed?
+A: Every other day is the minimum that produced a measurable benefit in the controlled trial, and daily is better: 37% less plaque and 80% less tartar against unbrushed dogs. Once a week did not significantly reduce plaque or gum inflammation.
 
-Q: My cat is drinking but not eating. Is that better?
-A: No. Drinking does not protect against fatty liver, and a cat who drinks more than usual while eating less is showing a classic pattern for kidney disease, diabetes or hyperthyroidism. Increased thirst with a reduced appetite is a reason to book the appointment rather than to wait.
+Q: Can I use human toothpaste on my dog?
+A: No. Human toothpaste contains fluoride and detergents that are designed to be spat out, and dogs swallow. Use an enzymatic pet paste, which is made to be swallowed.
 
-Q: How long can a cat actually go without food?
-A: Longer than 24 hours without dying, and that is the wrong question. Cornell’s guidance is that anorexia can seriously affect a mature cat within 24 hours and can be lethal within 12 hours for a kitten under six weeks. In practice, the safe answer is that a cat should not go a full day without eating, and a cat who does needs to be seen.
+Q: Is a dental chew as good as brushing?
+A: No. A review of home-care studies puts daily brushing ahead of a daily chew or a dental diet for plaque control. A VOHC-accepted chew is a useful addition, particularly for a dog that will not tolerate a brush, and it is not a substitute.
 
-Q: Can I force-feed my cat with a syringe?
-A: Only under a vet’s direction, with the right food and volume. A cat’s airway is easy to flood, aspiration pneumonia is serious, and force-feeding tends to create a lasting aversion to food and to the person doing it. A cat who will not eat at all is more safely fed through a tube placed by a vet, which is kinder than it sounds and can be done at home.
+Q: Are Greenies safe for dogs?
+A: Greenies Original holds the VOHC seal for plaque and tartar, and the label sets a size by weight and a minimum age of six months, with a warning to watch the dog while it chews. The risks are the ones common to any edible chew: gulping, and a piece that is too large for the dog’s mouth. Feed the size on the pack, one a day, and subtract the calories.
 
-Q: Is my cat just being picky?
-A: Maybe, for a day. Pickiness looks like a cat who eats a new food eagerly for a week and then refuses it, or who holds out for treats while still eating something. A cat who refuses everything, including the food she loved last week, and who is losing weight, is not picky – she is anorexic, and that is a medical word.
+Q: Does dry food clean a dog’s teeth?
+A: Ordinary kibble does very little. Only diets formulated and tested for the purpose – Hill’s t/d, Purina DH, Royal Canin Dental and a few others – carry a VOHC claim, and the claim depends on being fed as the main diet.
 
-Q: Will an appetite stimulant fix this?
-A: It can buy time while the cause is found, and it is not a diagnosis. Mirtazapine and capromorelin both increase food intake in cats, and both need a vet’s prescription and a vet’s dose. A stimulant given to a cat with a blockage, kidney failure or severe pancreatitis without treating the underlying problem can make the numbers look better while the cat gets worse.
+Q: How much does a dog dental cleaning cost?
+A: $388 on average in the United States, with a published range of $307 to $702, before extractions. Bloodwork, X-rays and extractions each add a line, and a mouth with several bad teeth can pass $1,500.
 
-Q: She will only eat treats. Is that enough?
-A: No, and it is a useful warning sign. A cat who takes a few treats or a lickable snack but refuses meals is interested in food and unable to eat a meal, which points to pain, nausea or a dental problem. Count the calories: treats are usually 2 to 5 kcal each, and a cat needs 170 to 280 a day.
+Q: Is anesthesia-free teeth cleaning safe?
+A: There is no anesthetic risk, and there is also no cleaning: it removes visible tartar, cannot reach the pockets under the gum, and cannot be combined with X-rays or an oral exam. The AVDC states it is not an effective form of prevention.
 
-Q: How long does fatty liver take to develop?
-A: In an overweight cat, the fat mobilisation that starts with anorexia can overwhelm the liver within a few days, and Cornell’s clinicians report the condition in cats of every age and body type with a much higher incidence in obese cats. In a thin cat it can take longer, which is exactly why the 24-hour rule exists: you cannot tell from the outside which cat you have.
+Q: Can bad teeth shorten a dog’s life?
+A: Periodontal disease is painful, causes tooth loss, and is associated in studies with changes in the heart, liver and kidneys, although association is not proof of cause. What is certain is that the disease progresses, that bone loss is permanent, and that treatment gets more expensive and more invasive the longer it is left.
 
-Q: What if my cat eats a little and then stops after a few bites?
-A: Write down how much and call the vet with the number. A cat who starts a meal and quits is often a cat with mouth pain or nausea, and the pattern is more useful to a vet than “she is not eating much”. If the pattern repeats for two days, it is an appointment, not a wait-and-see.
+Q: My dog is 8 and has never had a cleaning. Is it too late?
+A: No, but it is a different conversation: the exam and bloodwork matter more, the X-rays will find more, and extractions are more likely. Age alone is not a reason to skip anesthesia – the risk study found age raises the odds, and pre-anesthetic testing exists to price that risk properly rather than guess at it.
+
+Q: How long does it take to train a dog to accept brushing?
+A: Usually one to two weeks of daily thirty-second sessions, starting with a finger and paste and adding the brush once the dog leans in. Cornell’s trainers reward every step, and the reward is what makes the second week possible.
+
+Q: Do dental wipes work as well as a brush?
+A: They remove plaque from the surfaces they touch, which is better than nothing and less effective than bristles at the gum line. For a dog that will not tolerate a brush, a finger brush or a wipe is a reasonable start and worth doing.
 
 Sources:
-- Cornell Feline Health Center, "Anorexia", Cornell University College of Veterinary Medicine - https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/anorexia
-- Cornell Feline Health Center, "Hepatic Lipidosis", Cornell University College of Veterinary Medicine - https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/hepatic-lipidosis
-- PetMD, Mindy A. Cohan VMD, "Is It Dangerous for Cats to Go Without Food?" - https://www.petmd.com/cat/conditions/digestive/why-your-cat-cant-go-without-food
-- University of Illinois Veterinary Medicine, "Hepatic Lipidosis: When Cats Don't Eat", March 2023 - https://vetmed.illinois.edu/pet-health-columns/hepatic-lipidosis-when-cats-dont-eat/
-- Merck Veterinary Manual, "Hepatic Lipidosis in Small Animals" - https://www.merckvetmanual.com/digestive-system/diseases-of-the-liver-and-gallbladder/hepatic-lipidosis-in-small-animals
-- International Cat Care, "Feline Anorexia and Appetite Stimulation" - https://icatcare.org/
-- VCA Animal Hospitals, "Feline Hepatic Lipidosis" - https://vcahospitals.com/know-your-pet/feline-hepatic-lipidosis
-- VCA Animal Hospitals, "Urethral Obstruction in Cats" - https://vcahospitals.com/know-your-pet/urethral-obstruction-in-cats
-- AAHA, "Nutrition and Weight Management Guidelines for Dogs and Cats", 2021 - https://www.aaha.org/aaha-guidelines/nutrition-and-weight-management/
-- WSAVA Global Nutrition Committee, "Body Condition Score, Cat" - https://wsava.org/global-guidelines/global-nutrition-guidelines/
-- ASPCA, "People Foods to Avoid Feeding Your Pets" - https://www.aspca.org/pet-care/animal-poison-control/people-foods-avoid-feeding-your-pets
-- CareCredit, "How Much Does an Emergency Vet Visit Cost?", 2025 Synchrony procedural cost study - https://www.carecredit.com/vetmed/cost-of-emergency-vet-visit/
-- Elura (capromorelin) FDA-approved label for cats, Elanco - https://www.fda.gov/animal-veterinary/products/elura
-- Plumb's Veterinary Drug Handbook, mirtazapine and maropitant entries, current edition - https://www.plumbs.com/
+- Cornell University College of Veterinary Medicine, Riney Canine Health Center, "Periodontal disease" - https://www.vet.cornell.edu/departments-centers-and-institutes/riney-canine-health-center/health-topics/canine-health-information/periodontal-disease
+- Cornell University College of Veterinary Medicine, "Dental disease and home dental care" - https://www.vet.cornell.edu/departments-centers-and-institutes/riney-canine-health-center/canine-health-information/dental-disease-and-home-dental-care
+- VCA Animal Hospitals, "Dental Cleaning in Dogs" - https://vcahospitals.com/know-your-pet/dental-cleaning-in-dogs
+- VCA Animal Hospitals, "Plaque and Tartar Prevention in Dogs" - https://vcahospitals.com/know-your-pet/tartar-prevention-in-dogs
+- VCA Animal Hospitals, "Dental Disease in Dogs" - https://vcahospitals.com/know-your-pet/dental-disease-in-dogs
+- American Animal Hospital Association, "2019 AAHA Dental Care Guidelines for Dogs and Cats: Periodontal disease staging" - https://www.aaha.org/resources/2019-aaha-dental-care-guidelines-for-dogs-and-cats/periodontal-disease-staging/
+- American Animal Hospital Association, "Dog and cat dental disease: signs, professional cleanings, anesthesia, and home care" - https://www.aaha.org/resources/your-pets-dental-care/
+- Harvey C, Serfilippi L, Barnvos D, "Effect of Frequency of Brushing Teeth on Plaque and Calculus Accumulation, and Gingivitis in Dogs", Journal of Veterinary Dentistry 32(1):16-21, 2015 - https://pubmed.ncbi.nlm.nih.gov/26197686/
+- Veterinary Oral Health Council, "Accepted Products" (dogs), read December 2026 - https://vohc.org/accepted-products/
+- Royal Canin Academy, "The VOHC seal: what does it mean" - https://academy.royalcanin.com/en/veterinary/the-vohc-seal-what-does-it-mean
+- American Veterinary Dental College, "Position Statement on Anesthesia-Free Dentistry", adopted April 2024 (PDF) - https://avdc.org/download/30/position-statements/2876/dental-scaling-without-anesthesia.pdf
+- AVMA, "Below the surface of anesthesia-free dentistry", JAVMA News, January 2016 - https://www.avma.org/javma-news/2016-02-01/below-surface-anesthesia-free-dentistry
+- Brodbelt DC, Pfeiffer DU, Young LE, Wood JLN, "Results of the Confidential Enquiry into Perioperative Small Animal Fatalities regarding risk factors for anesthetic-related death in dogs", JAVMA 233(7):1096-1104, 2008 - https://avmajournals.avma.org/view/journals/javma/233/7/javma.233.7.1096.xml
+- Robertson SA, "How safe is anesthesia for dogs and cats?", ASPCA Pro (CEPSAF mortality rates) - https://www.aspcapro.org/sites/default/files/wysiwyg-uploads/asna_reference_safe_anesthesia.pdf
+- CareCredit, "How Much Does Cat or Dog Teeth Cleaning Cost?", updated April 2026 - https://www.carecredit.com/well-u/pet-care/cat-and-dog-teeth-cleaning-cost-and-financing/
+- CareCredit, "Veterinary Exam and Procedure Costs" - https://www.carecredit.com/vetmed/costs/
+- Pure Majesty Pet, "Dog Teeth Cleaning Cost (2026): Real US Vet Prices" (compiled clinic quotes with each source named) - https://www.puremajestypet.com/blogs/news/dog-teeth-cleaning-cost
+- PetCostHub, "Dog Teeth Cleaning Cost: Prices, Insurance and Ways to Save 2026" (line items, from CareCredit cost tables) - https://petcosthub.com/dog-teeth-cleaning-cost/
+- U.S. Food and Drug Administration, "No Bones About It: Bones Are Unsafe for Your Dog", November 2017, as reported by CBS News and NBC News - https://www.cbsnews.com/news/fda-bone-treats-causing-dog-deaths-and-illnesses/
+- Chewy, "GREENIES Large Natural Original Chicken Flavor Dental Dog Treats, 17 count" (price, 147 kcal, feeding instructions) - https://www.chewy.com/greenies-large-dental-dog-treats/dp/32725
+- Chewy, "ORAVET Hygiene Dental Chews for Medium Dogs, 25-50 lbs., 30 count" - https://www.chewy.com/oravet-hygiene-dental-chews-medium/dp/177396
+- Chewy, "WHIMZEES Brushzees Dental Chews, Medium, 12 count" and PetSmart calorie panel (87 kcal per medium chew) - https://www.chewy.com/brands/whimzees-7729
+- Chewy, "DENTALIFE Daily Oral Care Beef Flavored Dental Chews for Large Dogs, 30 count" - https://www.chewy.com/dentalife-daily-oral-care-indoor-beef/dp/4920390
+- Chewy, "VETRADENT Dog & Cat Dental Water Additive, 17-fl oz bottle" (2 teaspoons per cup of water) - https://www.chewy.com/vetradent-dog-cat-dental-water/dp/1180350
+- Chewy, "VIRBAC C.E.T. Enzymatic Oral Hygiene Poultry Flavor Dog Dental Kit" and the 70-gram toothpaste - https://www.chewy.com/virbac-cet-enzymatic-oral-hygiene/dp/42665
+- Chewy, "HILL'S PRESCRIPTION DIET t/d Dental Care Chicken Flavor Dry Dog Food" (248 kcal/cup, feeding chart), and PetSmart for the 25 lb bag price - https://www.chewy.com/hills-prescription-diet-td-dental/dp/54708
+- PawPrices, "Greenies Price per Chew by Size and Pack", updated December 2026 (tub prices) - https://pawprices.com/blog/greenies-cost-per-chew-by-size/
+
+---
+
+## My Dog Ate Chocolate: How Much Is Toxic? A Chart by Weight
+
+URL: https://eomblog.com/posts/my-dog-ate-chocolate-how-much-is-toxic.html
+Published: 2026-12-19  |  Last reviewed: 2026-12-19  |  Category: Emergency & Safety
+Summary: The dose that matters is methylxanthines per kilogram: 20 mg/kg brings the first signs, 60 mg/kg brings seizures. Charts by body weight and by product.
+
+### Key points
+- Chocolate toxicity is a dose, not an ingredient. Methylxanthines (theobromine plus caffeine) start causing vomiting and restlessness around 20 mg/kg of body weight, upset the heart at 40–50 mg/kg, and cause seizures at 60 mg/kg and above.
+- For a 25 lb (11.3 kg) dog, that 20 mg/kg line sits at about 3.5 oz (99 g) of milk chocolate, 1.5 oz (42 g) of semisweet or dark chocolate, 0.5 oz (15 g) of unsweetened baking chocolate, or 0.3 oz (8 g) of cocoa powder. Halve those amounts for a 12 lb dog and double them for a 50 lb dog.
+- Weigh the dog, read the wrapper for type and cacao percentage, multiply grams eaten by the milligrams per gram, and divide by the dog’s weight in kilograms. Then call the ASPCA Animal Poison Control Center at (888) 426-4435 ($95) or Pet Poison Helpline at (855) 764-7661 ($89). Do not induce vomiting unless a veterinarian tells you to.
+
+It is rarely a dramatic theft. Chocolate arrives in a house the way small objects do: a square left on the coffee table beside a mug, a foil wrapper in the pocket of the coat by the door, a dark bar pushed to the back of the second shelf after a recipe used four squares. What follows is a dog standing in the middle of the kitchen with an expression that is either guilt or satisfaction, and a wrapper on the floor with the corner torn off.
+
+The vet's first three questions are always the same, and they are not about symptoms. How much does the dog weigh? What kind of chocolate was it? How much is missing? The answers turn a panicked evening into arithmetic, and the arithmetic is genuinely useful: it tells you whether you are watching a dog at home or driving to an emergency clinic at 11 p.m. on a Sunday, and it is the difference between a $95 phone call and a $2,000 hospital stay.
+
+Most guides stop at "it depends on the type, the amount and the size of the dog," which is true and useless when you are the one holding the wrapper. This one gives you the numbers: what is in each kind of chocolate, how much of it a dog your dog's size can eat before the first signs appear, what the products actually on your shelf work out to, the order in which things go wrong, and the first ten minutes to spend if the answer is bad. If you are reading this with a dog in front of you, skip to the heading called *The first ten minutes*.
+
+### The dose, and why the type matters as much as the amount
+
+Chocolate comes from the roasted seeds of *Theobroma cacao*, and the two compounds that matter are methylxanthines: **theobromine** and **caffeine**. Dogs clear them far more slowly than people do, and theobromine is present in three to ten times the concentration of caffeine, which is why theobromine gets the blame. Both count toward the dose. The clinical thresholds published by the ASPCA Animal Poison Control Center and repeated in the Merck Veterinary Manual are written for the sum of the two.
+
+That gives one formula, and everything else in this guide is that formula with numbers filled in:
+
+**Dose in mg/kg = grams of chocolate eaten × milligrams of methylxanthine per gram ÷ the dog's body weight in kilograms.**
+
+The thresholds, in the same units:
+
+| Dose (mg/kg) | What it usually means | What to do |
+| --- | --- | --- |
+| Under 20 | No methylxanthine signs expected. Vomiting and diarrhea are still possible from fat and sugar | Call, then watch at home if the dog is normal |
+| 20–40 | Vomiting, diarrhea, thirst, restlessness, panting, a fast heart rate | Call now; a clinic visit is likely |
+| 40–50 | Heart rhythm disturbance, high blood pressure, hyperactivity, tremors | Emergency clinic, now |
+| 60 and above | Seizures, irregular heartbeat, hyperthermia, collapse | Emergency clinic, now, and say the number on the phone |
+| 100–200 | The published oral LD50 for theobromine and caffeine in dogs | Life-threatening; treat as critical |
+
+Two things trip people up here. The first is the unit: the dose only means anything divided by weight, and a "small amount" for a Labrador is not a small amount for a Yorkie. The second is that these thresholds are estimates with a wide margin. Some dogs show signs below 20 mg/kg and some sail through 40. The published bands are where signs **usually** begin, not a guarantee of safety below the line.
+
+::: figure | choc-dose-ladder | The ladder, in mg per kilogram | Where vomiting starts, where the heart reacts, and where seizures begin, on one scale. | Thresholds are the ASPCA APCC figures as published in the Merck Veterinary Manual: mild signs at 20 mg/kg, cardiotoxic effects at 40–50 mg/kg, seizures at 60 mg/kg and above, oral LD50 at 100–200 mg/kg. Individual dogs vary in both directions.
+
+### A worked example, with a wrapper and a scale
+
+A 38 lb (17.2 kg) beagle has eaten most of a 2.6 oz (74 g) bar of 60% dark chocolate. The type and the percentage are on the wrapper, so the content can be estimated from the table below: 15.5 mg per gram of unsweetened chocolate × 0.60 = 9.3 mg per gram. Then:
+
+- 74 g × 9.3 mg per gram = **688 mg** of methylxanthines
+- 688 mg ÷ 17.2 kg = **40 mg/kg**
+
+That lands at the bottom of the cardiotoxic band. The dog may still look perfectly fine, because signs usually take six to twelve hours to appear, but a 40 mg/kg dose is a dog that needs to be seen, not monitored from the sofa. Call poison control with those three numbers — 38 lb, 60% dark, 2.6 oz — and a veterinary toxicologist will walk through the same arithmetic and tell you what to do next.
+
+Now the same arithmetic with a different wrapper. A 65 lb (29.5 kg) Labrador has eaten one 1.55 oz (43 g) Hershey's milk chocolate bar: 73 mg of methylxanthines, divided by 29.5 kg, is **2.5 mg/kg**. That is well under the 20 mg/kg line, so theobromine is not the problem. The fat and sugar still can be, in a dog with a sensitive gut or a history of pancreatitis, and a dog that has never eaten chocolate before may bring it all back up on the rug. This is a watch-at-home case after a phone call, not an emergency — provided the bar really was the only one.
+
+| Measure | 38 lb (17.2 kg) beagle, 60% dark | 65 lb (29.5 kg) Labrador, milk chocolate |
+| --- | --- | --- |
+| Amount eaten | 2.6 oz (74 g) | 1.55 oz (43 g) |
+| Content, per gram | 9.3 mg | 1.7 mg |
+| Total methylxanthines | 688 mg | 73 mg |
+| Dose | 40 mg/kg | 2.5 mg/kg |
+| Band | Cardiotoxic | Below the first-sign line |
+
+When the chocolate is an assortment, a homemade brownie or an unknown bakery item, estimate upward rather than downward. The ASPCA advice is to calculate the whole amount as if it were the most concentrated chocolate in the box. An overestimate costs a phone call. An underestimate costs hours.
+
+### What is actually in the bar
+
+The concentration is set by how much cocoa solids the product contains, and the range across a supermarket is enormous — more than seven hundredfold between white chocolate and cocoa powder.
+
+| Chocolate type | Methylxanthines per gram | Per ounce | One ounce (28 g) in a 25 lb (11.3 kg) dog |
+| --- | --- | --- | --- |
+| Cocoa powder | 28.5 mg | 807 mg | 71 mg/kg |
+| Unsweetened (baker's) chocolate | 15.5 mg | 440 mg | 39 mg/kg |
+| Semisweet and sweet dark chocolate | 5.3–5.6 mg | 150–160 mg | 13–14 mg/kg |
+| Milk chocolate | 2.3 mg | 64 mg | 5.7 mg/kg |
+| Cocoa bean hulls (mulch) | 9 mg | 255 mg | 23 mg/kg |
+| White chocolate | 0.04 mg | 1.1 mg | 0.1 mg/kg |
+
+Those are the Merck figures, and they are the reference most veterinary calculators are built on. USDA lab values run lower than the type table for most products: Hershey's Kisses measure 1.7 mg per gram rather than the 2.3 mg the milk chocolate row implies, and a 70–85% cacao bar measures 8.8 mg per gram rather than the 10 to 13 mg a percentage calculation suggests. Brand, bean origin and cocoa butter content all move the number. That is why the estimate should be conservative.
+
+**The cacao percentage is the single most useful thing on a modern wrapper.** It tells you how much unsweetened chocolate is in the bar, and unsweetened chocolate carries 15.5 mg per gram. Multiply the two:
+
+| Label | Estimated methylxanthines | In a 3.5 oz (100 g) bar |
+| --- | --- | --- |
+| 40% cacao | 6.2 mg/g | 620 mg |
+| 60% cacao | 9.3 mg/g | 930 mg |
+| 72% cacao | 11.2 mg/g | 1,120 mg |
+| 85% cacao | 13.2 mg/g | 1,320 mg |
+
+A "healthy" 85% bar is therefore roughly five to six times the concentration of the milk chocolate bar beside it at the checkout. The darker and more bitter the chocolate, the smaller the amount that matters — and the more likely a one-square habit turns into a real dose.
+
+Three exceptions are worth knowing.
+
+**White chocolate** contains essentially no methylxanthines: 0.04 mg per gram, which is below the level worth calculating. A 10 lb (4.5 kg) dog would have to eat about 5 lb (2.3 kg) of it to reach the 20 mg/kg line, which is not a realistic ingestion. The fat and sugar still matter — a large amount causes vomiting, diarrhea and, in a predisposed dog, pancreatitis — and sugar-free white chocolate may be sweetened with xylitol, which is far more dangerous than the chocolate itself.
+
+**Cocoa powder** is the most concentrated form in a kitchen and the easiest to underestimate, because a tablespoon is not a serving of chocolate in anyone's mind. One level tablespoon is about 0.18 oz (5 g) and carries roughly 140 mg of methylxanthines. In a 10 lb dog that is 31 mg/kg, past the first-sign line, from a spoon that tipped over beside the baking tin.
+
+**Cocoa bean hull mulch**, sold as garden mulch, carries about 9 mg per gram, less than baking chocolate but in a form a dog will root through for hours. Some brands have had the methylxanthines removed in processing, and there is no way to tell from the bag. Treat a dog that has been eating mulch the way you would treat a dog that has been eating dark chocolate, and tell the clinic what the bag says.
+
+### How much your dog can eat, by weight
+
+This is the table to screenshot. It gives the amount of each type of chocolate that brings a dog to the 20 mg/kg line, where the first signs usually begin. The seizure threshold is three times these amounts, at 60 mg/kg; the potentially lethal range for milk chocolate, about 1 oz per lb of body weight, is roughly seven times these amounts.
+
+| Body weight | Milk chocolate | Semisweet / dark | Baking chocolate | Cocoa powder |
+| --- | --- | --- | --- | --- |
+| 6 lb (2.7 kg) | 0.8 oz (24 g) | 0.4 oz (10 g) | 0.1 oz (3.5 g) | 0.07 oz (2 g) |
+| 10 lb (4.5 kg) | 1.4 oz (39 g) | 0.6 oz (17 g) | 0.2 oz (6 g) | 0.1 oz (3 g) |
+| 25 lb (11.3 kg) | 3.5 oz (99 g) | 1.5 oz (42 g) | 0.5 oz (15 g) | 0.3 oz (8 g) |
+| 50 lb (22.7 kg) | 7.0 oz (197 g) | 2.9 oz (83 g) | 1.0 oz (29 g) | 0.6 oz (16 g) |
+| 75 lb (34 kg) | 10.4 oz (296 g) | 4.4 oz (125 g) | 1.6 oz (44 g) | 0.8 oz (24 g) |
+| 100 lb (45.4 kg) | 13.9 oz (394 g) | 5.9 oz (166 g) | 2.1 oz (59 g) | 1.1 oz (32 g) |
+
+Read the first column and the small dog at the top of it. A 6 lb (2.7 kg) Yorkshire terrier reaches the first-sign line at 0.8 oz (24 g) of milk chocolate — a little over half of a standard 1.55 oz bar — and at 0.4 oz (10 g) of dark, which is one square. This is the reason small-dog chocolate calls are so common and so often serious: the dog does not have to eat much, and the owner does not have to be careless.
+
+Read the bottom row and the large dog. A 100 lb (45.4 kg) dog needs 13.9 oz (394 g) of milk chocolate to reach 20 mg/kg, which is nine bars, and would need 2.1 oz (59 g) of baking chocolate, which is two squares. The same 2.1 oz (59 g) is 168 mg/kg in a 12 lb dog, nearly three times the seizure threshold. Nothing about the chocolate changed; only the denominator did.
+
+::: figure | choc-threshold | The first-sign line, by weight | How much chocolate of each type it takes to reach 20 mg/kg, in ounces, for four dog sizes. | Calculated from the Merck methylxanthine content: milk chocolate 2.3 mg/g, semisweet and dark 5.45 mg/g (midpoint of 5.3–5.6), unsweetened 15.5 mg/g, cocoa powder 28.5 mg/g. Seizures begin at about three times these amounts.
+
+### What the numbers do not cover
+
+The table stops at methylxanthines, and real ingestions bring more than that. A large amount of any chocolate can cause vomiting, diarrhea and pancreatitis from fat and sugar, at doses well under the toxic line. Wrappers, foil, sticks and box corners cause obstructions, which is a surgical problem with no dose at all. And chocolate is rarely alone in the box: the same gift assortment may contain xylitol-sweetened pieces, chocolate-covered raisins, chocolate-covered espresso beans and macadamias, each with its own threshold and its own treatment.
+
+### The shelf, item by item
+
+The type table becomes useful once it is a product with a net weight on the front. These figures are USDA FoodData Central values for named products and typical servings, as compiled by PetMD, converted here into the dose for three dog sizes. Treat the last three columns as the number to quote on the phone.
+
+| Product, as sold | Methylxanthines | 10 lb (4.5 kg) | 25 lb (11.3 kg) | 50 lb (22.7 kg) |
+| --- | --- | --- | --- | --- |
+| Hershey's milk chocolate bar, 1.55 oz (43 g) | 73 mg | 16 mg/kg | 6.4 mg/kg | 3.2 mg/kg |
+| Hershey's Kisses, 9 pieces (41 g) | 70 mg | 15 mg/kg | 6.2 mg/kg | 3.1 mg/kg |
+| Kit Kat wafer bar, 1 bar (42 g) | 55 mg | 12 mg/kg | 4.8 mg/kg | 2.4 mg/kg |
+| Reese's Peanut Butter Cups, 2 cups (45 g) | 36 mg | 7.9 mg/kg | 3.1 mg/kg | 1.6 mg/kg |
+| Milky Way bar, 1 bar (58 g) | 41 mg | 9.0 mg/kg | 3.6 mg/kg | 1.8 mg/kg |
+| Reese's Pieces, 1 package (46 g) | 0 mg | 0 | 0 | 0 |
+| Hershey's semisweet baking bar, 1 Tbsp (15 g) | 62 mg | 14 mg/kg | 5.5 mg/kg | 2.7 mg/kg |
+| Dark chocolate, 70–85% cacao, 1 bar (101 g) | 891 mg | 196 mg/kg | 79 mg/kg | 39 mg/kg |
+| Hershey's chocolate syrup, 2 Tbsp (39 g) | 69 mg | 15 mg/kg | 6.1 mg/kg | 3.0 mg/kg |
+| Instant chocolate pudding mix, 1 box (40 g) | 195 mg | 43 mg/kg | 17 mg/kg | 8.6 mg/kg |
+| Chocolate chip cookie, 1 medium (16 g) | 23 mg | 5.0 mg/kg | 2.0 mg/kg | 1.0 mg/kg |
+| Brownie, 1 square (56 g) | 45 mg | 9.9 mg/kg | 4.0 mg/kg | 2.0 mg/kg |
+| Hot cocoa mix, 1 envelope (28 g) | 95 mg | 21 mg/kg | 8.4 mg/kg | 4.2 mg/kg |
+
+The rows tell a story the type tables hide.
+
+**A small dog is about one milk bar from the line.** A 10 lb dog reaches it at roughly one 1.55 oz (44 g) bar; depending on the brand and how much cocoa butter is in it, the same dose can take anywhere from 39 to 53 g. That is why the classic Halloween call — a terrier, one fun-size bar, an empty bowl — usually ends with a phone call and a quiet night rather than a hospital.
+
+**One dark bar is a different animal.** A single 3.5 oz (101 g) bar of 70–85% chocolate carries 891 mg. In a 10 lb dog that is 196 mg/kg, more than three times the seizure threshold, from one bar that fits in a coat pocket. A 25 lb dog gets 79 mg/kg from the same bar — still well into the seizure band. If there is one row worth remembering, it is that one.
+
+**A quarter of the bar is enough.** For the 25 lb dog, a quarter of that dark bar reaches 20 mg/kg. This is why "he only ate a couple of squares" is not the reassuring sentence it sounds like when the squares came off an 85% bar.
+
+**The baking drawer is more dangerous than the candy bowl.** One tablespoon of semisweet baking bar is 62 mg, and the box of instant pudding mix shaken out on the floor is 195 mg. The pudding mix is a dry powder whose label reads like dessert, and its dose lands a 10 lb dog at 43 mg/kg, in the cardiac band.
+
+**The cookie is not the problem, the dozen is.** One medium chocolate chip cookie is 23 mg, which is 2 mg/kg in a 25 lb dog. Ten cookies is 20 mg/kg plus a fat load, and ten cookies is a plausible thing for a dog to do to a cooling rack.
+
+**Reese's Pieces contains no chocolate**, which is why it reads zero, and illustrates the rule: read the ingredient list, not the color of the package. The candy still delivers sugar and fat, and peanut butter candy is not a safe food for a dog in quantity, but the methylxanthine arithmetic is zero.
+
+::: photo | assets/src/choc-counter.jpg | A kitchen counter at night with a plain foil wrapper torn open beside a small kitchen scale and a cream notebook, a brown paw at the edge of the frame. | The wrapper is evidence: type, cacao percentage, net weight and the time are the four facts a toxicologist will ask for first. Keep it, even the torn corner. | Illustration: PawCare Guide
+
+### What it looks like, in order
+
+The first signs are gastrointestinal and vague, which is why they get dismissed. Merck puts the usual onset at six to twelve hours after ingestion; Cornell gives two to twelve. In practice the timeline runs roughly like this:
+
+| When | What you may see | What it means |
+| --- | --- | --- |
+| 0–2 hours | Nothing at all | The dog is not out of the woods; absorption is still happening |
+| 2–6 hours | Vomiting, diarrhea, a bloated belly, unusual thirst, restlessness | The first-sign band, usually 20 mg/kg and up |
+| 6–12 hours | Pacing, panting, hyperactivity, a racing or irregular heartbeat, tremors | 40 mg/kg and up; a clinic visit is already due |
+| 12–24 hours | Rigidity, incoordination, seizures, high body temperature | 60 mg/kg and up; this is the emergency |
+| 24–72 hours | Signs that persist or recur, dehydration, heart rhythm problems | Theobromine's half-life in dogs is 17.5 hours, so the dose keeps working for days |
+
+That last row is the one owners miss. The half-life of theobromine in dogs is about 17.5 hours, against 4.5 hours for caffeine, which is why a dog can be fine at midnight, sick at six in the morning, and still shaky two days later. A dog that has vomited once and settled down has not necessarily finished with the dose.
+
+The severe end is cardiovascular and neurological: premature ventricular contractions, hyperthermia, cyanosis, coma, and death from arrhythmia or respiratory failure. Hypokalemia can appear late and makes the heart worse. The fat load adds pancreatitis in dogs that were already at risk of it.
+
+Tremors are not proof of chocolate, either. Shaking has a long list of causes, from pain and cold to a seizure disorder, and if there is no wrapper in the story, [why a dog shakes](why-is-my-dog-shaking.html) is the better place to start.
+
+::: figure | choc-timeline | Seventy-two hours, not six | When signs begin, when they peak, and how long the dose keeps working after the wrapper is gone. | Onset from Merck (6–12 hours) and Cornell (2–12 hours); the 12–72 hour tail follows from the 17.5-hour half-life of theobromine in dogs. VPIS case data found roughly half of reported chocolate ingestions never developed signs.
+
+::: photo | assets/src/choc-vet.jpg | A veterinarian in navy scrubs listens to a brown dog's chest with a stethoscope in a bright clinic room, the dog standing calmly on a stainless table. | A heart rate and a rhythm strip are the two cheapest ways to tell whether a dog that looks fine is actually fine. | Illustration: PawCare Guide
+
+### The first ten minutes
+
+If the wrapper is on the floor and the dog is in front of you, work in this order. It takes ten minutes and it changes what the next twelve hours look like.
+
+1. **Keep every piece of evidence.** The wrapper, the box, the foil, the recipe if it was a brownie, and the time you think it happened. The cacao percentage, net weight and product name are what make the arithmetic possible. Photograph the wrapper with your phone before you throw anything away.
+2. **Weigh the dog.** A bathroom scale works: weigh yourself, then yourself holding the dog, and subtract. Guessing a dog's weight is the most common error in the whole calculation, and it goes both ways — a "small" Labrador is often 80 lb (36 kg).
+3. **Do the division before you call.** Grams eaten × milligrams per gram ÷ weight in kilograms. If you are not sure how much was eaten, assume the worst: the whole bar, the most concentrated piece in the box.
+4. **Call one of the two poison services, or your vet.** ASPCA Animal Poison Control Center, (888) 426-4435, 24 hours a day, consultation fee $95. Pet Poison Helpline, (855) 764-7661, 24 hours a day, incident fee $89. Both are staffed by veterinary toxicologists, and both will give you a risk assessment and a plan rather than a phone tree. One exception: a Georgia law that took effect on July 1, 2025, has left both services unable to advise Georgia pet owners directly. There, call your veterinarian, who can call the hotline on your behalf.
+5. **Decide on transport with the number in hand.** Under 20 mg/kg with a normal dog, the usual plan is a call, fresh water, and a check every hour. Knowing what the bowl normally looks like helps here: sudden heavy drinking is one of the first signs, and [how much water a dog should drink](how-much-water-should-a-dog-drink.html) covers that baseline. At 40 mg/kg or above, or any tremor, pacing or vomiting, go. If the dog is a puppy, a senior, or has a heart or liver condition, go earlier than the number suggests.
+
+### What the toxicologist will ask
+
+Have these ready, because the call is faster and the advice sharper when you do:
+
+- The dog's weight and age, and any medication or chronic condition
+- Product name, type (milk, semisweet, dark, baking, cocoa), cacao percentage if printed, net weight
+- How much is missing, in ounces or grams, and when it was eaten
+- Whether anything else was in the box: xylitol, raisins, macadamias, espresso beans, alcohol, wrappers
+- What the dog is doing right now: gums, breathing, heart rate if you can feel it, vomiting, pacing
+
+Bring the wrapper to the clinic. It is worth more than a description, and it lets the veterinarian recalculate rather than trust a number given over the phone by someone in a hurry.
+
+::: photo | assets/src/choc-scale.jpg | A kitchen scale with a chocolate bar and its torn wrapper on the platform, a hand resting on the counter beside it, soft daylight from a window. | Three numbers decide the evening: the weight of the dog, the weight of the chocolate that is missing, and the concentration on the wrapper. The scale answers two of them. | Illustration: PawCare Guide
+
+### What not to do
+
+**Do not make the dog vomit at home unless a veterinarian or a toxicologist tells you to.** It is the single most common home mistake. Vomiting brings stomach contents up with little warning, and in a dog that is already wobbly or drowsy they can end up in the lungs; aspiration pneumonia is a second, longer emergency than the chocolate. Hydrogen peroxide, the usual home method, also causes stomach and esophageal injury at the doses people use, and it is easy to get the dose wrong in a small dog. Cornell notes that vomiting can still be induced in the clinic several hours after ingestion, because chocolate absorbs slowly — the window is wider than the internet suggests, and it belongs to the vet.
+
+**Do not wait for symptoms when the math says 40 mg/kg or more.** Signs take six to twelve hours to appear, and the treatment that works best — decontamination — is most effective before they do. Waiting for the dog to look sick is waiting until the easiest intervention has passed.
+
+**Do not try to dilute it with milk, oil or bread.** None of that binds methylxanthines or speeds them out. Milk adds fat and calories to a stomach that may already be irritated, and oil adds a pancreatitis risk on top of the chocolate's own fat.
+
+**Do not assume white chocolate is the same risk, or that it is no risk.** It carries almost no methylxanthines and it is not a chocolate toxicity case. It is still a fat load, and a sugar-free version may carry xylitol, which is a hypoglycemia and liver emergency at 0.1 g/kg and 0.5 g/kg respectively.
+
+**Do not forget what was beside it.** Chocolate gift boxes, trail mix, holiday tins and protein bars routinely contain raisins, macadamias, espresso beans and xylitol. "It was only a little chocolate" is not a complete inventory of what the dog ate.
+
+**Do not punish the dog.** It changes nothing medically, it makes the dog hide the next wrapper, and it costs you the evidence you need. Put the chocolate higher and move on.
+
+### At the clinic
+
+What happens in the first hour depends on the dose and the clock. A dog seen within a couple of hours of eating chocolate that is still acting normally is usually a decontamination case: emesis induced under supervision, then a single low dose of activated charcoal only if the dose was high enough to justify it. Merck urges caution with charcoal here, because chocolate's sugar load and the methylxanthines' diuretic effect leave many of these dogs dehydrated, and charcoal has been associated with high blood sodium in dogs with chocolate exposure. It is a considered decision, not a routine one.
+
+A dog with signs, or a dose above 40 mg/kg, gets more:
+
+- Intravenous fluids for the diuresis and the dehydration
+- Medications to control tremors and seizures, usually benzodiazepines
+- Antiarrhythmics such as lidocaine or a beta-blocker if the rhythm is unstable, with a rhythm strip to guide them
+- Active cooling if body temperature climbs
+- Urinary catheterization or frequent walks to encourage urination, because the methylxanthines are diuretics and are cleared in the urine
+- Blood work for potassium, glucose and kidney values, repeated
+
+Most dogs with a moderate dose are monitored for 12 to 24 hours and go home when the heart rate and rhythm are stable and they are keeping water down. A dog that seized or had an arrhythmia stays longer, sometimes two or three days, because the half-life keeps the dose in play. Most of the bill is monitoring, fluids and repeat blood work, not an antidote — there is no antidote.
+
+The prognosis is good when the dog is seen early. Chocolate ingestion is one of the most common toxicology calls in veterinary practice and one of the least fatal: in a Veterinary Poisons Information Service review of about 1,000 canine cases with follow-up, five were fatal. Half the reported cases never developed signs at all. What separates the good outcomes from the bad ones is not luck, it is the delay between the wrapper and the phone call.
+
+### The same box, a different poison
+
+Chocolate is rarely the only hazard in the tin, and several of its neighbors are more dangerous, gram for gram.
+
+| Also in the box | The number that matters | Why it is worse than the chocolate |
+| --- | --- | --- |
+| Xylitol (sugar-free chocolate, gum, mints) | Over 0.1 g/kg (45 mg/lb) for low blood sugar; over 0.5 g/kg (227 mg/lb) for liver failure | Hypoglycemia can begin in 30 minutes; there is no methylxanthine dose to compare it to |
+| Raisins and grapes (chocolate-covered raisins, trail mix) | No established safe dose; a handful has caused kidney failure in a small dog | Kidney injury that shows up days later, and no treatment that reverses it |
+| Macadamia nuts (white chocolate macadamia cookies) | Small amounts cause weakness, tremors and hind-limb paralysis | Signs within 12 hours, usually recover in 48, but miserable and alarming |
+| Chocolate-covered espresso beans | Caffeine, not just theobromine, at a high dose per bean | Caffeine's half-life is shorter but its stimulant effect is sharper |
+| Wrappers, foil, sticks, box corners | No dose; it is a mechanical problem | Obstruction or perforation, which is surgery |
+| Alcohol-filled truffles, rum balls | Ethanol | A second toxin with its own dose, and a small dog can be drunk on one or two |
+| Cocoa bean hull mulch | 9 mg/g, unless de-theobrominated in processing | Outdoors, all day, in quantity |
+
+The xylitol row deserves its own paragraph, because it is the one that gets missed. Dogs are the only domestic species in which xylitol toxicosis is reported, and the mechanism is a rapid insulin release. A dog that eats xylitol-sweetened chocolate can be hypoglycemic before any chocolate sign appears, and the treatment is dextrose, not decontamination alone. If the package says sugar-free, read the ingredients for xylitol, birch sugar or "sugar alcohol" and say so on the phone. Cats are not at risk from xylitol, which is one of the few places where the cat is the easier patient. And if the real question is the everyday one — what a dog can share from a plate, and how much of it — [the apples guide](can-dogs-eat-apples-safely.html) sets out the 10% treat budget and which foods fit inside it.
+
+### Cats, and the rest of the house
+
+There are no published methylxanthine thresholds for cats, because the cases are rare and the data is thin. The same arithmetic is still the best available approximation, and a 10 lb (4.5 kg) cat is the same denominator as a 10 lb dog. Cats cannot taste sweetness, but they will still lap up butter, cream or chocolate mousse. The fat is often the bigger problem in a cat, and pancreatitis in cats is quiet and serious.
+
+The practical difference is not the dose, it is the accessibility. Dogs counter-surf; cats walk on the counter and knock the bar down. A cat that has licked a bowl of chocolate ganache has taken in far less than a dog would. Call if a cat has eaten a visible amount of dark or baking chocolate; watch a cat that licked a spoon.
+
+### So it happens only once
+
+December is the busiest month for this, and not because the chocolate changes: the same weeks that bring [cold-weather walks](how-cold-is-too-cold-for-dogs.html) bring tins, gift boxes and visitors who put a bag down by the door. The prevention that works is boring and specific. Chocolate goes in a closed container on a shelf above the dog's jump height — not the coffee table, not the bedside, not the low pantry shelf where the baking supplies live. Gift bags and boxes are unpacked onto a counter or a table, never the floor. Advent calendars come down from the mantel at night, because the foil doors are the perfect size for a dog to investigate. Halloween buckets live on a high shelf, not in a child's room. Handbags, backpacks and coat pockets are hung up, since a wrapped chocolate in a coat pocket is a story every emergency clinic knows.
+
+Two habits do most of the work. The first is that the dog is taught "leave it" and "drop it" with something better on offer, so the wrapper can be traded rather than chased. The second is that the house has one chocolate shelf, and everyone in the house knows where it is. A dog cannot eat what is out of reach.
+
+If it does happen again, the sequence is the same as it was tonight: wrapper, weight, division, call. The number is what makes it manageable. Everything else — the guilt, the mess, the ruined evening — is noise around four lines of arithmetic.
+
+::: photo | assets/src/choc-shelf.jpg | A tall cream kitchen cupboard with a brass latch, the door open on a sealed glass jar and foil-wrapped packets on the top shelf, warm afternoon light across the wood. | Height and a latch do more than any amount of training. The shelf is the intervention; the training is the backup. | Illustration: PawCare Guide
+
+### Frequently asked questions
+
+### How much chocolate is lethal to a dog?
+
+The published oral LD50 for theobromine and caffeine in dogs is 100–200 mg/kg. For milk chocolate that works out at roughly 1 oz per lb of body weight, so a 25 lb dog would need about 25 oz (700 g), and for unsweetened baking chocolate about 0.1 oz per lb, or 2.5 oz (70 g) for the same dog. Deaths are uncommon below those doses, but severe signs and seizures begin far earlier, at 60 mg/kg, which is why the lethal figure is the wrong one to plan around.
+
+### My dog ate one chocolate chip. Should I worry?
+
+Almost certainly not. A single milk chocolate chip weighs about 0.5 g and carries roughly 1 mg of methylxanthines; in a 25 lb dog that is about 0.08 mg/kg, more than 200 times below the first-sign line. A handful is still small. The cases that matter are dark chocolate, baking chocolate, cocoa powder, and any amount in a dog under 10 lb (4.5 kg), where the same handful divides by a much smaller number.
+
+### How long after eating chocolate do symptoms appear?
+
+Usually within six to twelve hours, and sometimes as early as two. That delay is why a dog that looks fine an hour later has not been cleared. Signs can persist for 24 to 72 hours because theobromine's half-life in dogs is about 17.5 hours.
+
+### Can I make my dog vomit at home?
+
+Only if a veterinarian or a poison service tells you to. Inducing vomiting at home risks aspiration pneumonia, especially in a dog that is already agitated or uncoordinated, and hydrogen peroxide causes esophageal and stomach injury. Clinics can still induce vomiting several hours after ingestion because chocolate absorbs slowly, so the window is not as short as it feels.
+
+### Is white chocolate safe for dogs?
+
+It contains almost no methylxanthines — 0.04 mg per gram — so it is not a chocolate toxicity case in any realistic amount. It is still a large fat and sugar load that can cause vomiting, diarrhea or pancreatitis, and sugar-free white chocolate may contain xylitol, which is far more dangerous.
+
+### Is dark chocolate worse than milk chocolate?
+
+Yes. Semisweet and dark chocolate carry 5.3–5.6 mg per gram against milk chocolate's 2.3 mg — roughly 2.3 times as much — and an 85% bar is higher still, at about 13 mg per gram. A single 3.5 oz (101 g) bar of 70–85% chocolate is 891 mg — a seizure-band dose for a 25 lb dog.
+
+### My dog ate chocolate and seems fine. Can I wait?
+
+Do the arithmetic first. Under 20 mg/kg in a healthy adult dog with no signs, waiting and watching is reasonable after a phone call. At 40 mg/kg or more, or in a puppy, a senior, or a dog under 15 lb (7 kg) with dark chocolate, go now — the dog looks fine because signs have not started yet, not because the dose is small.
+
+### Does milk or water help?
+
+Water is useful for a dog that is vomiting or dehydrated, and it is what the clinic will give intravenously in volume. Milk does not bind or neutralize anything and adds fat. There is no home food or drink that reduces the methylxanthine dose; only time and, in the clinic, decontamination and supportive care do that.
+
+### What if my dog ate brownies or chocolate chip cookies?
+
+Calculate from the chocolate in the recipe, not the weight of the baked good. A brownie square is about 45 mg and a chocolate chip cookie about 23 mg, so a 25 lb dog needs about five squares or ten cookies to reach 20 mg/kg — and by then the fat and sugar are a problem of their own. If the batch used baking chocolate or cocoa powder, it is a much higher dose than the same weight of chips suggests.
+
+### What about cats?
+
+There are no published threshold values for cats. Use the same mg/kg arithmetic with the cat's weight, and call if a cat has eaten visible dark or baking chocolate. Cats are not at risk from xylitol, but they are at risk from the fat, and feline pancreatitis is easy to miss.
+
+### The short version
+
+If you take one thing from this guide, take the four-step sequence and the number it produces. Weigh the dog, read the wrapper, multiply grams by milligrams per gram, divide by kilograms. Under 20 mg/kg is usually a phone call and a quiet night. Forty and above is a drive. Sixty and above is a drive with the hazard lights on.
+
+The chocolate is not the emergency. The delay is.
+
+### FAQ
+Q: How much chocolate is lethal to a dog?
+A: The published oral LD50 for theobromine and caffeine in dogs is 100–200 mg/kg. For milk chocolate that works out at roughly 1 oz per lb of body weight, so a 25 lb dog would need about 25 oz (700 g), and for unsweetened baking chocolate about 0.1 oz per lb, or 2.5 oz (70 g) for the same dog. Deaths are uncommon below those doses, but severe signs and seizures begin far earlier, at 60 mg/kg, which is why the lethal figure is the wrong one to plan around.
+
+Q: My dog ate one chocolate chip. Should I worry?
+A: Almost certainly not. A single milk chocolate chip weighs about 0.5 g and carries roughly 1 mg of methylxanthines; in a 25 lb dog that is about 0.08 mg/kg, more than 200 times below the first-sign line. A handful is still small. The cases that matter are dark chocolate, baking chocolate, cocoa powder, and any amount in a dog under 10 lb (4.5 kg), where the same handful divides by a much smaller number.
+
+Q: How long after eating chocolate do symptoms appear?
+A: Usually within six to twelve hours, and sometimes as early as two. That delay is why a dog that looks fine an hour later has not been cleared. Signs can persist for 24 to 72 hours because theobromine’s half-life in dogs is about 17.5 hours.
+
+Q: Can I make my dog vomit at home?
+A: Only if a veterinarian or a poison service tells you to. Inducing vomiting at home risks aspiration pneumonia, especially in a dog that is already agitated or uncoordinated, and hydrogen peroxide causes esophageal and stomach injury. Clinics can still induce vomiting several hours after ingestion because chocolate absorbs slowly, so the window is not as short as it feels.
+
+Q: Is white chocolate safe for dogs?
+A: It contains almost no methylxanthines — 0.04 mg per gram — so it is not a chocolate toxicity case in any realistic amount. It is still a large fat and sugar load that can cause vomiting, diarrhea or pancreatitis, and sugar-free white chocolate may contain xylitol, which is far more dangerous.
+
+Q: Is dark chocolate worse than milk chocolate?
+A: Yes. Semisweet and dark chocolate carry 5.3–5.6 mg per gram against milk chocolate’s 2.3 mg — roughly 2.3 times as much — and an 85% bar is higher still, at about 13 mg per gram. A single 3.5 oz (101 g) bar of 70–85% chocolate is 891 mg — a seizure-band dose for a 25 lb dog.
+
+Q: My dog ate chocolate and seems fine. Can I wait?
+A: Do the arithmetic first. Under 20 mg/kg in a healthy adult dog with no signs, waiting and watching is reasonable after a phone call. At 40 mg/kg or more, or in a puppy, a senior, or a dog under 15 lb (7 kg) with dark chocolate, go now — the dog looks fine because signs have not started yet, not because the dose is small.
+
+Q: Does milk or water help?
+A: Water is useful for a dog that is vomiting or dehydrated, and it is what the clinic will give intravenously in volume. Milk does not bind or neutralize anything and adds fat. There is no home food or drink that reduces the methylxanthine dose; only time and, in the clinic, decontamination and supportive care do that.
+
+Q: What if my dog ate brownies or chocolate chip cookies?
+A: Calculate from the chocolate in the recipe, not the weight of the baked good. A brownie square is about 45 mg and a chocolate chip cookie about 23 mg, so a 25 lb dog needs about five squares or ten cookies to reach 20 mg/kg — and by then the fat and sugar are a problem of their own. If the batch used baking chocolate or cocoa powder, it is a much higher dose than the same weight of chips suggests.
+
+Q: What about cats?
+A: There are no published threshold values for cats. Use the same mg/kg arithmetic with the cat’s weight, and call if a cat has eaten visible dark or baking chocolate. Cats are not at risk from xylitol, but they are at risk from the fat, and feline pancreatitis is easy to miss.
+
+Sources:
+- Merck Veterinary Manual, "Chocolate Toxicosis in Animals", full review September 2024, updated February 2026 - https://www.merckvetmanual.com/toxicology/food-hazards/chocolate-toxicosis-in-animals
+- Merck Veterinary Manual, "Methylxanthine Content of Various Types of Chocolate" (table) - https://www.merckvetmanual.com/multimedia/table/methylxanthine-content-of-various-types-of-chocolate
+- Merck Veterinary Manual, "Xylitol Toxicosis in Dogs", updated June 2025 - https://www.merckvetmanual.com/toxicology/food-hazards/xylitol-toxicosis-in-dogs
+- Hayes C, ASPCA Animal Poison Control Center, "Chocolate Intoxication", ASPCA Pro toxicology brief - https://www.aspcapro.org/sites/default/files/m-toxbrief_0201.pdf
+- Schmid R, Brutlag A, "Chocolate Poisoning in Dogs", VCA Animal Hospitals - https://vcahospitals.com/know-your-pet/chocolate-poisoning-in-dogs
+- Cornell Richard P. Riney Canine Health Center, "Chocolate toxicity: What should I do if my dog eats chocolate?" - https://www.vet.cornell.edu/departments-centers-and-institutes/riney-canine-health-center/canine-health-topics/chocolate-toxicity-what-should-i-do-if-my-dog-eats-chocolate
+- PetMD, "Dog Chocolate Toxicity Meter", product values from USDA FoodData Central - https://www.petmd.com/dog/chocolate-toxicity
+- Pet Poison Helpline, "Chocolate" - https://www.petpoisonhelpline.com/poison/chocolate/
+- ASPCA, "ASPCA Poison Control", 24/7 line and consultation fee - https://www.aspca.org/pet-care/aspca-poison-control
+- AAHA Trends, "Pet poison hotlines impacted by new law", September 2025 - https://www.aaha.org/trends-magazine/publications/pet-poison-hotlines-impacted-by-new-law/
+- Washington State University Veterinary Teaching Hospital, "Chocolate toxicity in dogs", March 2026 - https://hospital.vetmed.wsu.edu/2026/03/02/chocolate-toxicity-in-dogs/
+- Veterinary Poisons Information Service, "Revised treatment doses for chocolate", 2014 case series - https://www.vpisglobal.com/2014/12/02/revised-treatment-doses-for-chocolate/
+- USDA FoodData Central, chocolate and cocoa entries (theobromine and caffeine per 100 g) - https://fdc.nal.usda.gov/
+
+---
+
+## Flea and Tick Prevention for Dogs: A 12-Month Dosing Chart
+
+URL: https://eomblog.com/posts/flea-and-tick-prevention-for-dogs.html
+Published: 2026-12-16  |  Last reviewed: 2026-12-16  |  Category: Parasites
+Summary: A monthly dose covers 30 days, not a month, so 12 doses leave five days open. The gap math, the weight bands, and the tick steps that beat Lyme.
+
+### Key points
+- A monthly flea and tick product protects the dog for 30 days, not a calendar month . Twelve doses cover 360 days of a 365-day year, and a dose given on the 1st of each month leaves gaps of 31 days seven times a year. Count days from the last dose, not dates on a calendar.
+- Match the product to the dog, then match the dog to the label. Most chews start at 8 weeks and 4 lb; Simparica Trio starts at 2.8 lb, Bravecto waits until 6 months, and a collar starts at 7 weeks. Inside a weight band the dose per pound can halve, so a dog at the top of its band is running on the minimum effective dose.
+- The cat in the house decides the product. Permethrin spot-ons labeled for dogs can be fatal to cats: in one series of 286 feline exposures, 96.9% developed signs, 43.7% had convulsions, and 10.5% died. If a cat shares the house, either use a product labeled for cats, or use a dog product with no permethrin and keep the cat off the wet spot.
+
+A flea on a dog is not a flea problem. It is a census problem, and the census is mostly hidden.
+
+The adult you find with a comb is about a sixteenth of an inch (1.5 mm) long, copper-colored and fast. It lives on the dog, feeds on the dog, mates on the dog, and starts laying eggs within a day or two of arrival. Those eggs do not stay. They fall off wherever the dog rests, and a single female can lay **about 40 a day, up to 2,000 in a lifetime**. The carpet under the sofa, the cushion on the chair the dog is not allowed on, the gap along the baseboard, the bedding that goes through the wash twice a month: all of it becomes an incubator, and none of it shows up on a comb.
+
+All of which means the product you buy is only half of the plan. The other half is arithmetic: how many days one dose actually protects, whether those days cover the year, and what happens in the five days a year that they do not. Most articles about flea and tick prevention skip that part, sell you a brand, and stop. This one does the calendar first, because the calendar is where the money goes.
+
+### What one flea turns into
+
+The cat flea, *Ctenocephalides felis*, is the most common flea on dogs and cats in the United States, and its life cycle is a machine with four settings. Only one of them is on your dog.
+
+::: figure | flea-lifecycle | Where the flea actually lives | How the four stages divide up a typical cycle, and how long each one takes. | Durations from Merck's chapter on fleas and from the Silverman/Rust temperature study; egg and adult lifespans from the Capstar label and Cornell's flea page. Bar widths are proportional to the midpoint of each range.
+
+The numbers are worth reading twice, because they explain why a product has to be continuous rather than occasional.
+
+**The egg** hatches in one to six days, faster when the room is warm: at 80 to 90 °F (27 to 32 °C) most eggs hatch within one to three days, and at 55 °F (13 °C) hatching can take up to six. **The larva** is a legless maggot that avoids light and burrows into carpet fibers, feeding on dried blood in adult flea droppings; it takes 8 to 34 days. **The pupa** spins a silk cocoon and becomes the hardest thing in this article to kill: it survives insecticides, desiccation and cold, and waits. Merck records pre-emerged adults sitting in cocoons for up to 30 weeks, and up to six to eight months in unfinished basements and crawl spaces. An adult emerges when it feels vibration, warmth or the carbon dioxide of something breathing.
+
+Then the adult jumps, and the machine starts again on the dog.
+
+Two environmental numbers set the season. Flea development runs between roughly **55 and 89 °F (13 and 32 °C)**, at 50 to 92% relative humidity; outside that window it stalls, and five days below 30 °F (-1 °C) kills every stage. That is why, in most of the country, fleas are less a summer problem than a **house** problem: a heated home in January sits at 65 to 75 °F (18 to 24 °C), right in the middle of the window. VCA puts it plainly - homes with carpets and central heating provide ideal conditions for year-round flea growth. Ticks are the same story from the other direction: most species are active any time the temperature is above about **40 °F (4.4 °C)**, which in Seattle, where this guide is written, includes most weeks of the year. The [winter walk guide](how-cold-is-too-cold-for-dogs.html) covers what that means for the dog outdoors; this one covers what it means for the things riding on the dog.
+
+::: photo | assets/src/flea-comb.jpg | A fine-toothed steel flea comb beside a folded white paper towel speckled with dark reddish-brown flecks | Comb the dog over a damp paper towel. Flea dirt is dried blood, so the specks bleed red into the paper - which is the difference between a dirty dog and an infested one. | Illustration: PawCare Guide
+
+**The comb test, if you are not sure.** Run a fine-toothed flea comb along the lower back, just above the tail, and flick what comes off onto a damp white paper towel. Black specks that smear red are flea droppings. Live fleas, small and fast, are obvious. If you find only one flea on a dog that scratches, the dog is likely flea-allergic rather than badly infested - and one flea is enough to trigger that.
+
+### The dosing calendar, done properly
+
+Here is the sentence that costs people money: **a monthly product protects for 30 days, and a month is not 30 days.**
+
+Twelve doses of a 30-day product cover **360 days**. A year is **365**. Five days a year go uncovered if you dose exactly 30 days apart from January to December, and the gap is unevenly distributed. Give the dose on the 1st of each month, the tidy habit most people fall into, and the interval is 31 days in January, March, May, July, August, October and December - seven doses that expire a day before the next one is due.
+
+::: figure | flea-calendar | The calendar, counted in days | What twelve monthly doses cover, and what four doses of a 12-week product leave behind. | Intervals are the actual lengths of the months between the 1st and the 1st. The 12-week figure uses the labeled 84-day interval; the 29 days left at the end of the fourth dose are the remainder of 365 - 336.
+
+None of this is a scandal. A one-day gap does not undo a month of protection, and no label promises otherwise. But the arithmetic does two useful things. It tells you that **"the same date every month" is the wrong system** - dose on a 30-day cycle, not a calendar cycle, and let the date drift by a day or two each month. And it explains why dogs on monthly products still pick up fleas in November: somewhere in the year, a dose ran late by a week, and a week is long enough for a flea to lay 280 eggs.
+
+| How the label puts it | Days one dose covers | Doses to cover 365 days | What the pack you buy usually gives you |
+| --- | --- | --- | --- |
+| Monthly chew or spot-on | 30 | 12.2 | A 6-pack is 180 days, not quite half a year |
+| Bravecto chew or topical | 84 (12 weeks) | 4.35 | 4 doses cover 336 days, 29 short |
+| Seresto collar | About 243 (8 months) | 1.5 | One collar a year leaves four months open |
+| Capstar tablet | 1 (24 hours) | 365 | Not a preventive; a rescue |
+| Frontline Plus, fleas | Up to 90 | 4.1 for fleas | Ticks are a separate 30-day claim |
+| Frontline Plus, ticks | 30 | 12.2 | One label, two durations |
+
+That last row is the detail almost nobody mentions: **the same product can have different durations for fleas and for ticks.** Frontline Plus kills adult fleas, eggs and larvae for up to three months when used monthly, but its tick claim is "at least one month," and the label recommends monthly application where tick control is needed. Read the tick line, not the headline on the box.
+
+### Two numbers that cover the whole year
+
+Two formulas cover the whole purchase, and neither needs a calculator app.
+
+> Doses per year = 365 ÷ days of protection per dose
+
+> Cost per protected month = (price per dose × doses per year) ÷ 12
+
+A $22 monthly chew needs 12.2 doses, so it costs about **$22.40 a protected month**. A $60 chew that lasts 84 days needs 4.35 a year, which is **$21.75 a month** - the same money, four trips to the cabinet instead of twelve. A $70 collar that lasts 243 days needs 1.5 a year, or **$8.75 a month**, with the catch that its duration falls when the dog swims.
+
+| Product | Price per dose (fill in) | Days per dose | Doses a year | Cost per protected month |
+| --- | --- | --- | --- | --- |
+| Monthly chew | $ | 30 | 12.2 | $ |
+| 12-week chew | $ | 84 | 4.35 | $ |
+| 8-month collar | $ | 243 | 1.5 | $ |
+| Spot-on, monthly | $ | 30 | 12.2 | $ |
+
+Copy that table into a note, put your pharmacy's price in the second column, and the comparison stops being an argument about brands. Prescription products usually cost more than over-the-counter ones - PetMD says so directly - and the column shows whether the gap is a few dollars a month or several times that.
+
+### The weight band decides the dose
+
+Every product in this article is sold in weight bands, and the bands matter more than the marketing suggests. Inside one band, the amount of drug is fixed while the dog's weight is not, so the dose per pound runs from generous at the bottom to exactly the label minimum at the top.
+
+Simparica Trio makes the pattern visible: six bands, each starting at about 1.1 mg of sarolaner per lb and ending at the 0.54 mg/lb minimum.
+
+::: figure | flea-bands | The same pill, half the dose | Sarolaner per pound of dog at the lightest and heaviest ends of each weight band. | Values calculated from the label's dosing table (3, 6, 12, 24, 48 and 72 mg tablets across bands from 2.8 to 132 lb) and its stated minimum of 0.54 mg/lb.
+
+The practical consequences are worth spelling out.
+
+**Weigh the dog, don't estimate it.** A dog you call "about 45 lb" that actually weighs 47 lb can land in a different band from a 44 lb dog on the same product - and across that line the chew is twice as strong. Bands are drawn so that a dog just under the line is not underdosed, but a guess is still a guess, and the scale at the vet's office is free.
+
+**Do not split a chew to fit.** Some chews are scored and some are not, and a half-chew is not half a dose in any reliable way. If the dog is between sizes, buy the size that matches its weight, not the one you have.
+
+**Weigh again after a diet.** A dog that loses 8 lb may drop a whole band, and continuing the old chew means paying for drug the dog no longer needs - roughly double the label dose, which is safe by design but wasteful. If you are not sure what the dog should weigh in the first place, the ribs-and-waist check in the [feeding guide](how-much-should-i-feed-my-dog.html) settles it in under a minute.
+
+| Product | Bands and chew strengths | Minimum weight |
+| --- | --- | --- |
+| NexGard | 4–10 lb → 11.3 mg · 10.1–24 → 28.3 · 24.1–60 → 68 · 60.1–121 → 136 | 4 lb (1.8 kg) |
+| NexGard Plus | 4–8 lb → 9.375 mg · 8.1–17 → 18.75 · 17.1–33 → 37.5 · 33.1–66 → 75 · 66.1–132 → 150 | 4 lb (1.8 kg) |
+| Bravecto | 4.4–9.9 lb → 112.5 mg · 9.9–22 → 250 · 22–44 → 500 · 44–88 → 1,000 · 88–123 → 1,400 | 4.4 lb (2 kg) |
+| Simparica Trio | 2.8–5.5 lb → 3 mg · 5.6–11 → 6 · 11.1–22 → 12 · 22.1–44 → 24 · 44.1–88 → 48 · 88.1–132 → 72 | 2.8 lb (1.3 kg) |
+
+Above the top band, all four labels say the same thing: give the appropriate combination of chews. A 140 lb (64 kg) dog gets two, not one large one.
+
+### Which product, for which dog
+
+There is no single best flea and tick product, and any article that names one is selling something. What there is, is a best fit for a particular dog in a particular house. The table below is built from the approved labels, not from marketing pages, and every row is a product currently sold in the United States.
+
+| Product | Form | Active ingredients | Fleas | Ticks | Also covers | How often | Minimum age and weight |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| NexGard | Beef chew | Afoxolaner | Yes, kills before egg-laying | Yes - four species, including black-legged | - | Monthly | 8 weeks, 4 lb |
+| NexGard Plus | Beef chew | Afoxolaner, moxidectin, pyrantel | Yes | Yes - six species | Heartworm, roundworm, hookworm | Monthly | 8 weeks, 4 lb |
+| Bravecto | Chew or topical | Fluralaner | Yes | Yes, 12 weeks; lone star 8 weeks | - | Every 12 weeks | 6 months, 4.4 lb |
+| Simparica Trio | Chew | Sarolaner, moxidectin, pyrantel | Yes | Yes - six species | Heartworm, roundworm, hookworm, tapeworm prevention | Monthly | 8 weeks, 2.8 lb |
+| Credelio | Chew | Lotilaner | Yes | Yes | - | Monthly | 8 weeks, 4.4 lb |
+| Frontline Plus | Spot-on | Fipronil, (S)-methoprene | Yes, plus eggs and larvae | Yes - four species | Lice | Monthly | 8 weeks, 5 lb |
+| Seresto | Collar | Imidacloprid, flumethrin | Yes, repels and kills | Yes - repels and kills | Lice | 8 months | 7 weeks, no minimum weight |
+| K9 Advantix II | Spot-on | Imidacloprid, permethrin, pyriproxyfen | Yes | Yes | Mosquitoes, flies, lice | Monthly | 7 weeks, 4 lb - **never on cats** |
+| Capstar | Tablet | Nitenpyram | Adults only, in 30 minutes | No | - | As needed, up to daily | 4 weeks, 2 lb |
+
+Two things in that table do most of the work.
+
+**Oral versus topical is a lifestyle question.** A chew kills fleas only after they bite, which sounds worse than contact kill until you remember that a flea on a treated dog dies within hours, before it lays eggs. What a chew buys you is indifference to water: no bath rule, no swimming rule, no greasy patch on the bedding. What a spot-on or collar buys you is contact kill and, for the flumethrin collar, actual repellency - the tick does not have to bite to die, which is one reason collar users sometimes find ticks walking on the dog rather than attached.
+
+**The "also covers" column is where the money hides.** NexGard, Bravecto, Credelio, Frontline Plus and Seresto cover fleas and ticks - and lice, in two cases - and nothing else. NexGard Plus and Simparica Trio are complete enough to replace a separate heartworm preventive, and Simparica Trio adds tapeworm prevention by killing the fleas that carry it. If your dog is already on a heartworm preventive, stacking a combination product on top of it repeats a heartworm drug for no benefit - which is a conversation for your vet, not a reason to skip the flea product.
+
+::: photo | assets/src/flea-spoton.jpg | A person parts the fur between a dog's shoulder blades and presses a small clear applicator against the skin | The spot-on goes on skin, not on fur: part the coat until you can see it, and place the tip there. A tube squeezed onto the top of the coat protects the coat. | Illustration: PawCare Guide
+
+**The collar footnote.** Seresto's eight months assumes the dog is bathed no more than once a month. The label is specific about what happens otherwise: for dogs that swim once a month or more, flea control falls to **5 months** and tick control to **7**. A water-loving Labrador with a collar has a shorter window than the box says.
+
+**What "starts working" means, by form.** Capstar kills adult fleas within 30 minutes and reaches over 90% in about four hours, then stops after 24 hours - it is a rescue, not a plan. Bravecto starts killing fleas within two hours of the chew and holds at least 93% against black-legged, American dog and brown dog ticks at 48 hours for the full 12 weeks. Fipronil spot-ons like Frontline Plus kill fleas within a day and ticks within about two days, once the product has spread through the coat's oils. The pattern across the whole market: orals act fastest, topicals and collars take longer to reach full strength but add repellency, and no oral product kills a flea that has not bitten yet.
+
+### The cat in the house
+
+If a cat shares your home, this section matters more than any other one here.
+
+Permethrin is a pyrethroid insecticide, and it is the active ingredient in the concentrated dog spot-ons sold in grocery stores under a dozen brand names. In dogs it has a wide margin of safety. In cats it does not: cats metabolize pyrethroids slowly, and a dose that is routine on a 45 lb dog is a neurological emergency on a 10 lb cat.
+
+::: figure | flea-cat-dose | The arithmetic of a mistaken tube | Milligrams of permethrin, on one scale: the dose that has caused life-threatening signs in a cat, and the contents of one large-dog tube. | The 450 mg figure is 100 mg/kg - the dermal dose reported to cause life-threatening effects - applied to a 4.5 kg cat, as summarized in Sutton et al. The tube figure is 2.5 mL of a 44% solution, the strength on the K9 Advantix II large-dog label.
+
+The clinical picture is not subtle. In a series of 286 cats exposed to permethrin spot-ons, **96.9% developed signs**, 43.7% had convulsions, 35.3% twitched, 33.6% had tremors, and **10.5% died**. Convulsions lasted about 39 hours on average; full recovery took two to three days when it came. The ASPCA's poison center calls permethrin the most common toxic cause of tremors in cats, and notes the second route of exposure: a cat that grooms a just-treated dog, or sleeps in the same spot, can be poisoned without anyone squeezing a tube onto it. The K9 Advantix II label says it in capitals - **do not use on cats, may be fatal** - and tells owners to keep cats away from treated dogs for **24 hours**.
+
+What to do instead, if there is a cat:
+
+- **Use a product labeled for cats on the cat.** The same active ingredients that are safe for a cat - fipronil, imidacloprid, selamectin, fluralaner in cat formulations - exist as cat products. A dog product is not a cat product at a smaller volume.
+- **Choose a dog product with no permethrin.** None of the isoxazoline chews in the table above contain it, and neither does Frontline Plus. Check the active ingredients panel, not the front of the box.
+- **Keep the cat off the wet spot for a day.** If a permethrin product has to be used on a dog in a cat household, the label's 24-hour separation is a minimum, not a suggestion.
+- **If a cat is exposed, treat it as an emergency.** Bathe it in mild dish soap if you can do so safely - the product is on the coat - and call a vet or a poison line immediately. Do not wait for signs, which can take anywhere from hours to three days to appear.
+
+### The tick that is already on the dog
+
+Flea prevention is a numbers game. Tick prevention is a clock.
+
+Ticks pass on disease slowly, over a meal that lasts for hours, and that delay is the whole argument for a daily check. The CDC's current guidance is that in most cases a tick must be attached for **more than 24 hours** before Lyme bacteria can be transmitted; the FDA puts the usual figure at **36 to 48 hours** and notes that removing a tick within 24 hours greatly reduces the risk. Anaplasma moves faster - the AKC's chief veterinary officer cites about 12 hours. A tick that has been on the dog since yesterday morning is a different problem from one that arrived an hour ago.
+
+::: photo | assets/src/flea-tick.jpg | A single unfed brown tick beside fine-tipped steel tweezers on a white saucer, with the edge of a metal ruler at the left | Size is the point of the ruler: an unfed adult is a sesame seed, a nymph is a poppy seed, and the small ones are the ones people miss. | Illustration: PawCare Guide
+
+**Where to look, in order.** Between the toes and on the pads, under the front legs and in the armpits, along the lips and around the eyes, inside and behind the ears, under the collar, near the anus and under the tail. Part the fur with your fingers and feel for a bump; a tick feels like a small scab that was not there yesterday.
+
+**How to remove it.** Fine-tipped tweezers, as close to the skin as you can get, straight up with steady pressure. No twisting, no jerking, no nail polish, no petroleum jelly, no lit match - the CDC names the last three as things that do not work. Clean the bite and your hands with rubbing alcohol or soap and water. Keep the tick in a sealed bag or a jar of alcohol if you want it identified later; otherwise flush it. If the mouthparts stay in the skin, leave them alone - they work their way out in a few days, and digging for them does more damage than the fragment.
+
+**Then watch for 30 days.** Fever, lethargy, shifting lameness, swollen joints, bruising or nosebleeds, or just a dog that is not itself, one to three weeks after a bite: that is a vet visit and a tick-panel blood test, not a wait-and-see. Tick-borne disease in dogs is treatable and much easier early.
+
+**What a tick product actually promises.** Not that no tick will ever attach. The labels measure the percentage of ticks killed at 48 hours after infestation - 93% and up for Bravecto against the three main species - and collars add repellency that kills or turns ticks away within about six hours once the collar is fully active. Finding a tick attached and alive on a treated dog is not proof of failure; finding several, repeatedly, on a dog that is dosed on schedule is worth a conversation with the vet about the product and the local tick pressure.
+
+### The week you find fleas
+
+An adult flea on the dog means eggs in the house, and the eggs are the part that keeps the problem going. This is the sequence that clears it, in the order that matters.
+
+::: photo | assets/src/flea-laundry.jpg | Hands loading a folded cream cotton dog bed cover into a front-loading washing machine, with white towels stacked on a pale oak counter | Bedding on the hottest cycle the fabric will take, then a hot dryer. Larvae and pupae do not survive above 95 °F (35 °C), so heat is doing the work, not the detergent. | Illustration: PawCare Guide
+
+**Day 0.** Treat **every** dog and cat in the house on the same day, each with a product labeled for its species. Comb the infested dog over a paper towel and note roughly what comes off. Strip the bedding and wash it hot. Vacuum the whole house - carpets, sofa seams, under the furniture, along baseboards - and empty the canister into a bag that goes straight into an outdoor bin.
+
+**Days 1 to 7.** Vacuum daily. The vibration pulls pre-emerged adults out of their cocoons, which is exactly what you want while the dog is protected: every flea that hatches and jumps onto a treated dog dies within hours, usually before it lays. Keep counting with the comb; the numbers should fall, then bump again.
+
+**Weeks 2 to 6.** Expect a second wave. VCA is explicit that seeing fleas after treatment does not mean the product failed - fleas continue to emerge for weeks to months, and the fix is continuity rather than a new product. This is also the window when people give up and buy a fogger. A fogger has its place in a heavy infestation, but the room has to be empty of pets and people for 12 to 24 hours, and it does nothing about the cocoons that will open next month.
+
+**Months 1 to 6.** Keep every pet on prevention for **three to six months after the last flea is seen**, which is how long the remaining life stages can take to work through. Treat the yard only where it makes sense - shaded, damp spots, under decks, the dog's favorite digging corner - and discourage the raccoons and opossums that seed it.
+
+**What not to do.** Do not split one dog's dose between two dogs, do not use a dog product on the cat, do not rely on a flea shampoo (it kills what is on the dog for a few hours and nothing else), and do not stop everything once the itching stops.
+
+### When the product is not the problem
+
+Three things account for most "the medicine stopped working" stories, and none of them is resistance.
+
+**A missed or late dose.** A week late is a week of eggs. The calendar section exists for this reason.
+
+**An untreated animal.** One cat, one visiting dog, one foster kitten: fleas complete their cycle on the untreated pet and return to the treated one. Every animal in the house, same day.
+
+**A bath, a swim, or a counterfeit.** Some spot-ons lose strength with frequent bathing; check the label's water rule before a lake weekend. And VCA warns about counterfeit or improperly imported products that do not meet U.S. standards - the box that arrived from an unfamiliar seller at half price is a real risk category, not a bargain.
+
+Genuine resistance is the story people expect and the one the evidence supports least. VCA's current position is that fleas developed resistance to older organophosphates, pyrethroids and carbamates, but that there is no evidence of resistance to modern products, particularly the monthly ones that pair an adulticide with an insect growth regulator. If a modern product is failing in your house, look at the schedule and the other pets before the parasite.
+
+### When it is an emergency
+
+**After a product.** Drooling, vomiting, wobbliness, muscle tremors, a seizure, swelling or hair loss at the application site, or a dog that is suddenly dull: bathe off a topical with mild dish soap if the label allows it, and call your vet or a poison line. The ASPCA Animal Poison Control Center is at (888) 426-4435 and the Pet Poison Helpline at (855) 764-7661; both may charge a consultation fee. Bring the package.
+
+**The isoxazoline caution.** The chews in this article - afoxolaner, fluralaner, sarolaner, lotilaner - belong to one drug class, and the FDA has asked manufacturers to flag the potential for **muscle tremors, ataxia and seizures** on their labels since 2018. Most dogs never have a reaction, and the FDA still considers the class safe and effective; the specific caution is for dogs with a history of seizures or neurological disease, who should be started on one of these only with a vet's agreement. Trembling after a dose is the one symptom that should never be waited out - the [shaking guide](why-is-my-dog-shaking.html) separates the harmless reasons from the ones that need a clinic.
+
+**Flea allergy is a medical condition, not an infestation.** A dog that chews its lower back raw and loses hair above the tail can be reacting to a single flea bite. That dog needs strict, uninterrupted prevention plus a vet's plan for the skin - no amount of extra shampoo substitutes.
+
+### Puppies, small pets and the rest of the house
+
+Minimum ages and weights are on the labels for a reason, and they differ by product: 7 weeks for a collar and for K9 Advantix II, 8 weeks for most chews, 6 months for Bravecto. A puppy under the minimum is not a smaller dose; it is a different decision, made with a vet.
+
+At the other end, the isoxazoline chews have not been evaluated in breeding, pregnant or lactating dogs, and the same is true of several topicals. That is a conversation, not a prohibition.
+
+And a caution that gets missed: **"pet" is not one category.** Products labeled for dogs are not interchangeable with cats, and the same goes for rabbits, ferrets, guinea pigs and birds, who can be far more sensitive than either. Permethrin is the obvious example, but not the only one - imidacloprid and fipronil products carry species-specific labels too. Read the species line before the weight line.
+
+::: card | The cabinet card
+Print this and tape it inside the cabinet where the boxes live.
+
+- **Days, not dates**: dose every 30 days (or every 84 for a 12-week chew). A year needs 12.2 monthly doses, 4.35 quarterly ones, 1.5 collars.
+- **Weigh the dog** at every vet visit and buy the band that matches. Never split a chew.
+- **Every pet, same day**: dogs on dog products, cats on cat products, no exceptions and no sharing.
+- **No permethrin near a cat.** Check the active ingredients, not the front of the box.
+- **Tick check** after every walk in grass or woods: toes, ears, armpits, under the collar.
+- **A tick that was attached** means 30 days of watching for fever and lameness.
+- **An adverse reaction** is a phone call now, not tomorrow.
+:::
+
+### Frequently asked questions
+
+### Do dogs really need flea and tick prevention in winter?
+
+In most of the United States, yes - and indoors especially. Flea development needs 55 to 89 °F (13 to 32 °C) and 50 to 92% humidity, which describes a heated house in January better than it describes a lawn in July; VCA notes that carpets and central heating support year-round flea growth. Ticks are active above roughly 40 °F (4.4 °C), and a mild winter brings them out earlier. The exceptions are genuine: a dog in a cold, dry climate with no indoor flea history and no travel may reasonably run a shorter season, decided with a vet.
+
+### How often should I give flea and tick medicine?
+
+Every 30 days for a monthly product, every 84 days for Bravecto, and every 8 months for a Seresto collar - counted from the last dose, not from a date on the calendar. Twelve monthly doses cover 360 days of a 365-day year, and dosing on the 1st of each month leaves seven intervals of 31 days. Set a repeating reminder for 30 days after the last dose and let the date drift.
+
+### Can I use dog flea medicine on my cat?
+
+No. Permethrin spot-ons labeled for dogs can be fatal to cats: in a series of 286 exposures, 96.9% of cats developed signs, 43.7% had convulsions and 10.5% died. Cats also absorb it by grooming a treated dog or sharing its bed, which is why the labels tell you to keep cats away for 24 hours. Use a cat-labeled product on the cat.
+
+### My dog still has fleas after treatment. Is the product failing?
+
+Usually not. Most products kill the flea after it bites, so a live flea on a treated dog can be hours from death, and newly emerged adults keep appearing from cocoons for weeks to months. Check three things first: was the last dose on time, is every other pet treated, and has the dog been bathed or swum since. If all three are fine and the numbers are not falling after six weeks, talk to your vet about the product and local resistance.
+
+### Do flea pills or spot-ons work faster?
+
+Orals work faster. Capstar kills adult fleas within 30 minutes, and the isoxazoline chews start killing within a few hours of the dose. Topicals and collars take longer to reach full strength, and collars need about 48 hours before new ticks are repelled or killed, but they add contact kill and, for flumethrin, repellency. Fastest is not the same as best: a chew that kills in four hours still protects for a month.
+
+### How long does a tick have to be attached to transmit Lyme disease?
+
+More than 24 hours in most cases, according to the CDC, with the FDA putting the usual window at 36 to 48 hours. Anaplasma can move in about 12 hours. That is the argument for a daily check and prompt removal rather than a wait for symptoms - and for keeping the tick, because identification helps if the dog gets sick.
+
+### Is a flea collar enough on its own?
+
+It can be, for a dog that is bathed no more than once a month and lives in a house without a heavy flea history. The 8-month duration assumes that; the label drops flea control to 5 months and tick control to 7 for dogs that swim or are bathed more often. A collar is also the only common form that repels ticks rather than waiting for them to bite, which some owners value more than the price difference.
+
+### What if my dog vomits right after the chew?
+
+It depends on the product and the timing. NexGard says to redose with another full chew if vomiting happens within two hours of the dose, and Credelio says the same for vomiting within the hour; Bravecto is given with food, and its label says nothing about redosing, so ask the vet rather than repeating it on a guess. For a dog that reliably spits out chews, a topical is not a defeat.
+
+### FAQ
+Q: Do dogs really need flea and tick prevention in winter?
+A: In most of the United States, yes – and indoors especially. Flea development needs 55 to 89 °F (13 to 32 °C) and 50 to 92% humidity, which describes a heated house in January better than it describes a lawn in July; VCA notes that carpets and central heating support year-round flea growth. Ticks are active above roughly 40 °F (4.4 °C), and a mild winter brings them out earlier. The exceptions are genuine: a dog in a cold, dry climate with no indoor flea history and no travel may reasonably run a shorter season, decided with a vet.
+
+Q: How often should I give flea and tick medicine?
+A: Every 30 days for a monthly product, every 84 days for Bravecto, and every 8 months for a Seresto collar – counted from the last dose, not from a date on the calendar. Twelve monthly doses cover 360 days of a 365-day year, and dosing on the 1st of each month leaves seven intervals of 31 days. Set a repeating reminder for 30 days after the last dose and let the date drift.
+
+Q: Can I use dog flea medicine on my cat?
+A: No. Permethrin spot-ons labeled for dogs can be fatal to cats: in a series of 286 exposures, 96.9% of cats developed signs, 43.7% had convulsions and 10.5% died. Cats also absorb it by grooming a treated dog or sharing its bed, which is why the labels tell you to keep cats away for 24 hours. Use a cat-labeled product on the cat.
+
+Q: My dog still has fleas after treatment. Is the product failing?
+A: Usually not. Most products kill the flea after it bites, so a live flea on a treated dog can be hours from death, and newly emerged adults keep appearing from cocoons for weeks to months. Check three things first: was the last dose on time, is every other pet treated, and has the dog been bathed or swum since. If all three are fine and the numbers are not falling after six weeks, talk to your vet about the product and local resistance.
+
+Q: Do flea pills or spot-ons work faster?
+A: Orals work faster. Capstar kills adult fleas within 30 minutes, and the isoxazoline chews start killing within a few hours of the dose. Topicals and collars take longer to reach full strength, and collars need about 48 hours before new ticks are repelled or killed, but they add contact kill and, for flumethrin, repellency. Fastest is not the same as best: a chew that kills in four hours still protects for a month.
+
+Q: How long does a tick have to be attached to transmit Lyme disease?
+A: More than 24 hours in most cases, according to the CDC, with the FDA putting the usual window at 36 to 48 hours. Anaplasma can move in about 12 hours. That is the argument for a daily check and prompt removal rather than a wait for symptoms – and for keeping the tick, because identification helps if the dog gets sick.
+
+Q: Is a flea collar enough on its own?
+A: It can be, for a dog that is bathed no more than once a month and lives in a house without a heavy flea history. The 8-month duration assumes that; the label drops flea control to 5 months and tick control to 7 for dogs that swim or are bathed more often. A collar is also the only common form that repels ticks rather than waiting for them to bite, which some owners value more than the price difference.
+
+Q: What if my dog vomits right after the chew?
+A: It depends on the product and the timing. NexGard says to redose with another full chew if vomiting happens within two hours of the dose, and Credelio says the same for vomiting within the hour; Bravecto is given with food, and its label says nothing about redosing, so ask the vet rather than repeating it on a guess. For a dog that reliably spits out chews, a topical is not a defeat.
+
+Sources:
+- Centers for Disease Control and Prevention, "How Lyme Disease Spreads", updated September 2024 - https://www.cdc.gov/lyme/causes/index.html
+- CDC, "Tick Bite: What to Do", November 2021 (PDF) - https://www.cdc.gov/ticks/pdfs/FS_TickBite-508.pdf
+- U.S. Food and Drug Administration, "Ticks and Lyme Disease: Symptoms, Treatment, and Prevention", July 2024 - https://www.fda.gov/consumers/consumer-updates/ticks-and-lyme-disease-symptoms-treatment-and-prevention
+- VCA Animal Hospitals, "Flea Control in Dogs" - https://vcahospitals.com/know-your-pet/flea-control-in-dogs
+- Cornell University College of Veterinary Medicine, "Fleas" - https://www.vet.cornell.edu/departments-centers-and-institutes/riney-canine-health-center/canine-health-topics/fleas
+- Merck Veterinary Manual, "Fleas in Dogs and Cats", reviewed April 2026 - https://www.merckvetmanual.com/integumentary-system/fleas-and-flea-allergy-dermatitis/fleas-in-dogs-and-cats
+- Silverman J, Rust MK, Reierson DA, "Influence of Temperature and Humidity on Survival and Development of the Cat Flea", Journal of Medical Entomology 18:78-83, 1981 - https://doi.org/10.1093/jmedent/18.1.78
+- Rust MK, "Feline Flea and Tick Control", technical monograph, Hartz (life-cycle and temperature-humidity figure) - http://www.hartz.com/wp-content/uploads/2017/04/Hartz_Feline_Monograph.pdf
+- DailyMed, "BRAVECTO (fluralaner) chewable tablet for dogs", label updated November 2026 - https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1fcbf232-cfd4-481e-ba9b-6251b7b468d7
+- DailyMed, "NexGard (afoxolaner) chewables" - https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a668d223-47a3-46b7-b642-f2de0dca6ab5
+- DailyMed, "NexGard Plus (afoxolaner, moxidectin, pyrantel) chewable tablets", updated April 2026 - https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1eb7bc46-cac9-47d2-bbdc-6801690dfbc4
+- DailyMed, "Simparica Trio (sarolaner, moxidectin, pyrantel) chewable tablets", updated May 2025 - https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0f83bcf4-7e89-479f-a980-4cb40456ee78
+- DailyMed, "Capstar (nitenpyram) tablets" - https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=76f4edc6-a841-4f93-abf1-db72251d1282&type=display
+- U.S. EPA, "Seresto Large Dog and Seresto Small Dog" label, EPA Reg. No. 11556-155, amended July 2023 (PDF) - https://www3.epa.gov/pesticides/chem_search/ppls/011556-00155-20230713.pdf
+- U.S. EPA, "Frontline Plus for Dogs" label, EPA Reg. No. 65331-5 - https://www3.epa.gov/pesticides/chem_search/ppls/065331-00005-20160511.pdf
+- U.S. EPA, "K9 Advantix II Large Dog" label, EPA Reg. No. 11556-143, February 2022 (PDF) - https://www3.epa.gov/pesticides/chem_search/ppls/011556-00143-20220214.pdf
+- FDA Center for Veterinary Medicine, "Fact Sheet for Pet Owners and Veterinarians about Potential Adverse Events Associated with Isoxazoline Flea and Tick Products" - https://www.fda.gov/animal-veterinary/animal-health-literacy/fact-sheet-pet-owners-and-veterinarians-about-potential-adverse-events-associated-isoxazoline-flea
+- Sutton NM, Bates N, Campbell A, "Clinical effects and outcome of feline permethrin spot-on poisonings reported to the Veterinary Poisons Information Service", Journal of Feline Medicine and Surgery 9:335-339, 2007 - https://pmc.ncbi.nlm.nih.gov/articles/PMC10822630/
+- ASPCA Animal Poison Control Center, "Permethrin spot-on toxicoses in cats", Veterinary Emergency and Critical Care 10:103-106, 2000 (PDF) - https://www.aspcapro.org/sites/default/files/d-veccs_april00_0.pdf
+- American Kennel Club, "Keep Your Dog Safe From Fleas and Ticks With 11 Prevention Tips" - https://www.akc.org/expert-advice/health/flea-and-tick-prevention-tips/
+- PetMD, "The Complete Guide to Flea and Tick Prevention and Treatment for Dogs", reviewed by Lauren Jones, VMD - https://www.petmd.com/dog/general-health/flea-and-tick-prevention-and-treatment-dogs
+- PetMD, "Credelio and Credelio Quattro for Dogs", reviewed by Molly Price, DVM - https://www.petmd.com/pet-medication/credelio-for-dogs
+
+---
+
+## How Much Should I Feed My Dog? A Calorie Chart by Weight
+
+URL: https://eomblog.com/posts/how-much-should-i-feed-my-dog.html
+Published: 2026-12-14  |  Last reviewed: 2026-12-14  |  Category: Nutrition
+Summary: A 22 lb (10 kg) dog needs about 470–630 calories a day. The chart by weight, the label math, and the waist check that decides the real portion.
+
+### Key points
+- A healthy adult dog in good body condition needs roughly 470–630 calories a day for every 22 lb (10 kg) of body weight. That is about 1.3–1.8 cups of a 360 kcal/cup kibble, split into two meals.
+- The feeding chart on the bag is a starting point written for active, intact dogs, and it is often 20–30% too generous for a spayed dog that sleeps on the couch. Weigh the food in grams instead of scooping it, and let the body condition score decide whether the amount is right.
+- Check three places every couple of weeks: the ribs under a thin layer of fat, the waist seen from above, and the belly tuck from the side. A score of 4 or 5 out of 9 is the goal; each point above 5 is roughly 10–15% of body weight.
+
+The scoop that comes with the bag is not a measuring device. It is a suggestion, and a generous one, sized around the kind of dog that competes in field trials rather than the one asleep on the sofa. That dog does not exist in most houses. What lives in most houses is a neutered adult who gets two walks and a nap, and who will eat whatever the scoop holds, every time, with an enthusiasm that makes the amount feel like care.
+
+So the weight arrives slowly. A dog does not gain four pounds in a week; it gains them across a winter of a little extra at each meal, and the collar gets let out a notch somewhere in February with no obvious cause. The reverse happens too, especially in puppies and older dogs, and it is easier to miss because a thin dog still runs.
+
+This is the part of feeding that is actually measurable. Below are the calorie numbers by body weight, the arithmetic for one particular dog, the reason the bag disagrees with both, and the one check at home that settles the argument. There is a card at the end to print and stick inside the cabinet where the food lives.
+
+### How many calories a dog needs
+
+In the United States the unit is the kilocalorie, written kcal on a pet food label and spoken as "calorie" by everyone who feeds a dog. A 22 lb (10 kg) dog at a healthy weight needs somewhere between **470 and 630 kcal a day**, depending on how it lives. That is the whole answer, and the rest of this section is why the range is that wide and which end your dog belongs on.
+
+| Weight | Calories a day | Cups at 360 kcal/cup | Treats, at 10% |
+| --- | --- | --- | --- |
+| 11 lb (5 kg) | 280–370 kcal | 0.8–1.0 cups | 28–37 kcal |
+| 22 lb (10 kg) | 470–630 kcal | 1.3–1.8 cups | 47–63 kcal |
+| 44 lb (20 kg) | 790–1,060 kcal | 2.2–2.9 cups | 79–106 kcal |
+| 66 lb (30 kg) | 1,080–1,440 kcal | 3.0–4.0 cups | 108–144 kcal |
+| 88 lb (40 kg) | 1,340–1,780 kcal | 3.7–4.9 cups | 134–178 kcal |
+
+Two published methods sit behind those columns, and it is worth knowing both because they explain why every chart online disagrees with every other one.
+
+The **low end** comes from the World Small Animal Veterinary Association's table of calorie ranges for an average healthy adult dog in ideal body condition: 470–590 kcal for a 10 kg dog, 790–993 for a 20 kg dog. Those numbers are calculated for a dog that is neither working nor sedentary, and they are the closest thing to a consensus starting point in veterinary practice.
+
+The **high end** comes from the resting energy requirement (RER) multiplied by 1.6, the factor Merck and the AAHA guidelines give for a neutered adult. The same 10 kg dog comes out at 630 kcal. For an intact adult the factor is 1.8, which lands at 709.
+
+Both are defensible. They can differ by about a third for the same dog, which is the honest size of the uncertainty in the question. Rather than pick a winner, treat the gap as the range you are working inside, and use the waist to decide where in it your dog sits. A dog that holds 4 or 5 out of 9 on the body condition scale at 500 kcal is a 500 kcal dog, whatever a table says.
+
+::: figure | food-weights | Four dogs, four daily ranges | The calories a day by body weight, in kilocalories, and in cups of a food with 360 kcal per cup. | Ranges combine the WSAVA table for an average healthy adult with the 1.6 × RER figure for a neutered adult. Cups assume 360 kcal per cup, a common density for adult chicken-and-rice kibble; check the bag, because 300 and 450 kcal per cup both exist.
+
+### The arithmetic, for one dog
+
+Charts are for reading; the formula is for your dog. It has two steps and needs a calculator once.
+
+**Step one, the resting energy requirement.** This is what the body burns doing nothing at all:
+
+> RER = 70 × (body weight in kg)^0.75
+
+For a 22 lb (10 kg) dog: 10^0.75 (ten raised to the three-quarter power) is 5.62, so 70 × 5.62 = **394 kcal a day**. There is a shortcut, 30 × kg + 70, which gives 370 for this dog; Merck limits it to dogs between 4.4 and 99 lb (2 and 45 kg) because it overestimates for very large dogs and underestimates for toy breeds.
+
+**Step two, the life-stage factor.** Multiply the RER by the number that describes the dog in front of you:
+
+| The dog | Multiply RER by | At 22 lb (10 kg) |
+| --- | --- | --- |
+| Puppy under 4 months | 3.0 | 1,180 kcal |
+| Puppy over 4 months | 2.0 | 790 kcal |
+| Intact adult | 1.8 | 710 kcal |
+| Neutered adult | 1.6 | 630 kcal |
+| Inactive, or prone to weight gain | 1.4 | 550 kcal |
+| Losing weight | 1.0, at the target weight | 360–390 kcal |
+| Working dog, light to moderate | 1.6–5.0 | 630–1,970 kcal |
+| Pregnant, final three weeks | 3.0 | 1,180 kcal |
+
+For the 22 lb neutered dog, 394 × 1.6 = **630 kcal a day**. Divide by the calories in a cup of its food and the portion falls out: at 360 kcal/cup that is 1.75 cups, or about 1¾ cups, in two bowls.
+
+Now the part most charts leave out. Merck's own chapter says any given dog may need as much as **30% more or less** than the calculation for its weight, and the Pet Nutrition Alliance puts individual variation at up to **50%**. Two Labradors of the same weight, fed the same food, can differ by a cup a day and both be right. The formula is a starting point with a decent aim; the dog is the experiment.
+
+::: photo | assets/src/food-scale.jpg | Two hands tip dry kibble from a stainless measuring cup onto a small digital kitchen scale on a pale oak counter, a linen notebook and pencil beside it. | A day's food weighed once, in grams, removes the largest error in home feeding before the dog ever reaches the bowl. | Illustration: PawCare Guide
+
+### Why the bag says more than your dog needs
+
+The feeding chart on the back of the bag is not a lie. It is an answer to a different question.
+
+Those charts are written for **active adult dogs**, and in practice the reference animal is intact. Spaying or neutering lowers energy needs by roughly **20–30%**, which means a neutered dog eating the middle of the bag's range can be a quarter over its requirement before anyone adds a biscuit. The weight bands are also wide: a single row covering 3–12 lb (1.4–5.4 kg) asks a 4 lb Chihuahua and an 11 lb terrier to share a portion. And the scoop that comes in the bag is a size of its own, usually filled heaped, so it rarely matches the cup the chart had in mind.
+
+Then there is the cup itself. A cup is a volume, and kibble is a shape that does not pack the same way twice. In a 2019 study at the University of Guelph, 100 dog owners were asked to measure ¼, ½ and 1 cup of the same dry food with a dry-food cup, a liquid measuring cup or a commercial scoop. Their portions were off by as much as **48% under to 152% over** the correct weight, and accuracy got worse at small volumes, which is exactly the size of portion a small dog gets. An earlier study, using the cups that come in the bag, found portions up to 80% over the intended weight.
+
+Ten percent over, every day, for a year, is several pounds. The study's own recommendation was blunt: weigh the food. A $15 kitchen scale, the same one used for flour, closes the gap in about four seconds a day.
+
+| How you measure | What it costs you |
+| --- | --- |
+| The scoop in the bag, heaped | Usually 10–30% over, and it varies by who fills it |
+| A dry-food measuring cup, leveled | Closer, still 5–15% off at small volumes |
+| Any cup, dipped from a bin | The widest spread of all, because the packing changes |
+| A kitchen scale, in grams | The weight on the label, to the gram |
+
+A cup of most adult kibble weighs **3.5 to 4.5 oz (100 to 130 g)**. Weigh one cup once, write the number on the lid, and from then on the daily portion is a gram figure that does not change with who is feeding the dog.
+
+::: figure | food-steps | Four steps, once | Read the label, weigh a day's food, split it into meals, recheck in two weeks. | The only step that needs to happen more than once is the last one. A dog's requirement drops with age and rises with cold weather and work, so the number that was right in spring can be 10% off by winter.
+
+### The check that outranks the calculator
+
+Body condition scoring is the veterinary answer to "what should this dog weigh", and it exists because weight alone does not say much. A tall 60 lb dog can be thin while a short, heavy-boned 60 lb dog is carrying extra weight. What the score measures is fat cover, by eye and by hand, on a nine-point scale where **4 and 5 are ideal** for dogs.
+
+You can do it in under a minute, with your hands and a mirror:
+
+1. **Run flat fingers along both sides of the chest.** You should find the ribs under a thin layer of fat, the way you find the bones on the back of your own hand. Not visible, not buried.
+2. **Look down at the dog from above,** standing square. There should be a waist, an inward curve behind the rib cage. A straight line from rib to hip is the first sign of extra weight.
+3. **Look from the side.** The belly should tuck up from the end of the rib cage toward the hind legs, not run level or sag.
+4. **Feel the base of the tail and the loin.** Soft pads there are fat, not fur.
+
+::: figure | food-bcs | The nine-point score, in one strip | Where the ribs, waist, and tuck put a dog on the scale veterinarians use. | Descriptions follow the AAHA 2021 body condition score resource. The score is a range, not a diagnosis: a dog with heavy bone or a thick coat can sit one point off what the ribs suggest, which is why the hands matter as much as the eye.
+
+The arithmetic that makes this useful: **each point above 5 is roughly 10–15% of body weight**. A dog at 7 is carrying 20–30% more than its ideal. So a 55 lb (25 kg) dog at 7 has an ideal weight near **42–46 lb (19–21 kg)**, and that is the weight to calculate calories for, not the current one. For a dog at 8 or 9, the road is longer and worth doing with a vet.
+
+This is not a cosmetic question. In the Association for Pet Obesity Prevention's 2022 survey, **59% of dogs** examined by veterinary professionals in the United States were overweight or had obesity, and more than a third of the owners of those dogs had described them as normal, ideal or thin. The gap between what we see and what is there is the whole problem, and it is why the check is done with hands in a published protocol rather than by glance.
+
+::: photo | assets/src/food-ribs.jpg | A hand rests flat against the side of a medium brown short-haired dog, fingers feeling for the ribs behind the front leg. | Fingers, not eyes. Ribs you can find without pressing are ribs at a healthy cover; ribs you can see across the room are a dog to weigh, not a dog to praise. | Illustration: PawCare Guide
+
+::: photo | assets/src/food-waist.jpg | A slim gray-brown short-haired dog stands squarely on a pale oak floor, photographed from directly above, with a clear waist behind the rib cage. | From above, the outline should narrow behind the ribs and widen again at the hips. This dog has a waist; a dog with none has a straight back from shoulder to tail. | Illustration: PawCare Guide
+
+### From calories to cups
+
+Every bag states its energy density somewhere, and finding it is the one label skill worth learning.
+
+Look for a line that reads **"3,600 kcal/kg"** or **"360 kcal/cup"** or, on older labels, **"metabolizable energy (ME) 3,600 kcal/kg"**. The guaranteed analysis above it, with protein and fat percentages, does not tell you the calories and cannot be used to work them out.
+
+If the label gives kcal per kilogram, convert with the weight of a cup:
+
+> kcal per cup = (kcal per kg × grams per cup) ÷ 1,000
+
+A food at 3,800 kcal/kg, with a cup that weighs 110 g, is (3,800 × 110) ÷ 1,000 = **418 kcal per cup**. A 22 lb dog at 630 kcal then gets 1.5 cups a day, not the 1.75 the earlier example assumed. Same dog, different food, different scoop.
+
+| Food | Energy, typically | What it means for a 22 lb (10 kg) dog |
+| --- | --- | --- |
+| Dry kibble | 300–450 kcal/cup | 1.1–2.1 cups a day; the bag's number decides |
+| Canned food | 70–90 kcal per 3 oz (85 g) can | 5–9 cans if fed alone, which is why most people mix |
+| Fresh-cooked diets | 35–50 kcal per oz (28 g) | 9–18 oz a day, weighed, not scooped |
+| Training treats | 2–5 kcal each | 10–30 a day inside the treat budget |
+| Dental chews | 50–120 kcal each | One chew can be a meal's worth of calories |
+
+**How many meals.** Two a day suits most adult dogs: it spreads the load, keeps hunger quieter, and gives an owner two chances to notice a missing appetite. Puppies eat three or four times a day until roughly 4–6 months, then two. One large meal a day is a risk factor for gastric dilatation-volvulus in deep-chested breeds, and Cornell's guidance for prevention is two or more smaller meals, with no hard exercise in the hour after eating. Free-feeding a bowl all day works for a few dogs and fails for most, because it hides the total and makes a second dog's intake impossible to read.
+
+**Mixing wet and dry** is fine as long as both are counted. A half-can of food at 40 kcal plus 400 kcal of kibble is a 440 kcal day. Water content differs enormously between the two, which is why a dog on wet food drinks less; the [water guide](how-much-water-should-a-dog-drink.html) covers how to check that side of the bowl.
+
+**Check the adequacy statement before trusting any number.** Somewhere on the bag is a sentence naming AAFCO and a life stage, such as "formulated to meet the nutritional levels established by the AAFCO Dog Food Nutrient Profiles for maintenance." That sentence is what makes the calories complete rather than merely filling, and a food labeled for "all life stages" or "growth" is the one a puppy needs. If you are changing foods, do it over seven days, mixing a quarter of the new food in at first, so the gut has time to adjust and you can see whether the dog's appetite and stool follow.
+
+::: card | The kitchen card
+Print this and stick it inside the cabinet where the food lives.
+
+- **RER**: 70 × (weight in kg)^0.75. **Neutered adult**: × 1.6. **Intact**: × 1.8. **Puppy under 4 months**: × 3.
+- **Portion**: daily calories ÷ kcal per cup on the bag = cups a day. Weigh it in grams once and write the number down.
+- **Body condition**: ribs under a thin layer, a waist from above, a tuck from the side. 4–5 out of 9.
+- **Adjust**: 10% up or down, then two weeks before judging.
+- **Treats**: 10% of the day's calories, out of the day's total.
+- **Cups lie**: one cup of kibble is 3.5–4.5 oz (100–130 g), and a scoop is looser than any cup.
+:::
+
+### Puppies, seniors, and the dog that needs to lose weight
+
+**Puppies** are the one group where underfeeding is as common a mistake as overfeeding. A puppy under 4 months needs about **3 × RER**, which for a 22 lb puppy is 1,180 kcal a day, and a puppy over 4 months needs 2 × RER. A smaller example: a 10 lb (4.5 kg) puppy at 3 months needs 70 × 4.5^0.75 × 3, or about **650 kcal a day**, which is roughly double what the same dog will need once it is grown and neutered. Feed a diet labeled for growth, and for a large or giant breed use a large-breed growth formula until at least 12–18 months; the calcium and calorie balance in those diets is designed to protect developing joints. Free-feeding a puppy is the usual route to a fat adult.
+
+**The long game.** In a 14-year study of 48 Labrador Retrievers, the dogs fed 25% less than their littermates had a median lifespan of **13.0 years** against **11.2** in the group fed freely, and they reached treatment for chronic disease later. That is the strongest evidence there is that keeping a dog lean is not vanity.
+
+**Seniors** usually need **10–20% fewer calories** than they did at age 5, because lean muscle falls before body weight does. The trap is cutting food for a dog that is losing muscle, not fat: feel the spine and the muscles beside it, and if the muscle is going, the answer is a protein-adequate senior diet and a vet visit, not a smaller bowl.
+
+**A dog that needs to lose weight** should lose **1–2% of body weight per week**, which for a 55 lb dog is about 0.5–1 lb. The AAHA protocol is to calculate the RER at the *ideal* weight and feed about **80% of it**, or simply to cut 10–20% from what the dog eats now if the current intake is known and stable. Recheck every two weeks. If the loss stalls, cut another 10%, and do not go below **60% of the RER at ideal weight** without a veterinary nutritionist, because that is where nutrient gaps and scavenging behavior start.
+
+::: photo | assets/src/food-wait.jpg | A medium brown short-haired dog sits beside an empty cream stoneware bowl on a linen mat in a warm minimal kitchen. | Dinner is a time, not a request. Two measured meals on a schedule turn feeding from a negotiation into a routine. | Illustration: PawCare Guide
+
+### Treats, chews and the 10% line
+
+Treats are food, and the veterinary rule is simple: they should be **less than 10% of the day's calories**, with the other 90% coming from a complete and balanced diet. For a 22 lb dog inside a 470–630 kcal day, that is **47–63 kcal of treats**, total, including the biscuit at the vet's desk and the crust handed under the table.
+
+That budget is smaller than most people expect, because treats are denser than they look. Here are the numbers for what dogs are handed most often, from the WSAVA guide to feeding treats and from typical commercial biscuits:
+
+| Treat | Calories |
+| --- | --- |
+| Small training treat | 2–5 |
+| Cooked chicken breast, 1 oz (28 g) | 47 |
+| Peanut butter, 1 tbsp | 81 |
+| Large biscuit | 85 |
+| Cheddar, 1 oz (28 g) | 120 |
+| Dried pig's ear, 2 oz (56 g) | 242 |
+| Rawhide chew, 6.7 oz (190 g) | 700 |
+
+Read the middle rows again with a 22 lb dog in mind. One large biscuit is more than the dog's entire daily treat allowance. A tablespoon of peanut butter, the standard vehicle for a pill, is 81 kcal, which is more than the whole treat budget of a 22 lb dog. A single rawhide chew is 700 kcal, or a full day of food in something the dog finishes in an hour.
+
+The fixes are unglamorous and they work: break training treats into quarters, use part of the weighed daily kibble as the training reward, keep the high-value items for the vet and the nail trim, and count the chew in the day rather than adding it after dinner. A few wedges of apple cost a fraction of a biscuit's calories, which is why the [apple guide](can-dogs-eat-apples-safely.html) does the portion math for the fruit bowl. If a dog needs to lose weight, the treat budget comes out of the food, not on top of it.
+
+**Cold weather is the other direction.** A dog that spends a winter day outside burns more keeping warm, and the change is large enough to matter for a thin-coated or small dog; the [winter walk guide](how-cold-is-too-cold-for-dogs.html) has the temperature cutoffs and the signs of a dog spending energy faster than it should.
+
+::: figure | food-treats | The 10% jar | Five common treats against the daily treat budget of a 22 lb (10 kg) dog. | Values from the WSAVA guide to feeding treats, plus a typical large commercial biscuit. The dashed line is the 47–63 kcal budget for this size of dog. A rawhide chew at 700 kcal would run off the chart five times over.
+
+::: photo | assets/src/food-treats.jpg | A small cream ceramic dish holding five bone-shaped training treats beside a clear glass jar of dog biscuits on a pale oak counter, a folded linen cloth and a pencil nearby. | Five small treats is a day's budget for a small dog. The jar is where the calories actually live. | Illustration: PawCare Guide
+
+### When the number is a symptom
+
+Feeding is usually the explanation for a weight that moves. Sometimes it is not, and the difference is worth knowing.
+
+**Losing weight while eating well** is the pattern that deserves a vet rather than a bigger bowl. The common causes are dental pain, intestinal parasites, exocrine pancreatic insufficiency, inflammatory bowel disease, diabetes and cancer. A dog that is hungry, thin and eating everything in sight has a medical problem until proven otherwise.
+
+**Gaining weight on very little** is less often a mystery than it feels: free-feeding with another pet, a second breakfast from another household member, a chew nobody counted. Genuine metabolic causes, such as hypothyroidism or Cushing's disease, are real but less common than an uncounted bowl. A dog that is also drinking more, panting, or losing coat should be checked.
+
+**A puppy that is not gaining** on the expected curve belongs at the vet inside a week, not on a different food.
+
+**A dog that stops eating** for 24 hours, or for 12 hours with vomiting or a painful belly, is urgent. Refusal is a symptom, not a preference.
+
+And the slow one: a dog two or three pounds over ideal is at higher risk of arthritis, diabetes, and a shorter life, and the change is invisible day to day. That is the argument for the waist check and the kitchen scale, and for doing both when the dog is still fine.
+
+### What about cats?
+
+A cat's numbers look different because a cat's body is different. A healthy neutered adult cat needs about **1.2 × RER**, so a 10 lb (4.5 kg) cat comes to roughly **260 kcal a day**, with a practical range of **200–260** depending on activity. Pet food labels for cats are usually read in cans: a 3 oz (85 g) can of wet food is typically **70–90 kcal**, so a 10 lb cat eating canned food alone might eat three cans a day.
+
+Two cat-specific cautions. Cats are easier to overfeed than dogs and harder to slim: the 2022 APOP survey found **61% of cats** overweight or obese. And a cat must never be crash-dieted. When a cat stops eating or loses weight quickly, fat moves to the liver faster than the liver can process it, which causes hepatic lipidosis, a serious and sometimes fatal condition. The safe rate is **0.5–2% of body weight per week**, with a vet involved from the start.
+
+Wet food does most of the work for cats, because it carries water as well as calories. The same logic as for a dog applies: count the calories, then let the waist answer.
+
+### Frequently asked questions
+
+### How many cups should I feed my dog?
+
+It depends entirely on the calories in a cup of your food. Take the daily calorie figure for your dog's weight, divide by the kcal per cup on the bag, and you have the answer: a 22 lb (10 kg) dog at 630 kcal gets 1.75 cups of a 360 kcal/cup food, or 1.5 cups of a 418 kcal/cup food. Weigh the first portion in grams so the cups stop drifting.
+
+### How many calories should my dog eat a day?
+
+A healthy adult at ideal weight needs about 470–630 kcal for every 22 lb (10 kg), or 280–370 kcal at 11 lb (5 kg). For an individual number, calculate RER as 70 × (weight in kg)^0.75 and multiply by 1.6 for a neutered adult, 1.8 for an intact one, 3 for a puppy under 4 months, and 2 for a puppy over 4 months.
+
+### Is the feeding chart on the bag wrong?
+
+Not wrong, but written for a different dog: an active adult, usually intact, in a wide weight band. Spaying or neutering cuts energy needs by 20–30%, so a neutered dog fed the middle of the bag's range can be well over its requirement. Treat the chart as a ceiling and the body condition score as the correction.
+
+### Should I feed my dog once or twice a day?
+
+Twice is the better default for adult dogs. It keeps hunger steadier and it is the recommendation for reducing the risk of bloat in deep-chested breeds, where once-daily feeding of a large meal is a recognized risk factor. Puppies eat three or four small meals until about 4–6 months.
+
+### How do I know if my dog is at a healthy weight?
+
+Feel the ribs: they should be easy to find under a thin layer of fat, not visible and not buried. Look from above for a waist behind the ribs, and from the side for a belly that tucks up. On the nine-point scale, 4 and 5 are ideal. A dog at 7 is carrying roughly 20–30% more than its ideal weight.
+
+### How much should I feed my dog to lose weight?
+
+Calculate the calories for the dog's **ideal** weight, not its current weight, and feed about 80% of that resting requirement, or cut 10–20% from its current intake. The target rate is 1–2% of body weight per week. Weigh the dog every two weeks and adjust by 10% at a time. Do not go below 60% of the RER at ideal weight without a veterinary nutritionist.
+
+### How much should a puppy eat?
+
+A puppy under 4 months needs about 3 × RER and one over 4 months about 2 × RER, which is roughly double an adult's requirement for the same weight. Use a diet labeled for growth, and a large-breed formula for large and giant breeds until 12–18 months. Weigh the food and check the ribs weekly; puppies should be lean, not round.
+
+### How many treats can my dog have a day?
+
+Less than 10% of daily calories: about 47–63 kcal for a 22 lb (10 kg) dog, which is one large biscuit or a tablespoon of peanut butter. Small training treats at 2–5 kcal each fit 10–30 times. Count chews too, because a single rawhide can be 700 kcal.
+
+### Do senior dogs need less food?
+
+Usually 10–20% less than they needed at middle age, because lean muscle declines with age. The exception is a dog losing muscle rather than fat, which needs a protein-adequate senior diet and a vet check instead of a smaller portion. Muscle condition is scored separately from body condition for exactly this reason.
+
+### Can I mix wet and dry food?
+
+Yes, and many dogs do better on a mix. Add the calories from both: half a can at 40 kcal plus 400 kcal of kibble is a 440 kcal day. A dog on wet food will drink less from the bowl, because canned food is 60–87% water.
+
+### FAQ
+Q: How many cups should I feed my dog?
+A: It depends entirely on the calories in a cup of your food. Take the daily calorie figure for your dog’s weight, divide by the kcal per cup on the bag, and you have the answer: a 22 lb (10 kg) dog at 630 kcal gets 1.75 cups of a 360 kcal/cup food, or 1.5 cups of a 418 kcal/cup food. Weigh the first portion in grams so the cups stop drifting.
+
+Q: How many calories should my dog eat a day?
+A: A healthy adult at ideal weight needs about 470–630 kcal for every 22 lb (10 kg), or 280–370 kcal at 11 lb (5 kg). For an individual number, calculate RER as 70 × (weight in kg)^0.75 and multiply by 1.6 for a neutered adult, 1.8 for an intact one, 3 for a puppy under 4 months, and 2 for a puppy over 4 months.
+
+Q: Is the feeding chart on the bag wrong?
+A: Not wrong, but written for a different dog: an active adult, usually intact, in a wide weight band. Spaying or neutering cuts energy needs by 20–30%, so a neutered dog fed the middle of the bag’s range can be well over its requirement. Treat the chart as a ceiling and the body condition score as the correction.
+
+Q: Should I feed my dog once or twice a day?
+A: Twice is the better default for adult dogs. It keeps hunger steadier and it is the recommendation for reducing the risk of bloat in deep-chested breeds, where once-daily feeding of a large meal is a recognized risk factor. Puppies eat three or four small meals until about 4–6 months.
+
+Q: How do I know if my dog is at a healthy weight?
+A: Feel the ribs: they should be easy to find under a thin layer of fat, not visible and not buried. Look from above for a waist behind the ribs, and from the side for a belly that tucks up. On the nine-point scale, 4 and 5 are ideal. A dog at 7 is carrying roughly 20–30% more than its ideal weight.
+
+Q: How much should I feed my dog to lose weight?
+A: Calculate the calories for the dog’s ideal weight, not its current weight, and feed about 80% of that resting requirement, or cut 10–20% from its current intake. The target rate is 1–2% of body weight per week. Weigh the dog every two weeks and adjust by 10% at a time. Do not go below 60% of the RER at ideal weight without a veterinary nutritionist.
+
+Q: How much should a puppy eat?
+A: A puppy under 4 months needs about 3 × RER and one over 4 months about 2 × RER, which is roughly double an adult’s requirement for the same weight. Use a diet labeled for growth, and a large-breed formula for large and giant breeds until 12–18 months. Weigh the food and check the ribs weekly; puppies should be lean, not round.
+
+Q: How many treats can my dog have a day?
+A: Less than 10% of daily calories: about 47–63 kcal for a 22 lb (10 kg) dog, which is one large biscuit or a tablespoon of peanut butter. Small training treats at 2–5 kcal each fit 10–30 times. Count chews too, because a single rawhide can be 700 kcal.
+
+Q: Do senior dogs need less food?
+A: Usually 10–20% less than they needed at middle age, because lean muscle declines with age. The exception is a dog losing muscle rather than fat, which needs a protein-adequate senior diet and a vet check instead of a smaller portion. Muscle condition is scored separately from body condition for exactly this reason.
+
+Q: Can I mix wet and dry food?
+A: Yes, and many dogs do better on a mix. Add the calories from both: half a can at 40 kcal plus 400 kcal of kibble is a 440 kcal day. A dog on wet food will drink less from the bowl, because canned food is 60–87% water.
+
+Sources:
+- WSAVA, "Calorie Ranges for an Average Healthy Adult Dog in Ideal Body Condition", updated July 2020 - https://wsava.org/wp-content/uploads/2020/07/Calorie-Needs-for-Healthy-Adult-Dogs-updated-July-2020.pdf
+- Merck Veterinary Manual, "Nutritional Requirements of Small Animals", reviewed September 2024 - https://www.merckvetmanual.com/management-and-nutrition/nutrition-small-animals/nutritional-requirements-of-small-animals
+- Merck Veterinary Manual, "Daily Maintenance Energy Requirements for Dogs and Cats" (table) - https://www.merckvetmanual.com/multimedia/table/daily-maintenance-energy-requirements-for-dogs-and-cats
+- AAHA, "2021 Nutrition and Weight Management Guidelines: Weight Reduction in the Obese Pet" - https://www.aaha.org/resources/2021-aaha-nutrition-and-weight-management-guidelines/weight-reduction-in-the-obese-pet/
+- AAHA, "Canine Body Condition Score", 2021 guidelines resource - https://www.aaha.org/wp-content/uploads/globalassets/02-guidelines/2021-nutrition-and-weight-management/resourcepdfs/nutritiongl_bcs.pdf
+- WSAVA, "Feeding treats to your dog", 2024 - https://wsava.org/wp-content/uploads/2024/06/Feeding-treats-to-your-dog-v2.pdf
+- Association for Pet Obesity Prevention, "2022 U.S. State of Pet Obesity Report" - https://www.petobesityprevention.org/2022-state-of-pet-obesity-report-summary
+- Coe JB, Rankovic A, Edwards TR, Parr JM, "Dog owners' accuracy measuring different volumes of dry dog food using three different measuring devices", 2019 - https://pmc.ncbi.nlm.nih.gov/articles/PMC6902066/
+- Pet Nutrition Alliance, "Calculating Calories Based on Pet Needs" - https://petnutritionalliance.org/wp-content/uploads/2023/03/MER.RER_.PNA_.pdf
+- Cornell Richard P. Riney Canine Health Center, "Gastric dilatation volvulus (GDV) or bloat", updated April 2025 - https://www.vet.cornell.edu/departments-centers-and-institutes/riney-canine-health-center/canine-health-topics/gastric-dilatation-volvulus-gdv-or-bloat
+- Kealy RD et al., "Effects of diet restriction on life span and age-related changes in dogs", JAVMA 2002 - https://doi.org/10.2460/javma.2002.220.1315
+- Purina Institute, "The Purina Body Condition System" - https://www.purinainstitute.com/centresquare/nutritional-and-clinical-assessment-tools/the-purina-body-condition-system
+- PetMD, "How Much Food Should I Feed My Dog?", reviewed by Veronica Higgs, DVM - https://www.petmd.com/dog/nutrition/are-you-feeding-your-dog-right-amount
+- American Kennel Club, "How Much Should I Feed My Dog?", updated March 2026 - https://www.akc.org/content/dog-care/articles/how-much-should-i-feed-my-dog/
 
 ---
 
