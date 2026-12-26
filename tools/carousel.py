@@ -250,6 +250,12 @@ def _mark_no(draw, x: float, y: float, color) -> None:
     draw.line([(x + 23, y + 12), (x + 11, y + 24)], fill=color, width=3)
 
 
+def _mark_dot(draw, x: float, y: float, color) -> None:
+    """A neutral marker: a ring with a dot, for panels that are both problems."""
+    draw.ellipse([x, y, x + 34, y + 34], outline=color, width=3)
+    draw.ellipse([x + 12, y + 12, x + 22, y + 22], fill=color)
+
+
 def slide_split(img, draw, data: dict, page: str, footer: str) -> None:
     """Two tinted panels, safe on the left and danger on the right."""
     frame(draw, page, footer)
@@ -264,6 +270,8 @@ def slide_split(img, draw, data: dict, page: str, footer: str) -> None:
             ("right_label", "right", CLAY, CLAY_SOFT, _mark_no),
         )
     ):
+        if data.get("marks") == "neutral":
+            mark = _mark_dot
         x = PAD + col * (col_w + gap)
         draw.rounded_rectangle([x, top, x + col_w, bottom], radius=6, fill=soft)
         label = data.get(label_key, "Safe" if col == 0 else "Danger").upper()
