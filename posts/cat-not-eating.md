@@ -1,12 +1,13 @@
 ---
 title: Cat Not Eating? How Long Is Too Long, and What to Do Tonight
-description: A cat that stops eating is on a clock: 24 hours for an adult, 12 for a kitten, and faster for a fat cat. The rule, the causes, and what to try before the vet.
+description: A cat that stops eating is on a clock: about 24 hours for an adult, 12 for a young kitten, and overweight cats have less to spare. Causes and what to try.
 slug: cat-not-eating
-date: 2026-12-22
-updated: 2026-12-22
+date: 2027-01-08
+updated: 2027-01-08
 category: Health
 tags: cat appetite, anorexia, hepatic lipidosis, fatty liver, cat not eating, veterinary emergency, cat care
 reading: 13
+disclaimer: This guide is educational, not a diagnosis. The hour limits and calorie figures are general guides, and a kitten, a senior or a sick cat may have much less time. If your cat has not eaten for 24 hours, or is vomiting, hiding, yellow or straining to urinate, call your vet or an emergency clinic now.
 hero_image: assets/src/cat-hero.jpg
 image_alt: A gray tabby cat sitting on a pale kitchen floor beside a full bowl of food, looking away toward the window
 hero_caption: A full bowl and a cat who walks away from it is a clinical sign, not a preference. The clock starts on the first day she leaves a meal.
@@ -96,23 +97,23 @@ sources:
 
 The bowl is still full at the end of the day. Not empty and refilled, not licked clean and pushed against the wall - full, with the food dried at the edges in the shape of the can. The cat is on the windowsill. She looks fine. She looks at you when you pick up the bowl, and then she looks past you, at the bird outside, and the evening continues.
 
-This is the moment the clock starts, and most owners do not know it, because a cat who is not eating does not look sick on day one. By the time she looks sick - hiding, hunched, yellow around the ears - the problem has usually moved from "she is off her food" to something with a hospital bill attached. Cats are good at this. They are also genuinely different from dogs in what a missed meal costs them, and that difference is the reason this guide exists.
+This is the moment the clock starts, and most owners do not know it, because a cat who is not eating does not look sick on day one. By the time she looks sick - hiding, hunched, yellow around the ears - the problem has usually moved from "she is off her food" to something with a hospital bill attached. Cats are good at this. They are also different from dogs in what a missed meal costs them, and that difference is the reason this guide exists.
 
 The short version: a healthy adult cat has about 24 hours of skipped meals before it becomes a medical problem, a kitten under six weeks has about 12, and an overweight cat has less slack than her owner expects. Call the vet at the 24-hour mark. Go in sooner - tonight - if there is vomiting, hiding, jaundice, or a litter box with no urine in it. What follows is the why, the numbers, the causes worth investigating, and what to try at home while you wait for the clinic to open.
 
 ## Why a missed meal matters more for a cat
 
-Dogs and cats both lose weight when they stop eating, but cats do something else. In the first days of anorexia, fat is mobilised from storage and sent to the liver, which is supposed to break it down and export it as energy. A cat's liver is unusually good at taking fat in and unusually bad at dealing with the volume. When the supply outruns the machinery, triglycerides fill the liver cells, the liver enlarges, and it stops doing its job.
+Dogs and cats both lose weight when they stop eating, but cats do something else. In the first days of anorexia, fat is mobilized from storage and sent to the liver, which is supposed to break it down and export it as energy. A cat's liver is unusually good at taking fat in and unusually bad at dealing with the volume. When the supply outruns the machinery, triglycerides fill the liver cells, the liver enlarges, and it stops doing its job.
 
 That condition is hepatic lipidosis, or fatty liver. It is the reason a skipped meal is a veterinary problem and not a diet. Cornell's feline health center is blunt about the timeline: anorexia can have a severe impact on a mature cat's health if it persists for as little as 24 hours, and for a kitten younger than six weeks, food avoidance for just 12 hours can pose a lethal threat. Cornell's internists put the same point another way - a cat who stops eating is never simply deciding not to eat. It is a clinical sign, and it deserves a workup.
 
 Three facts about fatty liver change how you read a cat who is off her food.
 
-**It is usually secondary.** In more than 90% of cases, hepatic lipidosis is a consequence of something else: obesity, diabetes, cancer, hyperthyroidism, pancreatitis, kidney disease, or another liver problem. The appetite is the smoke; the fire is somewhere underneath. That is why "she is eating again" is not the same as "she is fine", and why a vet will want bloodwork even after the cat starts eating.
+**It is usually secondary.** In more than 90% of cases, hepatic lipidosis is a consequence of something else: obesity, diabetes, cancer, hyperthyroidism, pancreatitis, kidney disease, or another liver problem. The lost appetite is a symptom; the cause is somewhere underneath. That is why "she is eating again" is not the same as "she is fine", and why a vet will want bloodwork even after the cat starts eating.
 
-**Body condition decides the speed.** Cornell's internal medicine service sees the condition in cats of every age and body type, but reports a much higher incidence in obese cats. A fat cat has more stored fat to mobilise, and mobilises it faster. The practical version: a lean 8 lb cat and a 16 lb cat can both stop eating on Monday, and by Thursday only one of them is in serious trouble. Assume it is the fat one.
+**Body condition decides the speed.** Cornell's internal medicine service sees the condition in cats of every age and body type, but reports a much higher incidence in obese cats. A fat cat has more stored fat to mobilize, and mobilizes it faster. The practical version: a lean 8 lb (3.6 kg) cat and a 16 lb (7.3 kg) cat can both stop eating on Monday, and by Thursday only one of them is in serious trouble. Assume it is the fat one.
 
-**Recovery is slow and needs food, not rest.** A cat treated early can go home in a few days, but owners commonly continue tube-feeding for about a month while the liver recovers. Cornell notes that cats who survive an episode rarely relapse. The corollary is the hard part: cats who are not fed do not recover, no matter what else is treated.
+**Recovery is slow and needs food, not rest.** A cat treated early can go home in a few days, but owners commonly continue tube-feeding for about a month while the liver recovers. Cornell notes that cats who survive an episode rarely relapse. The flip side is the hard part: cats who are not fed do not recover, no matter what else is treated.
 
 ::: figure | cat-clock | The clock, by hours | What to do at each stretch of time, from the first missed meal to the second day. | The 24-hour threshold for a mature cat and the 12-hour threshold for a kitten under six weeks follow the Cornell Feline Health Center. Shorter windows for kittens, seniors, overweight, diabetic and chronically ill cats reflect how much faster they decompensate.
 
@@ -134,7 +135,7 @@ Weigh her. A kitchen scale that reads in grams, with a towel on it, is the singl
 
 ## The causes, in the order a vet checks them
 
-The list is long, and that is the point: a cat who will not eat is a diagnostic puzzle, not a behavior problem. Three groups cover most of it, and the third includes the parts of a cat's life that are not medical at all.
+The list is long because a cat who will not eat is a diagnostic puzzle, not a behavior problem. Three groups cover most of it, and the third includes the parts of a cat's life that are not medical at all.
 
 ::: figure | cat-causes | Three places the answer hides | Mouth, gut, whole body, and the parts of a cat's life that are not medical at all. | Grouping follows the workup order in Cornell's anorexia guidance and the hepatic lipidosis literature: oral pain first, then nausea and gut disease, then systemic illness, then stress and food aversion.
 
@@ -144,7 +145,7 @@ The list is long, and that is the point: a cat who will not eat is a diagnostic 
 
 **The whole body.** Chronic kidney disease, hyperthyroidism, diabetes, heart disease, cancer, fever, pain anywhere, and any severe illness will take an appetite with it. Older cats are the ones to watch: kidney disease and hyperthyroidism both change appetite, and both are common enough that bloodwork is routine rather than excessive.
 
-**The life.** A new food, a new home, a new baby, a new pet, boarding, remodeling, a dog who guards the bowl, a bowl next to the litter box, a household that has become loud. Stress anorexia is real, and it is usually short if the stress is removed. It becomes fatty liver if it goes on for a week.
+**Home life.** A new food, a new home, a new baby, a new pet, boarding, remodeling, a dog who guards the bowl, a bowl next to the litter box, a household that has become loud. Stress anorexia is real, and it is usually short if the stress is removed. It becomes fatty liver if it goes on for a week.
 
 A few of these present in a way owners describe almost word for word, which is why the pattern is worth knowing before the appointment.
 
@@ -165,7 +166,7 @@ Before the clinic opens, there is a useful hour of work. None of it replaces the
 
 ::: photo | assets/src/cat-offer.jpg | A hand holding out a small ceramic dish of warm wet food to a hesitant tabby cat | Warm, strong-smelling food, offered at floor level in a quiet room. The dish is small on purpose: a full bowl is a decision, a spoonful is a taste. | Illustration: PawCare Guide
 
-::: figure | cat-tempting | Before the vet, four things worth trying | In order, and each one for a few minutes rather than an hour. | Warming food to about body temperature and offering strong-smelling foods are standard appetite measures in veterinary nursing; forced feeding is not, and belongs to a vet.
+::: figure | cat-tempting | Before the vet, four things worth trying | In order, and each one for a few minutes rather than an hour. | Warming food to about body temperature and offering strong-smelling foods are standard appetite measures in veterinary nursing; force-feeding is not, and belongs to a vet.
 
 **Warm it.** Food at refrigerator temperature smells like almost nothing, and a cat decides whether to eat mostly by smell. Warm a spoonful to about body temperature - 100 °F (38 °C), the temperature of a mouse - in the microwave for a few seconds, stir, and test it on your wrist. Do not microwave a whole can, and do not serve it hot.
 
@@ -177,7 +178,7 @@ Before the clinic opens, there is a useful hour of work. None of it replaces the
 
 **What not to do.** Do not force-feed dry food or syringe food into a cat's mouth unless a vet has shown you how, with the right food and the right volume. Aspiration pneumonia is a real risk, and a cat who has been force-fed often develops a stronger aversion to the food and to the person. Do not give cow's milk - most adult cats are lactose intolerant - and do not give any human medication. Acetaminophen and ibuprofen are lethal to cats at doses a person would consider trivial.
 
-::: photo | assets/src/cat-scale.jpg | A cat sitting on a digital kitchen scale on a cream towel while a hand steadies it | Grams, once a day, same time, same scale. A hundred grams lost is invisible on a cat and obvious on the display. | Illustration: PawCare Guide
+::: photo | assets/src/cat-scale.jpg | A cat sitting on a digital kitchen scale on a cream towel while a hand steadies it | Once a day, same time, same scale. A loss of 3.5 oz (100 g) is invisible on a cat and obvious on the display. | Illustration: PawCare Guide
 
 ## The signs that skip the clock
 
@@ -207,15 +208,15 @@ A cat who has not eaten for a day gets a full physical exam, and the exam is mor
 
 - **Bloodwork.** A complete blood count and a chemistry panel, plus a T4 in any cat over about eight years old. This is where kidney disease, diabetes, hyperthyroidism, pancreatitis (with a specific test), and liver changes show up.
 - **Urine.** Concentrating ability, protein, crystals, infection, and glucose. A urine sample from a cat is worth the wait.
-- **Blood pressure.** High blood pressure is common in kidney disease and hyperthyroidism and can cause the blindness that owners notice before anything else.
+- **Blood pressure.** High blood pressure is common in kidney disease and hyperthyroidism and can cause sudden blindness, sometimes the first thing an owner notices.
 - **Imaging.** X-rays for a foreign body or a mass, ultrasound for the gut, pancreas, liver and kidneys, especially if pancreatitis or inflammatory bowel disease is suspected.
 - **A liver assessment.** If fatty liver is a possibility, the vet will feel for an enlarged liver, look for jaundice, and check liver enzymes and bilirubin. Confirmation can need ultrasound and sometimes a biopsy, but treatment usually starts before the diagnosis is final.
 
-Treatment depends on the cause, and the appetite is often treated while the cause is still being investigated. Anti-nausea medication (maropitant, ondansetron) makes a nauseated cat willing to eat again. Appetite stimulants help a cat who is interested but not enough: mirtazapine, often as a transdermal gel rubbed on the inside of the ear, and capromorelin (Elura), which is FDA-approved for weight loss in cats with chronic kidney disease. Neither is a substitute for finding the reason.
+Treatment depends on the cause, and the appetite is often treated while the cause is still being investigated. Anti-nausea medication (maropitant, ondansetron) makes a nauseated cat willing to eat again. Appetite stimulants help a cat who is interested but not enough: mirtazapine, often as a transdermal gel rubbed on the inside of the ear, and capromorelin (Elura), which is FDA-approved to manage weight loss in cats with chronic kidney disease. Neither is a substitute for finding the reason.
 
 If the cat will not eat despite all of that, the next step is assisted feeding - an esophagostomy tube placed under short anesthesia, or a nasoesophageal tube for a short stay. It sounds drastic to owners and is usually a relief to the cat: food goes in without a fight, medication can be given through the tube, and the cat can go home and be fed four times a day by her own people. Cornell describes owners continuing tube feeding for about a month after an early fatty liver case goes home.
 
-Expect the bill to follow the work. A routine exam is commonly $75 to $150, bloodwork and a T4 another $150 to $300, X-rays around $150 to $250, and an ultrasound $300 to $500. A hospital stay is the expensive part: one night in a general practice runs around $580 to $620 for a cat in the CareCredit/Synchrony cost data, and a night in an emergency hospital averages about $1,300. A feeding tube and a few days of hospital care is a $1,000 to $2,500 event in most of the country, before whatever the underlying disease costs.
+Expect the bill to follow the work. A routine exam is commonly $75 to $150, bloodwork and a T4 another $150 to $300, X-rays around $150 to $250, and an ultrasound $300 to $500. A hospital stay is the expensive part: one night in a general practice runs around $580 to $620 for a cat in the CareCredit/Synchrony cost data, and a night in an emergency hospital averages about $1,300. A feeding tube and a few days of hospital care commonly runs $1,000 to $2,500 in most of the country, before whatever the underlying disease costs.
 
 ## The first week at home
 
@@ -225,7 +226,7 @@ Offer small meals often - four to six times a day is easier on a cat with a sore
 
 Watch the litter box, the water bowl, and the hiding places. A cat who starts using the box normally, comes out when you open a can, and grooms again is a cat who is recovering. A cat who eats a little and goes back under the bed is a cat who needs a recheck sooner than scheduled.
 
-And keep the follow-up appointment. The underlying cause is the thing that will bring the appetite back down again, and the bloodwork that diagnosed it is also the baseline that shows whether treatment is working. A cat who had fatty liver needs her liver values rechecked; a cat who had pancreatitis needs to be watched for a repeat; a cat who had dental pain needs the teeth dealt with, not just the appetite.
+And keep the follow-up appointment. If the underlying cause flares again, the appetite will drop again, and the bloodwork that diagnosed it is also the baseline that shows whether treatment is working. A cat who had fatty liver needs her liver values rechecked; a cat who had pancreatitis needs to be watched for a repeat; a cat who had dental pain needs the teeth dealt with, not just the appetite.
 
 ## Frequently asked questions
 
@@ -239,15 +240,15 @@ No. Drinking does not protect against fatty liver, and a cat who drinks more tha
 
 ### How long can a cat actually go without food?
 
-Longer than 24 hours without dying, and that is the wrong question. Cornell's guidance is that anorexia can seriously affect a mature cat within 24 hours and can be lethal within 12 hours for a kitten under six weeks. In practice, the safe answer is that a cat should not go a full day without eating, and a cat who does needs to be seen.
+Longer than a day, in most cases, but that is the wrong question. Cornell's guidance is that anorexia can seriously affect a mature cat within 24 hours and can be lethal within 12 hours for a kitten under six weeks. In practice, the safe answer is that a cat should not go a full day without eating, and a cat who does needs to be seen.
 
 ### Can I force-feed my cat with a syringe?
 
-Only under a vet's direction, with the right food and volume. A cat's airway is easy to flood, aspiration pneumonia is serious, and force-feeding tends to create a lasting aversion to food and to the person doing it. A cat who will not eat at all is more safely fed through a tube placed by a vet, which is kinder than it sounds and can be done at home.
+Only under a vet's direction, with the right food and volume. A cat's airway is easy to flood, aspiration pneumonia is serious, and force-feeding tends to create a lasting aversion to food and to the person doing it. A cat who will not eat at all is more safely fed through a tube placed by a vet, which is kinder than it sounds and can be used for feeding at home.
 
 ### Is my cat just being picky?
 
-Maybe, for a day. Pickiness looks like a cat who eats a new food eagerly for a week and then refuses it, or who holds out for treats while still eating something. A cat who refuses everything, including the food she loved last week, and who is losing weight, is not picky - she is anorexic, and that is a medical word.
+Maybe, for a day. Pickiness looks like a cat who eats a new food eagerly for a week and then refuses it, or who holds out for treats while still eating something. A cat who refuses everything, including the food she loved last week, and who is losing weight, is not picky. That is anorexia, a medical sign rather than a preference.
 
 ### Will an appetite stimulant fix this?
 
@@ -259,7 +260,7 @@ No, and it is a useful warning sign. A cat who takes a few treats or a lickable 
 
 ### How long does fatty liver take to develop?
 
-In an overweight cat, the fat mobilisation that starts with anorexia can overwhelm the liver within a few days, and Cornell's clinicians report the condition in cats of every age and body type with a much higher incidence in obese cats. In a thin cat it can take longer, which is exactly why the 24-hour rule exists: you cannot tell from the outside which cat you have.
+In an overweight cat, the fat mobilization that starts with anorexia can overwhelm the liver within a few days, and Cornell's clinicians report the condition in cats of every age and body type with a much higher incidence in obese cats. In a thin cat it can take longer, which is exactly why the 24-hour rule exists: you cannot tell from the outside which cat you have.
 
 ### What if my cat eats a little and then stops after a few bites?
 
