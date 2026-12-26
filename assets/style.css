@@ -92,6 +92,12 @@ html[data-theme="dark"] {
 
 *, *::before, *::after { box-sizing: border-box; }
 
+/* The browser's own [hidden] { display: none } loses to any author rule that
+   sets display: .guide-row is display: grid, so the topic filter's
+   `card.hidden = true` left every row on screen and no tab filtered.
+   This keeps the hidden attribute authoritative everywhere. */
+[hidden] { display: none !important; }
+
 html {
   -webkit-text-size-adjust: 100%;
   scroll-behavior: smooth;
@@ -379,6 +385,7 @@ section.block { padding-block: clamp(2.2rem, 5vw, 3.6rem); }
   font-weight: 600; letter-spacing: -.02em; line-height: 1.22; margin: 0 0 .35rem;
 }
 .guide-sum { font-size: .88rem; color: var(--ink-2); margin: 0; max-width: 56ch; }
+.guide-sum strong { color: var(--ink); font-weight: 600; }
 /* No nowrap: a label wider than its column wraps onto a second line instead
    of running out of the column and under the thumbnail beside it. */
 .guide-meta {

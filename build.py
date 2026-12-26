@@ -1020,6 +1020,30 @@ def jsonld(data: dict | list) -> str:
 # --------------------------------------------------------------------------
 
 
+def summary_html(text: str) -> str:
+    """Inline markdown for a guide summary, rendered as HTML.
+
+    The home-page summary comes from the first TL;DR line, which is written
+    in markdown (**bold**, links). It sits inside the whole-row <a>, so bold
+    and italic become tags while links keep only their label and images are
+    dropped: a nested anchor would make the row link invalid HTML.
+    """
+    out = inline(text)
+    out = re.sub(r'<a href="[^"]*">(.*?)</a>', r"\1", out)
+    out = re.sub(r"<img [^>]*>", "", out)
+    return out
+
+
+def summary_text(text: str) -> str:
+    """The same summary as plain text, for JSON-LD and other text-only fields.
+
+    Inline tags are dropped without leaving a space behind, so a bold phrase
+    ending a sentence keeps its full stop attached: "...calendar month."
+    """
+    out = re.sub(r"</?(?:strong|em|code)>", "", summary_html(text))
+    return re.sub(r"\s+", " ", html.unescape(out)).strip()
+
+
 def guide_row(post: dict, index: int) -> str:
     """One line of the editorial index: number, title, summary, meta, plate."""
     thumb = ""
@@ -1039,7 +1063,7 @@ def guide_row(post: dict, index: int) -> str:
     ).replace("{{num}}", "%02d" % index).replace(
         "{{title}}", esc(post["title"])
     ).replace(
-        "{{sum}}", esc(post["tldr"][0] if post["tldr"] else post["description"])
+        "{{sum}}", summary_html(post["tldr"][0] if post["tldr"] else post["description"])
     ).replace("{{read}}", esc(post["reading"] or "6")).replace("{{thumb}}", thumb)
 
 
@@ -1384,7 +1408,7 @@ def build_post(post: dict) -> str:
         "@id": canonical + "#article",
         "headline": post["title"],
         "description": post["description"],
-        "abstract": post["tldr"][0] if post["tldr"] else post["description"],
+        "abstract": summary_text(post["tldr"][0]) if post["tldr"] else post["description"],
         "image": images,
         "datePublished": iso_date(post["date"]),
         "dateModified": iso_date(post["updated"]),
