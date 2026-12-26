@@ -1,12 +1,13 @@
 ---
-title: Can Dogs Eat Grapes or Raisins? The Amount That Damages a Kidney
+title: Can Dogs Eat Grapes or Raisins? How Much Is Dangerous
 description: There is no safe number of grapes or raisins for a dog. What tartaric acid does to the kidney, the amounts vets treat as risky, and the first two hours.
 slug: can-dogs-eat-grapes-or-raisins
-date: 2026-12-24
-updated: 2026-12-24
+date: 2027-01-05
+updated: 2027-01-05
 category: Emergency & Safety
 tags: grapes, raisins, tartaric acid, poisoning, kidney failure, dog safety, emergency, currants
 reading: 14
+disclaimer: This guide is educational, not a diagnosis. No amount of grapes or raisins is known to be safe for a dog or a cat, so the counts here are a reason to phone, not a limit to stay under. If your pet has eaten any, or is vomiting, not urinating or wobbly, call your vet, an emergency clinic or a poison control line now.
 hero_image: assets/src/grape-hero.jpg
 image_alt: A shallow ceramic bowl of red and green grapes on cream linen, one loose grape on the cloth, and a dog's muzzle at the lower right corner
 hero_caption: The bowl is the problem, not the single grape you saw fall. Dogs eat the whole cluster, stems and all, and the amount is what decides the evening.
@@ -19,7 +20,7 @@ carousel:
   - kind: hook
     kicker: The 10-second answer
     title: Can dogs eat grapes?
-    lead: No. Grapes, raisins, sultanas and Zante currants can cause sudden kidney failure in dogs, there is no antidote and no dose anyone can call safe. One grape per 10 lb (4.5 kg) of body weight is the line vets treat as a risk, and dogs have died after less.
+    lead: No. Grapes, raisins, sultanas and Zante currants can cause sudden kidney failure in dogs. There is no antidote, and no dose anyone can call safe. One grape per 10 lb (4.5 kg) of body weight is the line vets treat as a risk, and dogs have died after less.
     note: Five cards - the risk line, the timeline, the hidden sources, the first two hours
     photo: assets/src/grape-hero.jpg
     alt: A bowl of red and green grapes on cream linen with a dog's nose at the edge of the frame.
@@ -37,7 +38,7 @@ carousel:
       - Vomiting that will not stop
       - Not urinating, or only dribbles
       - Weak, wobbly, or trembling
-      - Gum color pale, or breath smells of urine
+      - Pale gums, or breath that smells like urine
     alt: Two columns - call poison control for any recent grape or raisin ingestion, and drive to the emergency clinic for vomiting, no urine, weakness or tremors.
     note: The phone call comes first in both columns. How long ago the fruit went down decides what the clinic can still do.
   - kind: bars
@@ -50,7 +51,7 @@ carousel:
       - "50 lb (22.7 kg) | 5 | About 0.9 oz (25 g)"
       - "75 lb (34 kg) | 8 | About 1.3 oz (38 g)"
     alt: A bar chart of the number of grapes that reaches the one-per-ten-pounds risk line by body weight: one grape at 10 pounds, three at 25, five at 50, and eight at 75 pounds.
-    note: This is a risk line, not a safe limit. Case reports include a 18 lb (8.2 kg) dog killed by four or five grapes, and dogs that ate a kilogram of raisins and walked away.
+    note: This is a risk line, not a safe limit. Case reports include an 18 lb (8.2 kg) dog killed by four or five grapes, and a dog that ate 2.2 lb (1 kg) of raisins and showed no signs.
   - kind: steps
     kicker: The first two hours
     title: Four things, in order
@@ -58,7 +59,7 @@ carousel:
       - "Collect the evidence | The stems, the wrapper, the bowl, the time. Photograph the bunch if you can."
       - "Call poison control | (888) 426-4435 or Pet Poison Helpline (855) 764-7661. Have the dog's weight ready."
       - "Do not wait for symptoms | Kidney damage is silent for the first day. By vomiting, the window is closing."
-      - "Let the vet induce vomiting | Under two hours is the useful window. Never hydrogen peroxide at home."
+      - "Let the vet induce vomiting | The useful window is the first two hours. Never give hydrogen peroxide at home."
     alt: Four steps after a dog eats grapes - collect the evidence, call poison control with the dog's weight, do not wait for symptoms, and let a vet induce vomiting within two hours.
     note: Fruit can still be in the stomach at 12 hours, so a late call is worth making even if the two-hour window has passed.
   - kind: list
@@ -105,7 +106,7 @@ For grapes and raisins, the honest answer is that the amount is on the wrong sid
 
 ## What makes a grape dangerous
 
-For twenty years nobody could say. Dogs developed acute kidney injury after eating grapes in 1998 and the cases kept arriving - vomiting, then thirst, then a dog who stopped producing urine - but every candidate cause fell apart: pesticides, mould, heavy metals, too much sugar, an allergy. The one consistent finding was renal tubular necrosis: the cells lining the proximal tubules of the kidney, the ones that decide what is reabsorbed and what is peed out, dead on a biopsy slide.
+For more than twenty years nobody could say why. Reports of acute kidney injury in dogs that had eaten grapes surfaced in 1998, and the cases kept arriving - vomiting, then thirst, then a dog who stopped producing urine - but every candidate cause fell apart: pesticides, mold, heavy metals, too much sugar, an allergy. The one consistent finding was renal tubular necrosis: the cells lining the proximal tubules of the kidney, the ones that decide what gets reabsorbed and what leaves in the urine, dead on a biopsy slide.
 
 The answer published in 2021 is tartaric acid, and it arrived through baking. An ASPCA Animal Poison Control Center case series described dogs that developed the same kidney lesions after eating homemade playdough made with cream of tartar, and after eating tamarind, and the common factor was tartaric acid - potassium bitartrate in cream of tartar, roughly 8% to 18% of tamarind by weight, and 0.35% to 2% of a grape. Dogs handle organic acids differently from people. The transporters that clear tartaric acid in other species are largely missing in the canine kidney, so it accumulates in proximal tubular cells and kills them directly.
 
@@ -121,9 +122,9 @@ Vets do not have a threshold to offer, because the published data do not produce
 
 The line most veterinary references use is simple: **more than one grape or raisin per 10 lb (4.5 kg) of body weight may carry enough tartaric acid to matter.** The Merck Veterinary Manual states it directly, and the ASPCA's own toxicology brief says the same. For a 25 lb (11.3 kg) beagle that is three grapes. For a 70 lb (32 kg) Labrador it is seven. It is a low line on purpose, because it is meant to prompt a phone call, not to define safety.
 
-::: figure | grape-amounts | Four dogs, one risk line | The one-grape-per-ten-pounds line, in pieces and in ounces, for the sizes that fill a waiting room. | One medium grape weighs about 0.18 oz (5 g); one raisin about 0.02 oz (0.5 g). Counts are rounded down, so the card errs toward calling.
+::: figure | grape-amounts | Four dogs, one risk line | The one-grape-per-ten-pounds line, in pieces, for the sizes that fill a waiting room. | One medium grape weighs about 0.18 oz (5 g); one raisin about 0.02 oz (0.5 g). Half grapes are rounded up to a whole one; call after any amount.
 
-The case reports sit in strange places around that line. The retrospective that founded the modern literature - 43 dogs treated by the ASPCA between 1992 and 2002 - found the lowest dose that produced kidney failure was **0.7 oz/kg (19.6 g/kg) of grapes** and **0.1 oz/kg (2.8 g/kg) of raisins**. In the same series, the median raisin dose was 19.6 g/kg and one dog ate 36.4 g/kg, ten times the lowest dose, and survived. Another dog in the wider literature ate a kilogram of raisins and showed nothing. Then there is the case everyone quotes: **four or five grapes killed a dog weighing 18 lb (8.2 kg)** - a dose far below anything in the series.
+The case reports sit in strange places around that line. The retrospective that founded the modern literature - 43 dogs treated by the ASPCA between 1992 and 2002 - found the lowest dose that produced kidney failure was **0.7 oz/kg (19.6 g/kg) of grapes** and **0.1 oz/kg (2.8 g/kg) of raisins**. In the same series, the median raisin dose was 0.7 oz/kg (19.6 g/kg), and one dog ate 1.3 oz/kg (36.4 g/kg), more than ten times the lowest dose, and survived. Another dog in the wider literature ate 2.2 lb (1 kg) of raisins and showed nothing. Then there is the case everyone quotes: **four or five grapes killed a dog weighing 18 lb (8.2 kg)** - a dose far below anything in the series.
 
 Put those side by side and the picture is clear. The dose explains part of the outcome and the individual dog explains the rest: how well hydrated he was, how recently he had eaten, how his kidneys handle organic acids, and which bunch he happened to find. That is why every veterinary toxicology source lands in the same place - **any ingestion is treated as potentially serious** - and why "he ate grapes last summer and was fine" is not information about this dog, this bowl or this evening.
 
@@ -162,15 +163,15 @@ The clinical course of grape and raisin poisoning has a rhythm, and knowing it i
 
 **After seventy-two hours.** A survivor needs weeks of monitoring, because kidney function can recover slowly or only partly. Some dogs come out of it with normal bloodwork and some with chronic kidney disease that has to be managed for the rest of their lives.
 
-The neurological signs deserve their own paragraph because they surprise owners and even some clinics. In a 2020 Swiss series of 15 dogs with grape or raisin toxicosis, 73% had marked forebrain, cerebellar or vestibular signs - ataxia, head tilt, tremors, seizures - and in some dogs those signs dominated the clinical picture. Neuropathology found no structural lesion, so the working explanation is metabolic: uraemia and its by-products. Five of the eight survivors recovered neurologically. A wobbly dog after grapes is not necessarily a dog with a separate brain problem, but he is a dog who needs to be in a hospital.
+The neurological signs often surprise owners, and even some clinics. In a 2020 Swiss series of 15 dogs with grape or raisin toxicosis, 73% had marked forebrain, cerebellar or vestibular signs - ataxia, head tilt, tremors, seizures - and in some dogs those signs dominated the clinical picture. Neuropathology found no structural lesion, so the working explanation is metabolic: uremia and its by-products. Five of the eight survivors recovered neurologically. A wobbly dog after grapes is not necessarily a dog with a separate brain problem, but he is a dog who needs to be in a hospital.
 
 ## What treatment looks like, and what it costs
 
-There is no antidote. Everything in the next few paragraphs is supportive care aimed at one goal: keep urine flowing so the tubules are not sitting in concentrated tartaric acid.
+There is no antidote. Treatment is supportive care with one goal: keep urine flowing so the tubules are not sitting in concentrated tartaric acid.
 
-**Decontamination.** Emesis within two hours, then activated charcoal. The Merck manual is honest that the efficacy of charcoal here is unknown, but it is still used, because the cost of trying is low. If the dog is already vomiting, the clinic skips straight to fluids.
+**Decontamination.** Emesis within two hours, then activated charcoal. The Merck manual notes that charcoal's efficacy here is unknown; it is still used because the cost of trying is low. If the dog is already vomiting, the clinic skips straight to fluids.
 
-**Fluid diuresis.** Intravenous fluids for a minimum of 48 hours, often longer, with the rate adjusted to urine output rather than to a formula. This is not a drip in a corner; it is a hospital stay with a fluid pump, a urine collection system and a nurse checking that the bladder is actually filling. Cornell puts the minimum hospital stay at two days. Dogs that develop pulmonary oedema from over-enthusiastic fluids need oxygen and a slower rate, which is why the monitoring matters as much as the bag.
+**Fluid diuresis.** Intravenous fluids for a minimum of 48 hours, often longer, with the rate adjusted to urine output rather than to a formula. This is not a drip in a corner; it is a hospital stay with a fluid pump, a urine collection system and a nurse checking that the bladder is actually filling. Cornell puts the minimum hospital stay at two days. Dogs that develop pulmonary edema from overly aggressive fluids need oxygen and a slower rate, which is why the monitoring matters as much as the bag.
 
 **Bloodwork.** Renal values at presentation, then repeated - commonly at 24, 48 and 72 hours - along with electrolytes, phosphorus and calcium. Normal bloodwork at four hours proves nothing; normal bloodwork at 48 hours is genuinely reassuring.
 
@@ -190,17 +191,17 @@ Most grape poisonings are not a dog eating grapes. They are a dog eating a thing
 
 ::: photo | assets/src/grape-pantry.jpg | A plate of oatmeal raisin cookies, a bowl of trail mix and a glass of grape juice on a kitchen counter in morning light | Three of the seven usual suspects on one counter. The cookie is the one that gets missed, because it does not look like fruit. | Illustration: PawCare Guide
 
-**The pantry.** Raisin bran and other cereals, granola and granola bars, trail mix, yogurt-covered raisins, chocolate-covered raisins, oatmeal raisin cookies, cinnamon raisin bread and bagels, hot cross buns, fruitcake, panettone, bread pudding, mincemeat, and the raisins in a savoury stuffing or a jar of chutney. Dried fruit in a "healthy" snack bar is still dried fruit.
+**The pantry.** Raisin bran and other cereals, granola and granola bars, trail mix, yogurt-covered raisins, chocolate-covered raisins, oatmeal raisin cookies, cinnamon raisin bread and bagels, hot cross buns, fruitcake, panettone, bread pudding, mincemeat, and the raisins in a savory stuffing or a jar of chutney. Dried fruit in a "healthy" snack bar is still dried fruit.
 
-**The fridge and the table.** Grapes in a fruit bowl, grapes in a lunchbox, grape juice, jelly and jam made with Zante currants, a curry or tagine with raisins, empanadas and some samosas, a cheese board with grapes on it. Wine, sangria and mulled wine are a double exposure: grapes plus ethanol, and a spilled glass on a low table is a real exposure in a house with a large dog.
+**The fridge and the table.** Grapes in a fruit bowl, grapes in a lunchbox, grape juice, jelly and jam made with Zante currants, a curry or tagine with raisins, empanadas and some samosas, a cheese board with grapes on it. Wine, sangria and mulled wine are a double exposure: grapes plus ethanol, and a spilled glass on a low table is a real risk in a house with a large dog.
 
 **The baking shelf.** Cream of tartar, and anything made with it - homemade playdough being the classic, because it is salty, floury and attractive, and it sits on a low shelf in a plastic bag.
 
-**The garden.** Fallen grapes from a vine, and compost that contains them. Fermenting fruit on the ground is both a grape exposure and an alcohol exposure, and wasps make the same fruit attractive to a dog's nose.
+**The garden.** Fallen grapes from a vine, and compost that contains them. Fermenting fruit on the ground is both a grape exposure and an alcohol exposure, and it smells inviting to a dog.
 
-Two practical rules cut most of this. Grapes, raisins and currants live in a closed container above counter height, and the container is not left open on a counter while it is being eaten. And the dog is taught "leave it" with something genuinely valuable - a piece of cheese, not a piece of kibble - before the first autumn with a vine in the yard.
+Two habits prevent most of this. Grapes, raisins and currants live in a closed container above counter height, and the container is not left open on a counter while it is being eaten. And the dog is taught "leave it" with something genuinely valuable - a piece of cheese, not a piece of kibble - before the first autumn with a vine in the yard.
 
-## Is one grape an emergency? The question behind the question
+## Is one grape an emergency? What decides it
 
 The question people actually type at 9 p.m. is not about tartaric acid. It is whether they are overreacting. The answer depends less on the grape than on three facts you already know.
 
@@ -213,13 +214,13 @@ The question people actually type at 9 p.m. is not about tartaric acid. It is wh
 | Over 24 hours ago and the dog is normal | Still call; ask about bloodwork | Damage can be silent, and a baseline test is cheap |
 | Ate raisins in a cookie, a cereal bar, or stuffing | Treat as a grape exposure | Dried fruit is three to four times the concentration per gram |
 
-The one thing this table cannot tell you is how much tartaric acid was in your particular bunch. Nobody can. That is not a gap in the science that a better website will fill in; it is the reason the guidance is written the way it is.
+The one thing this table cannot tell you is how much tartaric acid was in your particular bunch. Nobody can. No better website will close that gap, and it is why the guidance is written this way.
 
 ::: photo | assets/src/grape-scale.jpg | A small glass bowl of dark raisins on a digital kitchen scale, a few spilled beside it | A level 1 oz (28 g) scoop of raisins is around 55 pieces. That number is why the dried fruit in a cereal bar deserves the same phone call as a bowl of grapes. | Illustration: PawCare Guide
 
 ## When the answer is a two-day hospital stay
 
-The thing owners remember afterwards is not the bill. It is how normal the dog was on the drive in, and how quickly that changed. Kidney injury from grapes has no early symptoms worth waiting for - the dog eats, drinks, wags and sleeps through the hours in which fluids would have done the most good.
+The thing owners remember afterward is not the bill. It is how normal the dog was on the drive in, and how quickly that changed. Kidney injury from grapes has no early symptoms worth waiting for - the dog eats, drinks, wags and sleeps through the hours in which fluids would have done the most good.
 
 ::: photo | assets/src/grape-fluids.jpg | A dog's front leg on a cream towel with an intravenous catheter taped in place and a clear fluid line | Two days of fluids is the treatment. It is also, in most cases, the entire difference between a dog who comes home and a dog who does not. | Illustration: PawCare Guide
 
@@ -245,7 +246,7 @@ No. The toxic principle is in the fruit itself, not on the skin or in the seed, 
 
 ### My last dog ate grapes for years and never had a problem. Doesn't that mean it is rare?
 
-It means your last dog was lucky, and possibly that the grapes he ate were on the low end of the tartaric acid range. Cases in the literature include dogs who ate a kilogram of raisins with no signs and a dog killed by four grapes. The variability runs in both directions, and you cannot tell which direction your dog is in until afterwards. The frequency is also not as low as it feels. Grape and raisin exposures are a routine call for poison control lines, which is why the risk line is written so conservatively.
+It means your last dog was lucky, and possibly that the grapes he ate were on the low end of the tartaric acid range. Cases in the literature include dogs who ate a kilogram of raisins with no signs and a dog killed by four grapes. The variability runs in both directions, and you cannot tell which direction your dog is in until afterward. Exposures are also more common than they seem. Grapes and raisins are a routine call for poison control lines, which is why the risk line is written so conservatively.
 
 ### Can cats eat grapes or raisins?
 
@@ -253,7 +254,7 @@ No. Cats are not the usual patient, because they rarely show interest in fruit, 
 
 ### Should I make my dog vomit at home with hydrogen peroxide?
 
-No. Hydrogen peroxide is a stomach irritant that can cause gastritis, and if the dog aspirates while vomiting it can cause pneumonia - a second emergency on top of the first. The one published home dose exists for situations where a veterinarian has assessed the dog and given it, and even then it is a last resort. Inducing vomiting is a two-minute procedure in a clinic with an injectable drug that works and can be reversed.
+No. Hydrogen peroxide is a stomach irritant that can cause gastritis, and if the dog aspirates while vomiting it can cause pneumonia - a second emergency on top of the first. The published peroxide dose is for use after a veterinarian has assessed the dog and directed it, and even then it is a last resort. Inducing vomiting is a two-minute procedure in a clinic with an injectable drug that works and can be reversed.
 
 ### How long does it take to know the dog is out of danger?
 
