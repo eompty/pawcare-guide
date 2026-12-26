@@ -26,7 +26,8 @@ import html
 import json
 import re
 import sys
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
+from zoneinfo import ZoneInfo
 from pathlib import Path
 import urllib.parse
 from urllib.parse import urlparse
@@ -77,20 +78,28 @@ SITE = load_config()
 PATH_PREFIX = SITE["path_prefix"]  # "" on a custom domain, "/pawcare-guide" on github.io
 HOST = SITE["host"]
 
+try:
+    SITE_TZ = ZoneInfo("America/Los_Angeles")
+except Exception:  # no zoneinfo data on the machine: fall back to PST
+    SITE_TZ = timezone(timedelta(hours=-8))
 
-def analytics_head() -> str:
+
+def analytics_head(include_ga4: bool = True) -> str:
     """Search Console ownership tag and the GA4 gtag, built from site.config.json.
 
     The gtag loader is `async`, so it never blocks the first paint, and the
     config call is the standard page_view + enhanced-measurement setup (scrolls
     and outbound clicks are switched on in the GA4 stream itself, not here).
+
+    `include_ga4=False` keeps the Search Console tag but leaves the GA4 snippet
+    out. 404.html uses it: an error page is bot noise in Analytics, not a visit.
     """
     parts = []
     verification = (SITE.get("google_site_verification") or "").strip()
     if verification:
         parts.append('<meta name="google-site-verification" content="%s">' % esc(verification))
     ga_id = (SITE.get("ga4_measurement_id") or "").strip()
-    if ga_id:
+    if ga_id and include_ga4:
         parts.append(
             '<script async src="https://www.googletagmanager.com/gtag/js?id=%s"></script>\n'
             "    <script>\n"
@@ -141,9 +150,24 @@ def human_date(iso: str) -> str:
     return f"{MONTHS[d.month - 1]} {d.day}, {d.year}"
 
 
+def publish_moment(iso: str) -> datetime:
+    """The moment a guide goes live: 09:00 Pacific on its date.
+
+    Pacific because the editor writes and publishes from Washington State; the
+    offset follows daylight saving, so a July guide is -07:00 and a December one
+    -08:00. Everything that shows a publication time (JSON-LD, article meta,
+    RSS) reads it from here, so the page and the feed never disagree.
+    """
+    try:
+        day = datetime.strptime(iso, "%Y-%m-%d")
+    except (TypeError, ValueError):
+        day = datetime.strptime(SITE["published"], "%Y-%m-%d")
+    return day.replace(hour=9, tzinfo=SITE_TZ)
+
+
 def iso_date(iso: str) -> str:
     """2026-12-05 -> 2026-12-05T09:00:00-08:00 (stable, deterministic)."""
-    return f"{iso}T09:00:00-08:00"
+    return publish_moment(iso).isoformat()
 
 
 def fill(template: str, **values: str) -> str:
@@ -171,18 +195,42 @@ def strip_tags(fragment: str) -> str:
 # posts/<slug>.html.
 _PREFIX = ""
 _FIG_COUNT = 0
+_PHOTO_COUNT = 0
+DEFAULT_SOURCE_NOTE = (
+    "Figures are rounded for readability; check the linked source for the full data."
+)
+DEFAULT_DISCLAIMER = (
+    "This guide is educational. If your dog is showing signs of hypothermia or frostbite, "
+    "is struggling to breathe, or has eaten something toxic, call your vet or an emergency "
+    "clinic now."
+)
 PHOTO_WIDTHS = (480, 960, 1600)
 
 
 def reset_figures() -> None:
-    global _FIG_COUNT
+    """Start a guide's counters at 1, whatever order the posts load in."""
+    global _FIG_COUNT, _PHOTO_COUNT
     _FIG_COUNT = 0
+    _PHOTO_COUNT = 0
 
 
 def next_figure() -> int:
+    """The next infographic number.
+
+    Only the figures that print a number call this, so a photo between two
+    infographics never leaves a gap in the sequence (Figure 1, 2, 3, 4 - not
+    1, 3, 5).
+    """
     global _FIG_COUNT
     _FIG_COUNT += 1
     return _FIG_COUNT
+
+
+def next_photo() -> int:
+    """The next photo anchor id, kept apart from the figure numbers."""
+    global _PHOTO_COUNT
+    _PHOTO_COUNT += 1
+    return _PHOTO_COUNT
 
 
 def photo_variants(rel: str) -> dict:
@@ -293,17 +341,18 @@ def figure_block(name: str, title: str, deck: str, caption: str) -> str:
 
 
 def photo_block(rel: str, alt: str, caption: str, credit: str = "") -> str:
+    """A photograph: a caption and a credit, never a figure number."""
     if not (ROOT / rel).exists():
         return '<p class="empty-note">Missing photo: %s</p>' % esc(rel)
-    num = next_figure()
+    num = next_photo()
     sizes = "(min-width: 1040px) 640px, (min-width: 720px) 62vw, 100vw"
     cap_bits = []
     if caption:
-        cap_bits.append('<span><strong class="fig-label">Figure %d</strong> %s</span>' % (num, inline(caption)))
+        cap_bits.append('<span class="fig-caption">%s</span>' % inline(caption))
     if credit:
-        cap_bits.append('<span>%s</span>' % inline(credit))
+        cap_bits.append('<span class="fig-credit">%s</span>' % inline(credit))
     return (
-        '<figure class="figure figure--photo" id="figure-%d">'
+        '<figure class="figure figure--photo" id="photo-%d">'
         '<div class="plate-frame">%s</div>%s</figure>'
         % (
             num,
@@ -720,6 +769,8 @@ def load_posts() -> list[dict]:
         body_without_faq = body
         if faq_match:
             body_without_faq = body[: faq_match.start()] + body[faq_match.end():]
+        # every guide numbers its own figures from 1, whatever order the posts load in
+        reset_figures()
         rendered = md_to_html(body_without_faq)
 
         carousel_slides, carousel_head = load_carousel(path)
@@ -759,6 +810,8 @@ def load_posts() -> list[dict]:
                 "og_hook": meta.get("og_hook", ""),
                 "og_deck": meta.get("og_deck", ""),
                 "hero_credit": meta.get("hero_credit", ""),
+                "source_note": meta.get("source_note", ""),
+                "disclaimer": meta.get("disclaimer", ""),
                 "carousel": carousel_slides,
                 "carousel_head": carousel_head,
             }
@@ -797,7 +850,7 @@ HEADER = """
       <a href="{{about}}">About</a>
       <a href="{{contact}}">Contact</a>
       <a href="{{rss}}">RSS</a>
-      <button class="theme-toggle" type="button" id="themeToggle" aria-label="Switch colour theme" title="Switch colour theme">
+      <button class="theme-toggle" type="button" id="themeToggle" aria-label="Switch color theme" title="Switch color theme">
         <span class="theme-icon" aria-hidden="true"></span>
       </button>
     </nav>
@@ -837,7 +890,7 @@ FOOTER = """
       (ASPCA Animal Poison Control, (888) 426-4435) if you suspect poisoning.
       &copy; {{year}} {{name}}. All rights reserved.
     </p>
-    <p class="foot-colophon">PawCare Guide is a publication of EomBlog &middot; eomblog.com. Set in Fraunces and Inter. Static HTML, no trackers.</p>
+    <p class="foot-colophon">PawCare Guide is a publication of EomBlog &middot; eomblog.com. Set in Fraunces and Inter. Static HTML &middot; fast, lightweight pages.</p>
   </div>
 </footer>
 """
@@ -855,6 +908,7 @@ def shell(
     head_extra: str = "",
     body_class: str = "",
     noindex: bool = False,
+    analytics: bool = True,
 ) -> str:
     og_image = og_image or url("assets/og/pawcare-guide.jpg")
     head = """
@@ -914,7 +968,7 @@ def shell(
         prefix=prefix,
         rss=url("rss.xml"),
         cssv=asset_version("style.css"),
-        analytics_head=analytics_head(),
+        analytics_head=analytics_head(include_ga4=analytics),
         head_extra=head_extra,
         robots=(
             "noindex, follow"
@@ -1434,16 +1488,11 @@ def build_post(post: dict) -> str:
     <section class="post-sources" aria-labelledby="sources-title">
       <h2 id="sources-title">Sources</h2>
       <ol>{sources_html}</ol>
-      <p class="source-note">Figures are rounded for readability; check the linked source for the
-        full data. Nutritional values are for raw apple with skin, per 100&nbsp;g,
-        from USDA FoodData Central.</p>
+      <p class="source-note">{esc(post['source_note'] or DEFAULT_SOURCE_NOTE)}</p>
     </section>
 
     <aside class="post-disclaimer">
-      <p><strong>Not veterinary advice.</strong> This guide is educational. Feeding amounts
-        depend on your dog's weight, age, health and the rest of their diet, so confirm any
-        change with your veterinarian. If your dog is choking, vomiting repeatedly, or has eaten
-        something containing xylitol, call your vet or an emergency clinic now.</p>
+      <p><strong>Not veterinary advice.</strong> {esc(post['disclaimer'] or DEFAULT_DISCLAIMER)}</p>
     </aside>
 
     <footer class="post-foot">
@@ -1733,9 +1782,10 @@ def build_sitemap(posts: list[dict]) -> str:
 def build_rss(posts: list[dict]) -> str:
     items = []
     for post in posts:
-        pub = datetime.strptime(post["date"], "%Y-%m-%d").replace(
-            hour=9, tzinfo=timezone.utc
-        )
+        # 09:00 Pacific on the publication date, with the real offset for that
+        # day (-08:00 PST, -07:00 PDT). A bare +0000 put the item eight hours
+        # early in every reader.
+        pub = publish_moment(post["date"])
         items.append(
             "    <item>\n"
             "      <title>%s</title>\n"
@@ -1749,7 +1799,7 @@ def build_rss(posts: list[dict]) -> str:
                 esc(post["title"]),
                 url("posts/%s.html" % post["slug"]),
                 url("posts/%s.html" % post["slug"]),
-                pub.strftime("%a, %d %b %Y %H:%M:%S +0000"),
+                pub.strftime("%a, %d %b %Y %H:%M:%S %z"),
                 esc(post["category"]),
                 esc(post["description"]),
             )
@@ -1788,8 +1838,8 @@ def build_llms(posts: list[dict]) -> str:
         " at %s. Each guide" % (SITE["name"], SITE.get("publisher", "EomBlog"),
                                 SITE.get("base_url", "https://eomblog.com")),
         "opens with a three-line answer, gives measurable amounts and a table, names the",
-        "veterinary source for every claim (ASPCA Animal Poison Control, AVMA, Merck",
-        "Veterinary Manual, WSAVA, USDA FoodData Central) and carries published and",
+        "veterinary source for every claim (AVMA, AAHA, Cornell, Merck Veterinary Manual,",
+        "ASPCA, WSAVA, USDA FoodData Central) and carries published and",
         "last-reviewed dates. Content is educational, not a diagnosis.",
         "",
         "## Guides",
@@ -1877,12 +1927,13 @@ def build_404() -> str:
 <div class="wrap page-wrap notfound">
   <p class="post-kicker">404</p>
   <h1>That page wandered off.</h1>
-  <p class="post-standfirst">The guide you wanted isn't here. Start from the index,
-    or try your luck with the search box on our sitemap.</p>
+  <p class="post-standfirst">The guide you wanted isn't here. Every guide is listed on
+    the <a href="{{prefix}}index.html#guides">guides index</a>, and the
+    <a href="{{sitemap}}">sitemap</a> lists every page on the site.</p>
   <p><a class="btn" href="{{prefix}}index.html">Back to the guides</a></p>
 </div>
 """
-    body = body.replace("{{prefix}}", prefix)
+    body = body.replace("{{prefix}}", prefix).replace("{{sitemap}}", url("sitemap.xml"))
     return shell(
         title="Page not found | %s" % SITE["name"],
         description=(
@@ -1894,6 +1945,7 @@ def build_404() -> str:
         prefix=(PATH_PREFIX + "/") if PATH_PREFIX else "/",
         body_class="page-404",
         noindex=True,
+        analytics=False,
     )
 
 

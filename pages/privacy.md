@@ -10,7 +10,7 @@ PawCare Guide is a static website. There are no accounts, no sign-up forms, no c
 
 ## What this site stores on your device
 
-The site's own preference: your colour-theme choice. If you switch the site to dark or light mode, the preference is saved in your browser's local storage under the key `pcg-theme`. It stays on your device, it is never sent anywhere, and clearing your browser data removes it.
+The site's own preference: your color-theme choice. If you switch the site to dark or light mode, the preference is saved in your browser's local storage under the key `pcg-theme`. It stays on your device, it is never sent anywhere, and clearing your browser data removes it.
 
 The analytics cookies `_ga` and `_ga_<container>` described below are the only other things written to your device.
 
