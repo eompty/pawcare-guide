@@ -1780,3 +1780,11 @@ tbody td:first-child { font-weight: 500; color: var(--ink); }
   .stages-cell--3 { border-top-color: var(--clay); }
   .stages-cell--4 { border-top-color: var(--clay-ink); }
 }
+
+/* --- figures: puppy vaccine cost bars (price ranges stay on one line) --- */
+@media (min-width: 560px) {
+  .budget--vaccinecost .budget-row,
+  .budget--vaccineparvo .budget-row { grid-template-columns: 12.5rem 1fr 5.6rem; }
+  .budget--vaccinecost .budget-value,
+  .budget--vaccineparvo .budget-value { white-space: nowrap; font-size: .74rem; }
+}
