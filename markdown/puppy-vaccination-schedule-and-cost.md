@@ -6,7 +6,7 @@ date: 2027-01-23
 updated: 2027-01-23
 category: Health
 tags: puppy vaccinations, puppy shots, DHPP, leptospirosis, rabies vaccine, puppy vaccine cost, dog vaccine schedule
-reading: 17
+reading: 19
 disclaimer: This guide is educational, not a veterinary treatment plan. Vaccine timing, the choice of lifestyle vaccines, and the schedule for any individual puppy belong to the veterinarian who examines it, because age, weight, health and the diseases circulating in your area all change the answer. Never give a vaccine or a dewormer bought online without a vet's direction, and do not delay care for a puppy that is vomiting, lethargic or not eating. Call the clinic before you change or skip a dose that is already on the calendar.
 hero_image: assets/src/vaccine-hero.jpg
 image_alt: A golden retriever puppy sits on a cream linen towel on a stainless steel vet exam table while a veterinarian in sage green scrubs holds a syringe and reaches across to steady the puppy, an amber vial and gauze on a tray beside them
