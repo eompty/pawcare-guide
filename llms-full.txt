@@ -390,7 +390,7 @@ Sources:
 - AAHA, "2022 AAHA Canine Vaccination Guidelines" (full text, updated 2024) - https://www.aaha.org/wp-content/uploads/2022/08/2022-aaha-canine-vaccinations-guidelines.pdf
 - AAHA, "Recommendations for core and noncore canine vaccines" (Table 2) - https://www.aaha.org/resources/2022-aaha-canine-vaccination-guidelines/recommendations-for-core-and-noncore-canine-vaccines/
 - AAHA, "Update: AAHA guidelines designate leptospirosis vaccine as core," January 2025 - https://www.aaha.org/newstat/publications/leptospirosis-vaccination-recommended-to-be-core-for-most-dogs/
-- Sykes JE, Francey T, Schuller S, et al., "Updated ACVIM consensus statement on leptospirosis in dogs," J Vet Intern Med, 2023;37(6):1966-1982 - https://pubmed.ncbi.nlm.nih.gov/37650166/
+- Sykes JE, Francey T, Schuller S, et al., "Updated ACVIM consensus statement on leptospirosis in dogs," J Vet Intern Med, 2023;37(6):1966-1982 - https://pubmed.ncbi.nlm.nih.gov/37861061/
 - World Small Animal Veterinary Association, "Vaccination of dogs and cats: core vaccines for pet dogs" (table) - https://wsava.org/wp-content/uploads/2025/06/Dogs-Vaccination-Table.pdf
 - Day MJ, Horzinek MC, Schultz RD, Squires RA, "WSAVA Guidelines for the vaccination of dogs and cats," J Small Anim Pract, 2016 - https://pmc.ncbi.nlm.nih.gov/articles/PMC7166872/
 - UC Davis School of Veterinary Medicine, "Vaccination Guidelines for Dogs and Cats," updated June 2025 - https://healthtopics.vetmed.ucdavis.edu/health-topics/feline/vaccination-guidelines-dogs-and-cats
@@ -398,7 +398,7 @@ Sources:
 - Cornell University College of Veterinary Medicine, "Parvovirus: Transmission to treatment" - https://www.vet.cornell.edu/departments-centers-and-institutes/riney-canine-health-center/canine-health-topics/parvovirus-transmission-treatment
 - Cornell Wildlife Health Lab, "Canine Distemper" - https://cwhl.vet.cornell.edu/resource/canine-distemper
 - Centers for Disease Control and Prevention, "Information for Veterinarians - Rabies," updated July 2025 - https://www.cdc.gov/rabies/hcp/veterinarians/
-- National Association of State Public Health Veterinarians, "Compendium of Animal Rabies Prevention and Control," 2016 - https://www.cdc.gov/mmwr/preview/mmwrhtml/rr6006a1.htm
+- National Association of State Public Health Veterinarians, "Compendium of Animal Rabies Prevention and Control," 2016 - https://www.health.ny.gov/diseases/communicable/zoonoses/rabies/docs/2016_compendium.pdf
 - California Department of Public Health, "California Compendium of Rabies Control and Prevention" - https://www.cdph.ca.gov/Programs/CID/DCDC/CDPH%20Document%20Library/CACompendiumofRabiesControlandPrevention.pdf
 - Virginia Department of Health, "Virginia Guidelines for Rabies Prevention and Control," February 2024 - https://www.vdh.virginia.gov/content/uploads/sites/208/Virginia-Guidelines-for-Rabies-Control-and-Prevention.pdf
 - American Veterinary Society of Animal Behavior, "Position Statement on Puppy Socialization" - https://www.avsab.org/wp-content/uploads/2024/12/Puppy-Socialization-Position-Statement-FINAL.pdf
