@@ -86,12 +86,16 @@
       if (match) shown += 1;
     });
     chips.forEach(function (chip) {
-      chip.classList.toggle("is-active", chip.getAttribute("data-filter") === filter);
+      var on = chip.getAttribute("data-filter") === filter;
+      chip.classList.toggle("is-active", on);
+      chip.setAttribute("aria-pressed", on ? "true" : "false");
     });
     if (note) note.hidden = shown !== 0;
   }
 
   if (grid) {
+    // Rows are hidden with the hidden attribute; style.css makes [hidden]
+    // win over .guide-row's display: grid.
     chips.forEach(function (chip) {
       chip.addEventListener("click", function () {
         apply(chip.getAttribute("data-filter"));
@@ -102,6 +106,7 @@
         } catch (e) {}
       });
     });
+    apply("all");
   }
 
   /* ---- summary cards --------------------------------------------------
