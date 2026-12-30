@@ -2,8 +2,8 @@
 title: "Dog Allergies: Apoquel vs Cytopoint, and the Cost by Weight"
 description: "The itch scale, the order that rules allergies out, and the monthly cost of each drug by body weight - including the band where it quadruples."
 slug: dog-allergies-apoquel-vs-cytopoint
-date: 2026-12-28
-updated: 2026-12-28
+date: 2026-12-30
+updated: 2026-12-30
 category: Health
 tags: allergies, itching, apoquel, cytopoint, zenrelia, atopic dermatitis, elimination diet, cost
 reading: 19
@@ -42,7 +42,7 @@ carousel:
       - "40 lb (18 kg) | $45 | 30–44.9 lb band: half a 16 mg tablet"
       - "55 lb (25 kg) | $179 | 45–59.9 lb band: two 5.4 mg tablets"
       - "75 lb (34 kg) | $90 | 60–89.9 lb band: one 16 mg tablet"
-      - "110 lb (50 kg) | $135 | 90–129.9 lb band: one and a half 16 mg"
+      - "110 lb (50 kg) | $135 | 90–129.9 lb band: one and a half 16 mg tablets"
     alt: Monthly Apoquel cost by weight band at 2 dollars 99 a tablet: 90 at 25 pounds, 45 at 40 pounds, 179 at 55 pounds, 90 at 75 pounds and 135 at 110 pounds.
     note: The dog at 40 lb costs a quarter of the dog at 55 lb, on the same drug, at the same price per tablet. The chart decides, not the brand.
   - kind: split
@@ -109,14 +109,13 @@ sources:
   - Mueller RS, Fiester KV, Fettman MJ, et al., "Effect of omega-3 fatty acids on canine atopic dermatitis", Journal of Small Animal Practice 45:293-297, 2004
   - Bauer JE, "Therapeutic use of fish oils in companion animals", Journal of the American Veterinary Medical Association 239:1441-1451, 2011
   - Logas D, Kunkle GA, "Double-blinded crossover study with marine oil supplementation containing high-dose eicosapentaenoic acid for the treatment of canine pruritic skin disease", Veterinary Dermatology 5:99-104, 1994 | https://pubmed.ncbi.nlm.nih.gov/34645070/
-  - Merck Veterinary Manual, "Periodontal Disease in Small Animals" (dental staging reference for the ear and skin exam), 2024 | https://www.merckvetmanual.com/digestive-system/dentistry-in-small-animals/periodontal-disease-in-small-animals
-  - Chewy prescription listings for Apoquel chewable, Zenrelia, Atopica and Cytopoint-adjacent prescriptions, prices checked December 2026 | https://www.chewy.com/brands/apoquel-7788
+  - Chewy prescription listings for Apoquel chewable, Zenrelia and Atopica, prices checked December 2026 | https://www.chewy.com/brands/apoquel-7788
   - GoodRx, "Prednisone for Cats and Dogs: Uses, Side Effects, Dosage" | https://www.goodrx.com/prednisone/what-is/pets
 ---
 
 There is a particular sound an allergic dog makes at two in the morning: a wet, rhythmic chewing on the flank, four beats, pause, four beats. You hear it before you are awake enough to be annoyed. You turn the light on and the dog looks up with the same expression it had at noon, when it was rubbing its face along the sofa, and at dinner, when it licked the air beside the bowl for a full minute before eating.
 
-By the time an owner books the appointment, the story usually has a few chapters already: a bald patch above the tail, an ear that smells of yeast, a bag of "sensitive skin" food, a bottle of fish oil, a course of steroids that worked beautifully for eleven days. And a diagnosis that has not been made yet, because **there is no test for the most common allergy in dogs.** Atopic dermatitis is a diagnosis of exclusion. You get there by ruling out the other two, in order, and each step takes weeks. That is the part nobody explains at checkout, and it is the reason the first drug often fails - not because the drug is wrong, but because the thing it is treating was never the thing.
+By the time an owner books the appointment, the story usually has a few chapters already: a bald patch above the tail, an ear that smells of yeast, a bag of "sensitive skin" food, a bottle of fish oil, a course of steroids that worked beautifully for eleven days. And a diagnosis that has not been made yet, because **there is no test for the most common allergy in dogs.** Atopic dermatitis is a diagnosis of exclusion. You get there by ruling out the other two, in order, and each step takes weeks. That is the part nobody explains at checkout, and it is the reason the first drug often fails - not because the drug is wrong, but because the thing it is treating was never the problem.
 
 So this guide does it in the order a good dermatologist would. First the number, because itch is measurable. Then the three allergies, and the sequence that separates them. Then the drugs - with the monthly cost worked out by body weight, because the price of the same pill swings by a factor of four depending on which weight band your dog lands in, and no product page will tell you that.
 
@@ -126,7 +125,7 @@ So this guide does it in the order a good dermatologist would. First the number,
 
 The Pruritus Visual Analog Scale is a 10 cm line with six anchor descriptions, from "itching is not a problem for my dog" at zero to "does not stop itching irrespective of surroundings or commands" at ten. An owner marks where the dog sits. It takes about fifteen seconds and it is the most useful thing you will do all week.
 
-It is not a gimmick. In 713 owners asked to score their own dogs - 408 with skin disease and 305 without - the scale separated the two groups, and 90 of the 305 owners of unaffected dogs scored their dog above zero, which is to say the bottom of the scale behaves the way real owners do. The normal range that came out of that study is **0 to 1.9**. Anything from 2 up is a dog with a problem worth investigating.
+It is not a gimmick. In 713 owners asked to score their own dogs - 408 with skin disease and 305 without - the scale separated the two groups, and 90 of the 305 owners of unaffected dogs scored their dog above zero, which is to say the scale reflects how real owners actually use its bottom end. The normal range that came out of that study is **0 to 1.9**. Anything from 2 up is a dog with a problem worth investigating.
 
 | Score | What it means | What it looks like at home |
 | --- | --- | --- |
@@ -137,7 +136,7 @@ It is not a gimmick. In 713 owners asked to score their own dogs - 408 with skin
 
 Two consequences follow, and both change how you spend money.
 
-**A 2-point drop is not the finish line.** For years, a two-point improvement - or a 50% reduction - was quoted as a satisfactory response in trials, and a lot of owners still judge treatment that way. Dermatologists no longer do, and the arithmetic says why: a dog starting at 10 that falls to 8 still has a serious itch, and a dog that falls from 8 to 4 is still above the normal range. The target that the modern labels use is **clinical remission: a score under 2.** The trials in this article are reported against that number, which is why remission rates look lower than "response" rates.
+**A 2-point drop is not the finish line.** For years, a two-point improvement - or a 50% reduction - was quoted as a satisfactory response in trials, and a lot of owners still judge treatment that way. Dermatologists no longer do, and the arithmetic says why: a dog starting at 10 that falls to 8 still has a serious itch, and a dog that falls from 8 to 4 is still above the normal range. The target that the modern trials use is **clinical remission: a score under 2.** The trials in this article are reported against that number, which is why remission rates look lower than "response" rates.
 
 **Score it on a schedule, and score the same way.** Write the number and the date, and note what the dog had done that day - the park, a bath, a new treat. Two reasons. First, seasonal allergy improves on its own when the pollen stops, and without a baseline you will credit whatever you changed last. Second, vets make real decisions on this number: whether to raise a dose, whether to stretch a shot from four weeks to six, whether a diet trial has failed.
 
@@ -162,13 +161,13 @@ Almost every itchy dog has one of three problems, and some have all three at onc
 
 **Flea allergy dermatitis** is the most treatable. It is an allergy to proteins in flea saliva, so a single bite can set off a week of chewing, and the dog does not need an infestation to look terrible - one flea is enough. The diagnosis is made by fixing the fleas and watching: if the itch and the hair loss above the tail resolve on strict, uninterrupted prevention, that was it. If they do not, you have learned something worth the two months it took. The [flea and tick guide](flea-and-tick-prevention-for-dogs.html) covers the dosing and the calendar; the short version here is every pet, on the same day, every 30 days, with no gaps.
 
-**Food allergy** is less common than most owners assume and much less common than the pet-food aisle implies. AKC's chief veterinarian says plainly that true food allergies are not as common as people think. When they do occur, the usual culprits are the proteins a dog has eaten for years - **beef, dairy and chicken** most often, with wheat, lamb and soy behind them. Note what that means: a "novel protein" food built from venison or duck only works if the dog has genuinely never eaten them, and most commercial "limited ingredient" diets are neither limited enough nor cross-contaminated-free enough to prove anything.
+**Food allergy** is less common than most owners assume and much less common than the pet-food aisle implies. AKC's chief veterinarian says plainly that true food allergies are not as common as people think. When they do occur, the usual culprits are the proteins a dog has eaten for years - **beef, dairy and chicken** most often, with wheat, lamb and soy behind them. Note what that means: a "novel protein" food built from venison or duck only works if the dog has genuinely never eaten them, and most commercial "limited ingredient" diets are neither limited enough nor free enough of cross-contamination to prove anything.
 
 **Environmental allergy (atopy)** is the one that is left. It is an inherited tendency toward an over-reactive skin barrier, common in Labradors, golden retrievers, West Highland white terriers, French and English bulldogs, boxers, Boston terriers and poodle crosses, among a long list - and in mixed-breed dogs too. The allergens are the same ones that make people sneeze: tree and grass pollen, weeds, mold spores, dust mites, and in some dogs, human dander or cockroach debris. Dogs do not get runny noses from them. They get itchy skin.
 
 ::: figure | allergy-order | Rule out, in this order | The three steps between an itchy dog and the right drug, with the time and the money each one takes. | Timings from the ICADA treatment guidelines, Cornell and VCA; the elimination-trial length is 8 to 12 weeks for skin signs. Costs are 2026 U.S. retail figures, explained in the tables below.
 
-That sentence - **"the diagnosis that is left"** - is the whole reason a vet keeps saying "let's try a diet". It is not a shrug. Atopy cannot be confirmed by a blood test or a skin prick alone, because those tests identify what a dog is sensitized to, not what is making it itch. VCA is explicit: atopy is a diagnosis of exclusion, and it is only reached after food allergy and flea allergy have been ruled out.
+That sentence - **"the diagnosis that is left"** - is the whole reason a vet keeps saying "let's try a diet." It is not a shrug. Atopy cannot be confirmed by a blood test or a skin prick alone, because those tests identify what a dog is sensitized to, not what is making it itch. VCA is explicit: atopy is a diagnosis of exclusion, and it is only reached after food allergy and flea allergy have been ruled out.
 
 ### What the tests can and cannot do
 
@@ -179,13 +178,13 @@ This is where a lot of money disappears, so it is worth being exact.
 | Skin scrape, cytology, fungal culture | Whether mites, bacteria or yeast are involved | Whether the dog is allergic | Included in an exam visit |
 | Elimination diet trial | Whether food is a trigger | Which ingredient, unless you re-challenge | $16 to $177 a month of diet |
 | Intradermal skin test (IDAT) | Which allergens to put in immunotherapy | Whether the dog has atopy | $350 to $800 at a dermatologist |
-| Serum (blood) IgE test | A sensitization pattern, less reliably | The same, with more false positives | $340 to $550 |
+| Serum (blood) IgE test | A sensitization pattern, less reliable | The same, with more false positives | $340 to $550 |
 | Hair or saliva "sensitivity" kit | Nothing usable | Anything | Skip it |
 | A "5-strand" food intolerance panel | Nothing usable | Anything | Skip it |
 
 The two tests at the bottom are the ones sold to worried owners at 11 p.m. PetMD and VCA both state that hair and saliva tests have not been shown to diagnose food allergy in dogs, and VCA notes that saliva and hair testing for environmental allergy is not recommended by most veterinarians. If a test can be bought without a vet, it is almost certainly not a diagnostic test.
 
-The skin and blood tests have one legitimate job: choosing what goes into **allergen-specific immunotherapy**, the shots or under-the-tongue drops that teach the immune system to tolerate the triggers. They cost money because they are a prescription for a multi-year treatment, not because they answer "does my dog have allergies".
+The skin and blood tests have one legitimate job: choosing what goes into **allergen-specific immunotherapy**, the shots or under-the-tongue drops that teach the immune system to tolerate the triggers. They cost money because they are a prescription for a multi-year treatment, not because they answer "does my dog have allergies."
 
 ## The diet trial, done properly
 
@@ -211,11 +210,11 @@ What it costs is a food bill, and it rises with the dog. On one widely used hydr
 
 A 12-week trial for a 50 lb dog is therefore **$270 to $342** in food, before the first recheck. Compare that with the $2,153 a year that Apoquel costs the same dog further down: the diet trial is the cheapest meaningful thing you can do - if it is run properly.
 
-::: photo | assets/src/allergy-bowl.jpg | A speckled ceramic bowl of dry kibble sitting on a digital kitchen scale, a stainless measuring cup beside it and a paper bag of food behind | During a trial, the scale does more work than the scoop: the same volume of two different diets is not the same calories, and a bag that runs out early is a trial that ends early. | Illustration: PawCare Guide
+::: photo | assets/src/allergy-bowl.jpg | A speckled ceramic bowl of dry kibble sitting on a digital kitchen scale, a stainless measuring cup beside it and a paper bag of food behind | During a trial, the scale does more work than the scoop: the same volume of two different diets does not hold the same calories, and a bag that runs out early is a trial that ends early. | Illustration: PawCare Guide
 
 ## The drugs, and what the label actually allows
 
-Once fleas and food have been dealt with, the tools are these. Every one is prescription-only, and the label conditions matter more than they look - Apoquel and Zenrelia are both licensed only for dogs **12 months and older**, while Atopica goes down to 6 months and 4 lb, and Cytopoint's label sets no age floor.
+Once fleas and food have been dealt with, the tools are these. Most of these are prescription-only - the antihistamines and the fish oil are not - and the label conditions matter more than they look: Apoquel and Zenrelia are both licensed only for dogs **12 months and older**, Atopica goes down to 6 months and 4 lb, and Cytopoint's label sets no age floor.
 
 | Drug | Form and timing | Starts working | Label floor | The catch worth knowing |
 | --- | --- | --- | --- | --- |
@@ -232,7 +231,7 @@ Once fleas and food have been dealt with, the tools are these. Every one is pres
 
 Apoquel was the first Janus kinase inhibitor licensed for canine itch, and the trial numbers are the reason it is everywhere. In a 436-dog placebo-controlled study, mean owner itch scores fell from **7.58 to 2.59 within seven days** on treatment; by day 7, **70.5%** of treated dogs had at least a 50% reduction, against 23.2% on placebo. In a second trial of 299 dogs, itch scores were already 29.5% lower at 24 hours on treatment, against 6.5% on placebo.
 
-The label dose is 0.18 to 0.27 mg per lb (0.4 to 0.6 mg per kg), **twice daily for up to 14 days, then once daily**. Note that: the first fortnight uses nearly twice the tablets, and the first month is roughly 47% more expensive than every month after it.
+The label dose is 0.18 to 0.27 mg per lb (0.4 to 0.6 mg per kg), **twice daily for up to 14 days, then once daily**. Note that: the first two weeks take nearly twice the tablets, and the first month is roughly 47% more expensive than every month after it.
 
 And here is the number nobody prints. Because the tablets come in three strengths and the chart mixes whole and half tablets, the amount you pay per month does not rise smoothly with the dog's weight - it **jumps**, then falls back.
 
@@ -263,7 +262,7 @@ Apoquel can be stopped without tapering - the label says so - which makes it a r
 
 ### Zenrelia: the once-daily alternative, with a vaccine calendar
 
-Zenrelia (ilunocitinib) is the second JAK inhibitor approved for this use, and it is dosed **once a day** from the start, with no twice-daily loading phase. In its pivotal field trial of 306 dogs, 25.4% met the treatment-success threshold by day 7 against 7.7% on placebo, and **51.8% reached remission (a score under 2) by day 28** against 12.7%. Head to head with Apoquel over 112 days, more Zenrelia dogs reached remission by the end (77% versus 53%), and the itch control held steadier after the first fortnight.
+Zenrelia (ilunocitinib) is the second JAK inhibitor approved for this use, and it is dosed **once a day** from the start, with no twice-daily loading phase. In its pivotal field trial of 306 dogs, 25.4% met the treatment-success threshold by day 7 against 7.7% on placebo, and **51.8% reached remission (a score under 2) by day 28** against 12.7%. Head to head with Apoquel over 112 days, more Zenrelia dogs reached remission by the end (77% versus 53%), and the itch control held steadier after the first two weeks.
 
 Its cost has the same cliff shape, and it is worth seeing next to Apoquel's, because the two cliffs fall in different places:
 
@@ -278,7 +277,7 @@ Its cost has the same cliff shape, and it is worth seeing next to Apoquel's, bec
 | 83.4 to 110.0 lb (37.5 to 49.9 kg) | 2 tablets of 15 mg | 60 | $123.58 |
 | 110.1 to 137.5 lb (50.0 to 62.4 kg) | 2 1/2 tablets of 15 mg | 75 | $154.47 |
 
-At 50 lb, Zenrelia is **$61.79 a month against Apoquel's $179.40** - a $1,411 difference over a year, on two drugs that both work within a day. At 25 lb the gap is $13 a month. The lesson is not "Zenrelia is cheaper". It is that **the band, and the strength the chart lands on, is the price.**
+At 50 lb, Zenrelia is **$61.79 a month against Apoquel's $179.40** - a $1,411 difference over a year, on two drugs that both work within a day. At 25 lb the gap is $13 a month. The lesson is not "Zenrelia is cheaper." It is that **the band, and the strength the chart lands on, is the price.**
 
 The catch is the boxed warning, and it is a scheduling problem more than a safety scare. Dogs on Zenrelia may mount an inadequate response to vaccines, so the label says to **stop it at least 28 days to 3 months before a vaccination and withhold it for at least 28 days afterwards.** If your dog is due for a booster, that is a conversation to have before the first tablet, not the week of the appointment.
 
@@ -301,7 +300,7 @@ Because it is an antibody rather than a daily tablet, there is nothing to rememb
 
 Those are clinic prices, not label prices - the medication comes in 10, 20, 30 and 40 mg vials and the practice sets what it charges, often with an exam or technician fee on top. The ranges above are 2026 U.S. reports; ask your own clinic for an itemized quote, because the spread between practices is wider than the spread between products.
 
-**The vial-band effect is the thing to understand.** Because the vials are fixed sizes, the label assigns a combination by weight band, and the dose per kilogram is therefore *not* constant: at the heavy end of every band the dog receives almost exactly the 2 mg/kg minimum, and at the light end it can receive more than twice that. A 60 lb dog gets 60 mg (2.2 mg/kg); a 50 lb dog gets 50 mg (2.2 mg/kg); a 40 lb dog gets 40 mg. The heavy end of a band is always the minimum.
+**The vial-band effect is the thing to understand.** Because the vials are fixed sizes, the label assigns a combination by weight band, and the dose per kilogram is therefore *not* constant: at the heavy end of every band the dog receives almost exactly the 2 mg/kg minimum, and at the light end it can receive more than twice that. A 60 lb dog gets 60 mg (2.2 mg/kg); a 50 lb dog gets 50 mg (2.2 mg/kg); a 40 lb dog gets 40 mg.
 
 That matters because duration follows dose. In the dose-finding trial, the share of dogs meeting the success threshold was significantly higher than placebo from **day 1 to day 56** at 2 mg/kg, from day 2 to day 35 at 0.5 mg/kg, and only from day 7 to day 21 at 0.125 mg/kg. Less drug, shorter run. In long-term use, roughly **45% of dogs need a shot every 4 to 5 weeks, 40% every 6 to 7, and 15% every 7 to 8.** A dog at the top of its band is the dog most likely to be in the 4-week group, which doubles the annual cost of the same product. Weigh the dog at every visit; a dog that crosses a band line upward gets more drug and often a longer gap.
 
@@ -313,11 +312,11 @@ Befrena (tirnovetmab) is the newer anti-IL-31 antibody, USDA-approved in Decembe
 
 **Atopica (cyclosporine)** is the drug that was the answer before the itch-specific ones existed. The label dose is **5 mg per kg once daily for 30 days**, then tapered to every other day or twice weekly at the lowest frequency that holds the dog. It works, but slowly: 2 to 4 weeks before you can judge it, and in a review of 727 dogs, between one and two thirds had a 50% or better reduction in itch within **4 to 8 weeks**. In its own field study, 74% of treated dogs improved over the first 30 days against 24% on placebo.
 
-Atopica is also the most expensive oral option per month at full dose: 30 capsules of the 100 mg strength is **$242.58 a month** at 2026 pricing. Tapering to every other day halves that, and the taper is built into the label, which is the one mercy in it. It is contraindicated in dogs with a history of cancer, and the label warns that it can unmask or worsen subclinical infections.
+Atopica is also the most expensive oral option per month at full dose: 30 capsules of the 100 mg strength is **$242.58 a month** at 2026 pricing. Tapering to every other day halves that, and the taper is built into the label, which is the one small mercy. It is contraindicated in dogs with a history of cancer, and the label warns that it can unmask or worsen subclinical infections.
 
 **Prednisone** is the opposite end of the shelf. At 0.5 to 1 mg per kg a day, a 50 lb dog takes about 11 mg - one 10 mg tablet - and 30 of those cost about **$9** at a human pharmacy with a discount card. Nothing else in this article is within a factor of ten of that. It is also the drug with the most predictable side effects: more drinking, more urinating, more eating, more panting, and over months, real risks to the skin, liver and immune system. Cornell's guidance is the right one - the lowest effective dose for the shortest time, then switch to something made for the long haul. A steroid is a bridge across a flare, not a maintenance plan.
 
-That extra thirst is worth watching in its own right: a dog on prednisone can drink two or three times its normal intake, and the [water guide](how-much-water-should-a-dog-drink.html) has the normal range by body weight so you can tell "expected" from "call the vet".
+That extra thirst is worth watching in its own right: a dog on prednisone can drink two or three times its normal intake, and the [water guide](how-much-water-should-a-dog-drink.html) has the normal range by body weight so you can tell "expected" from "call the vet."
 
 ### The cheap things, honestly
 
@@ -329,7 +328,7 @@ Do the arithmetic before you buy, because the bottle does not do it for you. A 5
 
 **Medicated shampoos and mousses** do something real - they remove allergens from the coat and reduce the yeast and bacteria on the skin - but they treat the surface, and they are a support act. VCA notes that frequent bathing can genuinely help, because allergens are absorbed through the skin; that is a good reason to bathe a muddy-pawed atopic dog after a walk, not a reason to expect a shampoo to replace a drug.
 
-::: figure | allergy-onset | Which one works, and when | How long each option takes to show a benefit the owner can score. | Onset figures from the labels and trials cited below: Apoquel within 4 hours and controlled by 24 hours; Zenrelia visible within 24 hours; Cytopoint owner scores better from day 1; prednisone within hours; antihistamines 1 to 2 weeks; Atopica 2 to 4 weeks; omega-3 6 to 10 weeks; immunotherapy 3 to 12 months.
+::: figure | allergy-onset | Which one works, and when | How long each option takes to show a benefit the owner can score. | Onset figures from the labels and trials cited in this guide: Apoquel within 4 hours and controlled by 24 hours; Zenrelia visible within 24 hours; Cytopoint owner scores better from day 1; prednisone within hours; antihistamines 1 to 2 weeks; Atopica 2 to 4 weeks; omega-3 6 to 10 weeks; immunotherapy 3 to 12 months.
 
 ## The year, priced for one dog
 
@@ -351,11 +350,11 @@ Two things fall out of that table. The first is that **the cheapest drug is not 
 ::: card | The plan on one page
 Print this and keep it with the medication.
 
-- **Score the itch** on 0 to 10 and write the date. Under 2 is normal; a 2-point drop is not the goal any more.
+- **Score the itch** on 0 to 10 and write the date. Under 2 is normal; a 2-point drop is not the goal anymore.
 - **Rule out in order**: fleas (every pet, every 30 days), then an 8 to 12 week diet trial with nothing else in the mouth, then the environment.
 - **Weigh the dog** at every visit. The weight band, not the brand, sets the monthly bill - a 55 lb dog can cost four times a 40 lb dog on the same drug.
 - **Know the floor on the label**: Apoquel and Zenrelia are for dogs 12 months and older; Atopica goes down to 6 months and 4 lb.
-- **Diary the vaccine** if the dog is on Zenrelia: stop 28 days to 3 months before, withhold 28 days after.
+- **Plan the vaccine** if the dog is on Zenrelia: stop 28 days to 3 months before, withhold 28 days after.
 - **Do not stop a long steroid course abruptly**, and do not restart one to cover a bad week without asking.
 - **Ask for the monthly tablet count** for your dog's band before you fill the prescription. It is the only number that predicts the bill.
 :::
@@ -374,7 +373,7 @@ Most of allergy care is slow. A few things are not.
 
 **A dog that stops eating, or that is losing weight on a diet trial.** A trial that makes the dog miserable is a failed trial, not a character test. Go back to the vet and change the diet.
 
-**A dog on Atopica or a JAK inhibitor that becomes unwell.** Vomiting, lethargy, a new lump, a persistent infection: these drugs modulate the immune system, and the label warnings are there for a reason. Call.
+**A dog on Atopica or a JAK inhibitor that gets sick.** Vomiting, lethargy, a new lump, a persistent infection: these drugs modulate the immune system, and the label warnings are there for a reason. Call.
 
 For a suspected poisoning or a reaction, the ASPCA Animal Poison Control Center is at (888) 426-4435 and the Pet Poison Helpline at (855) 764-7661; both may charge a consultation fee. Bring the package.
 
