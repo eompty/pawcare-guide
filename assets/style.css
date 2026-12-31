@@ -1998,3 +1998,75 @@ tbody td:first-child { font-weight: 500; color: var(--ink); }
 @media (max-width: 699px) {
   .dclock--trial .dclock-step { grid-template-columns: 4.6rem 1fr; }
 }
+
+/* --- figures: heartworm cost bars, break-even range, coverage matrix --- */
+
+/* Figure: a year of prevention for a 40 lb dog */
+.budget--hwcost .budget-sub { display: block; margin-left: 0; }
+.budget--hwcost .budget-fill--combo { background: color-mix(in srgb, var(--brand) 42%, var(--surface)); }
+@media (min-width: 560px) {
+  .budget--hwcost .budget-row { grid-template-columns: 15rem 1fr 5.6rem; }
+  .budget--hwcost .budget-value { white-space: nowrap; font-size: .76rem; }
+}
+
+/* Figure: the break-even range chart */
+.hwbreak { display: grid; gap: .8rem; }
+.hwbreak-row { display: grid; grid-template-columns: 1fr auto; gap: .2rem .8rem; align-items: center; }
+.hwbreak-w { font-size: .82rem; font-weight: 600; color: var(--ink); font-variant-numeric: tabular-nums; }
+.hwbreak-w em { display: block; font-style: normal; font-weight: 400; font-size: .68rem; color: var(--muted); }
+.hwbreak-val {
+  font-family: var(--serif); font-size: .88rem; font-weight: 600; color: var(--clay-ink);
+  text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums;
+}
+.hwbreak-track { grid-column: 1 / -1; position: relative; height: 1.4rem; background: var(--paper-2); border-radius: 3px; }
+.hwbreak-range { position: absolute; top: .24rem; bottom: .24rem; background: color-mix(in srgb, var(--clay) 74%, var(--surface)); border-radius: 2px; }
+.hwbreak-mark { position: absolute; top: -.1rem; bottom: -.1rem; width: 0; border-left: 2px solid var(--brand); }
+.hwbreak-mark--gen { border-left: 2px dashed color-mix(in srgb, var(--brand) 55%, var(--surface)); }
+.hwbreak-axis {
+  display: flex; justify-content: space-between; border-top: 1px solid var(--line-soft);
+  padding-top: .3rem; font-size: .66rem; letter-spacing: .05em; color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+.hwbreak-legend { display: flex; flex-wrap: wrap; gap: .25rem .9rem; font-size: .74rem; color: var(--muted); margin: 0; align-items: center; }
+.hwbreak-key { display: inline-flex; align-items: center; gap: .35rem; color: var(--ink-2); }
+.hwbreak-swatch { width: .8rem; height: .55rem; border-radius: 2px; display: inline-block; background: color-mix(in srgb, var(--clay) 74%, var(--surface)); }
+.hwbreak-tick { width: 0; height: .9rem; display: inline-block; border-left: 2px solid var(--brand); }
+.hwbreak-tick--gen { border-left: 2px dashed color-mix(in srgb, var(--brand) 55%, var(--surface)); }
+@media (min-width: 560px) {
+  .hwbreak-row { grid-template-columns: 12rem 1fr 6.2rem; }
+  .hwbreak-track { grid-column: 2; grid-row: 1; }
+  .hwbreak-val { grid-column: 3; grid-row: 1; }
+}
+
+/* Figure: what each preventive covers, by label */
+.hwcov-swipe { display: block; font-size: .74rem; color: var(--muted); margin: 0 0 .45rem; }
+.hwcov-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; padding-bottom: 2px; }
+.hwcov { display: block; }
+.hwcov-grid { display: grid; gap: 2px; font-size: .72rem; min-width: 27rem; }
+.hwcov-row { display: grid; grid-template-columns: 5.6rem repeat(8, minmax(0, 1fr)); gap: 2px; }
+.hwcov-row > span {
+  display: grid; place-items: center; padding: .32rem .06rem; border-radius: 2px;
+  background: var(--paper-2); color: var(--ink-2); line-height: 1.15; text-align: center; min-width: 0;
+}
+.hwcov-row--head > span {
+  background: color-mix(in srgb, var(--line-soft) 55%, transparent); font-size: .64rem;
+  letter-spacing: .01em; text-transform: uppercase; color: var(--muted); font-weight: 600;
+  padding: .16rem .04rem;
+}
+.hwcov-name {
+  justify-items: start !important; text-align: left !important; font-weight: 600; color: var(--ink);
+  font-size: .68rem; padding-left: .4rem !important;
+}
+.hwcov-name em { display: none; font-style: normal; font-weight: 400; font-size: .64rem; color: var(--muted); }
+.hwcov-yes { color: var(--brand); font-weight: 700; font-size: .86rem; }
+.hwcov-no { color: var(--muted); }
+.hwcov-part { color: var(--gold); font-weight: 700; font-size: .84rem; }
+.hwcov-note { font-size: .74rem; color: var(--muted); line-height: 1.55; margin: .55rem 0 0; }
+@media (min-width: 620px) {
+  .hwcov-grid { font-size: .8rem; min-width: 0; }
+  .hwcov-swipe { display: none; }
+  .hwcov-row { grid-template-columns: minmax(9.5rem, 1.6fr) repeat(8, minmax(0, 1fr)); }
+  .hwcov-row--head > span { background: transparent; font-size: .68rem; }
+  .hwcov-name { font-size: .8rem; padding-left: .45rem !important; }
+  .hwcov-name em { display: block; }
+}
